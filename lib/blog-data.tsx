@@ -69,6 +69,273 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "budget-ia-2027-pme-integrer-cycle-budgetaire",
+    title: "Budget IA 2027 : l'intégrer dans votre cycle budgetaire PME",
+    seoTitle: "Budget IA 2027 PME : méthode budgétaire",
+    excerpt:
+      "Budget IA 2027 en PME : 3 postes, calendrier Q4 et arbitrage CODIR. Méthode consultant avec chiffres vérifiés France Num 2026, INSEE 2025, Bpifrance 2026.",
+    content: `# Budget IA 2027 : comment l'intégrer dans votre cycle budgetaire PME
+
+Fin novembre 2026, les budgets 2027 se bouclent entre mi-novembre et mi-décembre dans la plupart des PME et ETI françaises. Cette fenêtre de quatre semaines est courte. Et pour la première fois, 19 % des TPE-PME utilisent désormais des solutions IA payantes (France Num 2026) et nombre de leurs dirigeants font face à un problème nouveau : ils ont des projets IA en production depuis 2025 ou 2026 dont personne n'a budgété les coûts récurrents pour l'année suivante.
+
+Selon le Baromètre France Num 2026, 40 % des TPE-PME françaises utilisent désormais au moins une solution d'IA, soit 14 points de plus en un an. 19 % d'entre elles utilisent des solutions payantes. Ces abonnements existent. Ils se paient chaque mois. Mais dans combien de budgets 2027 ont-ils déjà une ligne dédiée, avec un pilote nommé et un objectif de résultat ?
+
+La question du "combien" est traitée dans l'article [Budget IA PME : combien allouer et comment répartir](/blog/budget-ia-pme). Ici, nous nous concentrons sur le processus : comment construire le budget IA 2027 dans le temps qui reste, avec quels postes, comment distinguer ce qui est récurrent de ce qui est un investissement, à quel moment du cycle inscrire chaque ligne, et comment défendre cet arbitrage en CODIR face aux autres postes.
+
+## L'IA est passée de test à charge
+
+### Le changement de nature des coûts IA en PME
+
+En 2026, les coûts IA en PME ne sont plus des dépenses marginales ou temporaires : ce sont des charges récurrentes d'exploitation. Jusqu'en 2024, les équipes testaient des outils gratuits ou en version d'essai. ChatGPT team à 25 €/mois, Copilot à 30 €/utilisateur/mois : personne ne les inscrivait au budget parce que c'était perçu comme des coûts de test.
+
+Ce temps est révolu. Les abonnements se sont multipliés, les usages se sont installés dans les habitudes, et les projets d'automatisation menés en 2025 ont un coût de maintenance mensuel. La question n'est plus "allons-nous tester l'IA ?" mais "comment finançons-nous ce qui tourne déjà ?".
+
+> **A retenir.** 18 % des entreprises françaises (10 salariés ou plus) déclarent utiliser au moins une technologie d'IA en 2025, contre 6 % en 2023, soit un taux triplé en deux ans (INSEE, Enquête TIC 2025, Première n°2120). Ce n'est plus un signal faible à surveiller, c'est une réalité opérationnelle à piloter et à financer.
+
+### Pourquoi le cycle 2027 est différent des précédents
+
+Dans les PME qui ont lancé leurs premiers projets IA entre 2024 et 2026, trois situations coexistent au moment de boucler le budget 2027 :
+
+- **Des outils SaaS IA en production**, facturés mensuellement, sans ligne budgétaire formelle
+- **Des POC en cours ou terminés** qui attendent une décision d'industrialisation
+- **De nouveaux chantiers envisagés** pour 2027, sans qualification préalable du processus cible
+
+Ces trois situations appellent des traitements budgétaires différents. Les confondre dans une seule enveloppe "IA" crée un budget qui ne pilote rien.
+
+> **Point clé.** Le Baromètre Bpifrance des ETI 2026 montre que 77 % des ETI ont des collaborateurs qui utilisent l'IA générative professionnellement, en hausse de 19 points sur un an. Mais seulement 17 % constatent des gains de productivité mesurables. L'écart entre usage et impact s'explique en partie par l'absence de pilotage, qui commence par le budget.
+
+## Les 3 postes du budget IA PME
+
+Un budget IA PME sérieux se structure en trois postes distincts. Chacun a une nature comptable différente, un horizon de décision différent, et un porteur différent. Les présenter séparément en CODIR est la condition pour que le budget soit piloté et pas seulement voté.
+
+### Poste 1 : les charges récurrentes (OPEX)
+
+Les charges récurrentes IA sont les coûts des projets et outils déjà en production. Ils doivent être inscrits comme des charges d'exploitation, au même titre que vos licences ERP ou votre abonnement téléphonie.
+
+Les éléments typiques de ce poste :
+
+- **Abonnements SaaS IA** : ChatGPT Team, Microsoft Copilot, outils IA sectoriels (juridique, RH, comptabilité)
+- **Coûts d'API** : si un projet utilise des appels à des modèles d'IA, ces coûts varient avec le volume mais sont récurrents
+- **Maintenance et hébergement** : frais mensuels liés à des applications IA développées en 2025-2026
+- **Licences d'accès** : pour des plateformes d'automatisation ou d'analyse de données
+
+Un exemple concret : un Copilot déployé à 50 collaborateurs représente 18 000 € HT par an (30 €/utilisateur/mois x 50 x 12). C'est une charge récurrente à inscrire en OPEX, pas un investissement à défendre comme un projet.
+
+> **Red flag.** Si vos abonnements IA actuels ne figurent pas dans votre budget 2027, vous avez un budget sous-calibré. Ces charges existent déjà : elles ne disparaîtront pas faute de ligne budgétaire, mais elles seront payées sans pilote ni objectif.
+
+### Poste 2 : les investissements nouveaux projets (CAPEX ou charges exceptionnelles)
+
+Les investissements nouveaux projets couvrent les coûts liés au lancement de nouveaux chantiers IA en 2027. Leur nature est différente des charges récurrentes : on dépense pour construire une capacité nouvelle, avec un ROI attendu à horizon 12-24 mois.
+
+Les éléments typiques de ce poste :
+
+- **Audit de processus** : qualification d'un processus cible avant engagement (voir la section suivante)
+- **Développement ou intégration** : coût d'un prestataire pour déployer une automatisation
+- **Licence première année** d'un outil IA à déployer (distinction avec les renouvellements qui basculent en OPEX l'année suivante)
+- **Accompagnement au démarrage** : frais de conseil pour la mise en production des 3 premiers mois
+
+Pour [estimer le coût total de chaque ligne budgétaire](/blog/cout-ia-entreprise-tco-grille-pme), appuyez-vous sur une grille TCO complète : les coûts directs visibles ne représentent souvent qu'une part significative du coût total sur 2 ans.
+
+### Poste 3 : la formation et l'accompagnement
+
+La formation est le poste le plus souvent oublié, et pourtant le plus déterminant pour que les postes 1 et 2 produisent un résultat. Sans formation, les outils sont payés mais peu utilisés. Les chiffres Bpifrance 2026 en sont la démonstration directe : 77 % des ETI utilisent l'IA générative, mais seulement 17 % constatent des gains de productivité mesurables.
+
+Les éléments à prévoir :
+
+- **Formation aux outils** : prise en main des nouveaux outils déployés (comptez 1 à 3 jours par groupe métier)
+- **Sensibilisation managériale** : pour que les managers sachent ce qu'ils peuvent attendre et comment suivre les résultats
+- **Conduite du changement** : si un projet affecte une fonction entière (ex : automatisation de la facturation), un accompagnement est nécessaire
+
+> **A retenir.** France Num 2026 montre que 18 % des TPE-PME inscrivent l'IA dans leurs priorités budgétaires numériques 2026-2027, au 5e rang, après facturation électronique, logiciels métier, formation digitale et équipements. La formation IA reste systématiquement sous-investie par rapport à l'achat d'outils.
+
+## Le calendrier budgétaire IA : 4 semaines pour ne pas rater la clôture
+
+Le cycle budgétaire PME typique se déroule entre octobre et mi-décembre. Sur ce calendrier, les projets IA doivent s'intégrer en 4 étapes précises, chacune avec une livrable et une date limite.
+
+### Étape 1 : l'inventaire (octobre, semaines 1-2)
+
+L'inventaire répond à une question simple : que paie-t-on déjà pour l'IA, et qui en est responsable ? Avant de construire un budget, encore faut-il savoir ce qui existe déjà.
+
+Cette étape répond à trois questions :
+
+1. Quels outils et abonnements IA sont actuellement actifs dans l'entreprise, avec leur coût mensuel réel ?
+2. Quels projets IA lancés en 2025-2026 sont encore en cours, à quel stade, et avec quel coût de maintenance ?
+3. Qui pilote chacun de ces projets ? (si personne, c'est un signal d'alerte)
+
+L'inventaire doit couvrir tous les services, pas seulement la DSI. En PME, les abonnements IA les plus utilisés sont souvent pris directement par les équipes commerciales, RH ou finance, sans remontée IT.
+
+### Étape 2 : la qualification des nouveaux projets (octobre, semaines 3-4)
+
+La qualification permet de distinguer les projets qui méritent une enveloppe 2027 de ceux qui ne sont pas encore mûrs. Elle est indispensable avant d'inscrire un chiffre au budget.
+
+Un projet mérite une enveloppe 2027 si :
+
+- **Le processus cible a été qualifié** : on sait ce qu'on automatise, sur quelles données, avec quel outil
+- **Une estimation de ROI repose sur des hypothèses explicites** : pas un ratio sectoriel abstrait, des données propres à l'entreprise
+- **Un pilote interne est identifié et disponible** : un prénom, pas un service
+
+Un projet n'est pas prêt si le processus n'a jamais été audité, ou si le ROI repose uniquement sur des benchmarks sectoriels sans lien avec le contexte de l'entreprise.
+
+### Étape 3 : la construction des 3 postes (novembre)
+
+La construction des postes budgétaires consolide les informations collectées en 3 lignes avec une fourchette basse et haute pour chaque poste.
+
+La fourchette est importante. Elle montre au CODIR que les chiffres reposent sur des hypothèses, pas sur une illusion de précision. Une ligne "formation IA : entre 8 000 € et 15 000 € HT selon le nombre de groupes à former" est plus crédible qu'une ligne "formation IA : 12 000 €" sans explication.
+
+> **Point clé.** Un budget IA PME bien construit distingue toujours les 3 postes. Un seul chiffre global "budget IA 2027 : X euros" ne permet pas de piloter, ni de savoir en cours d'année si les dépenses sont conformes aux objectifs.
+
+### Étape 4 : l'arbitrage CODIR (mi-novembre à mi-décembre)
+
+L'arbitrage CODIR est l'étape où le budget IA se confronte aux autres postes d'investissement. Elle se prépare avec un framing précis : pas "voici ce que l'IA coûte" mais "voici ce que ne pas investir coûte". La méthode est détaillée dans la section suivante.
+
+## Comment défendre le budget IA en CODIR
+
+### Le framing qui fonctionne face à un DAF pragmatique
+
+Pour défendre le budget IA en CODIR face à un DAF pragmatique, comparez le coût de l'investissement au coût du statu quo, et non aux benchmarks sectoriels. Les benchmarks abstraits ("les ETI investissent en moyenne 5 à 15 % de leur budget IT dans l'IA") ne fonctionnent pas en CODIR PME. Un DAF qui connaît son entreprise les écarte d'un revers de main.
+
+Le framing qui tient face à un interlocuteur pragmatique : un processus manuel que vous envisagez d'automatiser a un coût actuel réel (heures ETP, taux d'erreur, délais client). Chiffrez-le sur 12 mois. Comparez-le au coût de l'automatisation avec son retour à horizon 18 mois. Consultez également l'article sur [le coût du statu quo sur un processus](/blog/cout-statu-quo-ia-processus-pme) pour la méthode complète. C'est ce rapport qui convainc.
+
+> **A retenir.** 78 % des ETI espèrent un effet positif de l'IA générative sur leur productivité (Bpifrance Le Lab, Baromètre ETI 2026). Mais seules 17 % le constatent déjà. Le message pour le CODIR : l'investissement crée l'espérance de gain, mais c'est le pilotage (formation, suivi, pilote nommé) qui transforme l'espérance en résultat.
+
+### Les 3 critères pour arbitrer face aux autres postes
+
+Quand le budget IA se retrouve en compétition avec un investissement cybersécurité, un renouvellement ERP ou un recrutement, utilisez ces trois critères pour prioriser :
+
+- **Impact sur un processus mesurable** : le projet IA cible-t-il un processus dont le coût est connu et documenté ? Si oui, l'impact est chiffrable. Si non, c'est une promesse sans base.
+- **Délai de retour** : un abonnement SaaS IA à 500 €/mois qui libère 2 heures/semaine à un collaborateur à 50 K€ annuels retourne son investissement en 3 mois. C'est court face à la plupart des autres investissements.
+- **Risque de ne pas le faire** : si 77 % des ETI françaises ont déjà déployé l'IA générative (Bpifrance Le Lab, Baromètre ETI 2026) et que vos concurrents accélèrent, l'immobilisme a un coût d'opportunité.
+
+Pour [arbitrer entre plusieurs projets IA en compétition pour la même enveloppe](/blog/prioriser-projets-ia-pme), la grille en 4 critères (impact, faisabilité, délai, risque) reste la référence opérationnelle.
+
+### Le signal macro qui renforce l'arbitrage
+
+Dans un contexte où l'IA est désormais perçue par l'État comme une priorité économique, et où les dispositifs de soutien aux PME se multiplient, ne pas inscrire l'IA au budget 2027 est un non-choix, pas une prudence.
+
+> **Point clé.** Pour [mesurer et maximiser le ROI de vos projets IA](/blog/roi-intelligence-artificielle-entreprise) sur la durée, l'arbitrage budgétaire n'est que la première étape. Le ROI se construit ensuite par le pilotage, la formation et les revues régulières.
+
+## 4 signaux d'un budget IA mal calibré
+
+Un budget IA mal calibré se reconnaît à quatre signaux. Deux signaux présents simultanément indiquent que le budget doit être retravaillé avant la clôture de mi-décembre.
+
+### Signal 1 : le budget sous-calibré
+
+Vos projets en production n'ont pas de ligne de charge récurrente identifiée. Les abonnements se paient depuis une ligne "frais divers IT" ou sont absorbés dans les notes de frais. Personne ne sait combien coûtent les outils IA de l'entreprise sur 12 mois.
+
+Conséquence directe : en cours d'année 2027, quand un abonnement augmente ou qu'un nouveau besoin émerge, il n'y a pas de base budgétaire pour arbitrer. Les décisions se prennent dans l'urgence.
+
+### Signal 2 : le budget fantôme
+
+Une enveloppe IA a été votée en CODIR, mais aucun pilote n'est désigné pour la dépenser. Le budget existe sur le papier, mais les projets n'avancent pas. En fin d'exercice, l'argent est reporté ou annulé, avec l'impression que "l'IA n'a rien apporté".
+
+> **Red flag.** Un budget sans pilote désigné est un budget qui dort. Chaque enveloppe IA doit avoir un nom dessus avant la clôture du budget. Pas un service : un nom.
+
+### Signal 3 : le budget sur-calibré en POC
+
+Trois POC sont inscrits au budget 2027, mais aucun des projets de 2026 n'a encore été industrialisé. Les ressources s'accumulent en phase d'exploration sans jamais passer en production.
+
+La règle : avant d'inscrire un nouveau POC au budget, décidez du sort des POC en cours. Un POC sans décision go/no-go à horizon 3 mois n'appartient pas au budget 2027 : il appartient à la revue des projets existants (voir [le bilan de vos projets IA actuels](/blog/revue-annuelle-projets-ia-pme) avant de construire le budget).
+
+### Signal 4 : le budget sans ligne formation
+
+Les outils sont financés, les projets sont lancés, mais la ligne formation représente moins de 10 % de l'enveloppe totale IA. C'est le signe que le budget finance de l'adoption espérée, pas de l'adoption réelle.
+
+Les 4 signaux à surveiller pour diagnostiquer votre budget IA :
+
+- **Absence de ligne récurrente** pour les projets déjà en production
+- **Absence de pilote nommé** pour chaque enveloppe
+- **Accumulation de POC** sans décision d'industrialisation
+- **Formation inférieure à 15 % de l'enveloppe totale**
+
+Si deux de ces signaux sont vrais, votre budget IA 2027 a besoin d'être retravaillé avant la clôture.
+
+## Passez de la théorie à l'action
+
+Construire un budget IA 2027 solide suppose d'abord de savoir ce que vos projets envisagés peuvent réellement produire, sur quel processus, avec quelles données, et à quel coût de mise en production. Sans cette qualification, vous inscrivez une enveloppe sans base de décision.
+
+Smart Impulsion propose la Smart Analyse : en une demi-journée à une journée, sur un seul de vos processus, vous obtenez un cadrage chiffré du potentiel IA, une estimation de ROI avec hypothèses explicites, et une base solide pour défendre l'enveloppe en CODIR. Tarif fixe, de 1 000 à 2 000 € HT.
+
+[Découvrir la Smart Analyse](/services/audit)
+
+## Questions fréquentes
+
+### Quand commencer à construire le budget IA 2027 ?
+
+La construction du budget IA 2027 doit démarrer en octobre, avec l'inventaire des projets existants. L'arbitrage CODIR se tient en novembre, avant la clôture budgétaire de mi-décembre. Si vous lisez cet article fin novembre 2026, vous êtes encore dans la fenêtre, mais l'inventaire doit être bouclé cette semaine. Passé le 15 décembre, les marges de manœuvre budgétaires disparaissent.
+
+### Faut-il créer une ligne budgétaire IA séparée du budget IT ?
+
+Pas obligatoirement. L'important est la traçabilité, pas la nomenclature. Vous pouvez inscrire vos charges récurrentes IA dans le budget IT, à condition de les distinguer clairement des autres postes. Ce qui ne fonctionne pas : un budget IT qui absorbe les abonnements IA sans les identifier, sans pilote et sans objectif. Cette approche produit exactement le "budget fantôme" décrit dans cet article.
+
+### Comment gérer les projets IA qui ne sont pas encore en production ?
+
+Distinguez le stade de chaque projet. Un POC en cours mérite une enveloppe pour une décision go/no-go en T1 2027, pas pour une industrialisation. Un projet validé mais non déployé mérite une enveloppe intégratrice. Un projet dont le processus cible n'a pas encore été qualifié ne mérite pas d'enveloppe 2027 : qualifiez d'abord, budgétisez ensuite.
+
+### Quelle proportion du budget IA allouer à la formation ?
+
+Une enveloppe formation non négligeable est nécessaire pour que les outils soient réellement adoptés. En dessous d'un seuil minimal, les outils sont payés mais pas utilisés avec méthode, et le retour sur investissement n'arrive pas. Les données Bpifrance Le Lab 2026 confirment le problème : 77 % d'usage déclaré de l'IA générative en ETI, mais seulement 17 % de gains de productivité constatés.
+
+### Peut-on financer la formation IA via les OPCO ou France 2030 ?
+
+Oui, les formations IA des collaborateurs sont éligibles à des dispositifs de financement via les OPCO (selon le secteur et les certifications choisies). Ces financements s'appliquent aux formations certifiantes ou qualifiantes des équipes. Ils ne s'appliquent pas à l'accompagnement conseil. Pour les détails des dispositifs disponibles, consultez votre OPCO de branche avant d'inscrire le montant net au budget.`,
+    author: "Laurent Bouzon",
+    date: "30 novembre 2026",
+    dateISO: "2026-11-30",
+    readTime: "13 min",
+    category: "Strategie & ROI",
+    image: "/budget-ia-2027-pme-integrer-cycle-budgetaire-hero.png",
+    imageAlt: "Image d'illustration pour l'article \"Budget IA 2027 : l'intégrer dans votre cycle budgetaire PME\"",
+    faq: [
+      {
+        question: "Quand commencer à construire le budget IA 2027 ?",
+        answer: "La construction du budget IA 2027 doit démarrer en octobre, pour un arbitrage en novembre et une clôture mi-décembre. Si vous lisez cet article fin novembre, vous êtes encore dans la fenêtre, mais les marges de manœuvre se réduisent. Commencez par l'inventaire des projets déjà en production : ce sont vos charges récurrentes, et elles ont priorité sur tout le reste.",
+      },
+      {
+        question: "Quels sont les 3 postes à inscrire dans un budget IA PME ?",
+        answer: "Un budget IA PME se structure en 3 postes aux natures comptables distinctes. Poste 1 : les licences et abonnements SaaS IA des outils déjà en production (OPEX récurrent). Poste 2 : les nouveaux projets ou POC à lancer en 2027 (investissement exceptionnel). Poste 3 : la formation et l'accompagnement au changement. Ces trois postes doivent être défendus séparément en CODIR.",
+      },
+      {
+        question: "Faut-il inscrire ChatGPT et Copilot dans le budget IT ou dans un budget IA séparé ?",
+        answer: "Les deux approches fonctionnent selon la maturité de l'organisation, mais le principe est le même : ces abonnements sont des charges récurrentes qui doivent apparaître quelque part avec un pilote identifié. Un budget IT qui absorbe les abonnements IA sans les distinguer crée un budget fantôme : l'argent se dépense, mais personne ne mesure l'impact ni ne pilote l'adoption.",
+      },
+      {
+        question: "Comment défendre le budget IA en CODIR face aux autres investissements ?",
+        answer: "Le framing qui fonctionne face à un DAF pragmatique : comparez le coût de l'investissement au coût du statu quo. Un processus non automatisé a un coût mensuel réel (heures ETP, erreurs, délais). Chiffrez-le sur 12 mois, puis comparez-le au coût de l'automatisation avec son retour à horizon 18 mois. Évitez les benchmarks sectoriels abstraits. Appuyez-vous sur les données terrain : 77 % des ETI françaises utilisent déjà l'IA générative (Bpifrance Le Lab, Baromètre ETI 2026), ce qui fait de l'immobilisme un risque stratégique, pas une prudence.",
+      },
+      {
+        question: "Comment savoir si mon budget IA 2027 est correctement calibré ?",
+        answer: "Vérifiez 4 points : (1) chaque projet en production a une ligne de charge récurrente identifiée ; (2) un pilote nommé est responsable de chaque enveloppe ; (3) la ligne formation représente au moins 15 % de l'enveloppe totale ; (4) vous n'avez pas plus de 2 POC en attente de décision d'industrialisation. Si l'un de ces quatre points est faux, votre budget IA 2027 est mal calibré et doit être retravaillé avant la clôture de mi-décembre.",
+      },
+      {
+        question: "Comment gérer les projets IA qui ne sont pas encore en production dans le budget 2027 ?",
+        answer: "Distinguez leur stade de maturité : un POC en cours doit être budgété pour une décision go/no-go en T1 2027, pas pour une industrialisation directe. Un projet validé mais non déployé mérite une enveloppe intégratrice. Ne budgétisez pas un projet dont le processus cible n'a pas encore été qualifié, car c'est une réservation d'enveloppe sans base de décision.",
+      },
+    ],
+    howTo: {
+      name: "Construire le budget IA 2027 en PME : méthode en 4 étapes",
+      description: "Méthode pour intégrer les projets IA dans le cycle budgetaire annuel d'une PME ou ETI, de l'inventaire à l'arbitrage CODIR.",
+      totalTime: "P4W",
+      steps: [
+        {
+          name: "Inventaire des projets en production (semaines 1-2 octobre)",
+          text: "Recenser tous les outils et abonnements IA actifs, leurs coûts mensuels réels, et identifier un pilote par projet.",
+        },
+        {
+          name: "Qualification des nouveaux projets (semaines 3-4 octobre)",
+          text: "Pour chaque nouveau chantier envisagé, vérifier que le processus cible a été qualifié et que le ROI projeté repose sur des hypothèses explicites.",
+        },
+        {
+          name: "Construction des 3 postes budgétaires (novembre)",
+          text: "Consolider en 3 lignes : OPEX récurrent, investissement nouveaux projets, formation et accompagnement. Chiffrer chaque ligne avec une fourchette basse et haute.",
+        },
+        {
+          name: "Arbitrage CODIR (mi-novembre à mi-décembre)",
+          text: "Présenter les 3 postes avec un framing coût de l'investissement versus coût du statu quo. Nommer un responsable pour chaque enveloppe avant la clôture.",
+        },
+      ],
+    },
+  },
+  {
     slug: "revue-annuelle-projets-ia-pme",
     title: "Revue annuelle de vos projets IA : comment faire le bilan et décider quoi poursuivre en 2027",
     seoTitle: "Revue annuelle projets IA PME 2027 : bilan en 4 étapes",
