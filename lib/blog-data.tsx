@@ -69,6 +69,243 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "ai-act-marquage-etiquetage-contenu-ia-pme-2-decembre",
+    title: "Étiquetage contenu IA : obligations PME au 2 décembre 2026",
+    seoTitle: "Étiquetage contenu IA PME : AI Act 2 décembre",
+    excerpt:
+      "AI Act : depuis le 2 décembre 2026, toute PME publiant du contenu IA doit afficher une mention visible. Guide pratique fournisseur vs déployeur, 4 étapes.",
+    content: `# Contenu généré par IA : obligations d'étiquetage PME au 2 décembre 2026
+
+**Qu'est-ce que l'obligation d'étiquetage des contenus IA au titre de l'AI Act ?** L'article 50 §4 du règlement (UE) 2024/1689 impose à toute entreprise qui publie des images, vidéos ou textes générés par un système d'intelligence artificielle d'afficher une mention claire et visible indiquant que ce contenu a été produit par IA. Cette obligation s'applique au déployeur, c'est-à-dire à l'entité qui met le contenu en ligne, et non à l'éditeur de l'outil. Elle est entrée en vigueur pour toutes les entreprises le 2 décembre 2026.
+
+Depuis le 2 décembre 2026, publier une image générée par IA sans mention visible destinée au public constitue une infraction à l'AI Act, passible d'une amende pouvant atteindre 15 millions d'euros ou 3 % du chiffre d'affaires mondial (article 99 du règlement (UE) 2024/1689). Ce chiffre mérite d'être mis en perspective : l'AI Office cible en priorité la conformité, pas la sanction immédiate des PME de bonne foi. Mais l'obligation, elle, est réelle et s'applique dès maintenant.
+
+Selon l'INSEE (INSEE Première n° 2061, juillet 2025), 28 % des entreprises françaises qui utilisent l'IA la mobilisent pour le marketing. Et selon Eurostat (Enquête sur l'utilisation des TIC dans les entreprises, 2025), le taux d'adoption de l'IA dans les entreprises françaises a quasi doublé en un an, passant de 9,91 % en 2024 à 18,16 % en 2025. Ce sont autant d'entreprises qui produisent des visuels Canva IA, des vidéos Sora, des images Midjourney pour leurs réseaux sociaux, sans toujours savoir qu'une obligation d'étiquetage les concerne directement.
+
+Cet article vous donne les clés pour comprendre ce que la loi exige, qui est responsable de quoi, et comment vous mettre en conformité en quelques heures.
+
+## Fournisseur ou déployeur : la distinction qui change tout
+
+La première confusion à dissiper : non, ce n'est pas "l'outil qui s'en charge". L'AI Act distingue deux obligations bien séparées, qui pèsent sur deux acteurs différents.
+
+**Quelle est la différence entre l'obligation du fournisseur et celle du déployeur ?** Le fournisseur est l'éditeur de l'outil IA (Canva, Adobe, OpenAI). Le déployeur est l'entreprise qui utilise l'outil pour produire du contenu et le publie. Ces deux acteurs ont des obligations distinctes, et aucun ne peut se substituer à l'autre.
+
+### L'obligation du fournisseur d'outil (article 50 §2)
+
+Les éditeurs d'outils IA générant des contenus synthétiques (images, vidéos, audio, texte) ont l'obligation d'intégrer dans leurs sorties un **marquage lisible par machine**. Concrètement, il s'agit de métadonnées techniques, souvent au format C2PA (standard porté par Adobe, Microsoft, OpenAI, Google, Meta et plus de 500 partenaires), qui "signent" le fichier à la source pour indiquer qu'il a été généré ou modifié par IA.
+
+Canva, Adobe Firefly, DALL-E (OpenAI) intègrent déjà ces métadonnées. L'article 111 §4 du règlement (modifié par le [règlement (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng)) accordait aux fournisseurs dont les outils étaient sur le marché avant le 2 août 2026 un délai supplémentaire pour se conformer. Cette période transitoire s'est terminée le 2 décembre 2026.
+
+> **A retenir.** Le marquage C2PA satisfait l'obligation du FOURNISSEUR de l'outil (art. 50 §2). Il ne dispense pas la PME de son obligation propre d'étiquetage visible (art. 50 §4).
+
+### L'obligation du déployeur : vous, quand vous publiez (article 50 §4)
+
+C'est ici que l'obligation vous concerne directement. Toute entreprise qui publie des images, vidéos ou textes générés ou manipulés par IA à destination du public est tenue d'indiquer clairement que ce contenu a été produit par IA. Cette obligation pèse sur le **déployeur**, c'est-à-dire celui qui met le contenu en ligne, pas sur celui qui a fabriqué l'outil.
+
+L'obligation couvre :
+
+- Les images générées par IA publiées sur votre site web ou vos réseaux sociaux
+- Les vidéos générées ou manipulées par IA (deepfakes au sens large : toute manipulation artificielle du visage, de la voix ou du corps d'une personne)
+- Les textes publiés avec l'intention d'informer le public sur des questions d'intérêt public (communiqués de presse, articles d'information) et entièrement générés par IA sans contrôle éditorial
+
+> **Ce que dit le texte.** L'article 50 §4 : "Les déployeurs d'un système d'IA qui génère ou manipule des images, des contenus audio ou vidéo constituant un deepfake divulguent que le contenu a été généré ou manipulé artificiellement." (Règlement (UE) 2024/1689, traduction libre)
+
+Les deux obligations coexistent sur le même fichier : l'outil l'a "signé" techniquement, et vous devez en plus l'afficher clairement pour vos lecteurs ou abonnés.
+
+## Quatre situations concrètes pour une PME
+
+Toutes les PME ne sont pas concernées de la même façon. Voici les quatre cas les plus courants.
+
+### Marketing et communication (risque maximal)
+
+**Le marketing est-il le domaine le plus exposé à l'obligation d'étiquetage ?** Oui. C'est le domaine où l'obligation est la plus immédiate et sans exception. L'INSEE confirme que 28 % des entreprises utilisant l'IA le font pour le marketing (publication octobre 2025) : visuels LinkedIn générés par Canva IA, images de produits retouchées par Adobe Firefly, vidéos promotionnelles produites avec Sora ou Runway.
+
+Dans ces situations, l'obligation d'étiquetage s'applique sans exception. La nature commerciale du contenu exclut l'exception artistique.
+
+Situations typiques :
+
+- Visuel de couverture LinkedIn ou Instagram généré par IA
+- Photo de produit retouchée par IA générative pour supprimer le fond ou modifier la mise en scène
+- Vidéo de présentation d'entreprise avec voix de synthèse ou visage généré
+
+### Communication RH et recrutement
+
+Les portraits de collaborateurs fictifs, les vidéos de témoignages générés, les avatars utilisés dans des campagnes de recrutement entrent dans le périmètre de l'article 50 §4. Si une PME utilise un outil d'IA générative pour produire le visage ou la voix d'une personne dans une vidéo, elle doit le signaler.
+
+Situations typiques :
+
+- Vidéo de recrutement avec un présentateur généré par IA
+- Photos de "collaborateurs" sur une page carrière, produites par IA générative
+- Avatar de DRH pour les communications internes en vidéo
+
+### Contenu éditorial et textes de blog
+
+**La relecture humaine d'un texte généré par IA suffit-elle pour éviter l'étiquetage ?** Uniquement pour les textes publiés avec l'intention d'informer le public sur des questions d'intérêt public. L'obligation est plus nuancée pour les textes. Elle s'applique aux textes publiés "dans le but d'informer le public sur des questions d'intérêt public". Un communiqué de presse entièrement généré par IA, sans aucune relecture humaine engageant la responsabilité éditoriale, entre dans ce périmètre.
+
+En revanche, si un texte généré par IA a été substantiellement relu, réécrit et validé par une personne dont la responsabilité éditoriale est engagée, l'exception prévue par l'article 50 §4 peut s'appliquer. Cette exception ne couvre pas les images ni les vidéos.
+
+> **Point clé.** La relecture humaine peut exempter un texte d'information de l'obligation d'étiquetage. Elle ne s'applique ni aux images, ni aux vidéos, ni aux contenus purement marketing.
+
+### Deepfakes de personnalités réelles : interdiction absolue
+
+Le 2 décembre 2026 marque aussi l'entrée en application d'une 9e pratique interdite (article 5 §1 ba du règlement, ajouté par le [règlement (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng)) : la création et la diffusion de deepfakes intimes de personnes identifiables sans leur consentement explicite. Ce n'est pas une obligation d'étiquetage, c'est une interdiction d'existence du contenu. Quelle que soit la mention affichée, ce type de contenu est interdit.
+
+> **Red flag.** Un deepfake d'un dirigeant, d'un collaborateur ou d'une personnalité publique dans un contexte intime, produit sans leur consentement explicite, est interdit depuis le 2 décembre 2026. Pas seulement à étiqueter : interdit. L'amende maximale pour violation de l'article 5 atteint 35 millions d'euros ou 7 % du chiffre d'affaires mondial (article 99 de l'AI Act).
+
+Ces deux obligations du 2 décembre sont distinctes et complémentaires : l'une porte sur ce que vous devez afficher quand vous publiez du contenu IA synthétique (art. 50 §4), l'autre interdit catégoriquement une catégorie de contenu (art. 5 §1 ba). Pour comprendre les autres pratiques interdites depuis le 2 août 2026, consultez notre article sur [les pratiques IA que votre PME n'a plus le droit d'utiliser](/blog/ai-act-article-5-pratiques-interdites-pme).
+
+## Ce qu'il faut afficher : formulation et emplacement
+
+### Pas de formule imposée, mais une exigence claire
+
+**Quelle formulation utiliser pour étiqueter un contenu IA et être conforme à l'AI Act ?** L'article 50 §4 n'impose pas de formulation exacte. Il exige que la divulgation soit "claire et visible". En pratique, plusieurs formulations sont acceptables :
+
+- "Visuel généré par IA"
+- "Image produite avec l'aide de l'intelligence artificielle"
+- "Contenu créé par IA générative"
+- "Cette vidéo a été générée ou manipulée par un système d'IA"
+
+La Commission européenne a mis à disposition des icônes standardisées dans son Code of Practice on Marking and Labelling of AI-generated Content (volontaire), qui sont utilisables par tout déployeur souhaitant une approche reconnue. Ces icônes sont conçues pour être immédiatement compréhensibles par un utilisateur non-technique.
+
+### Ce qui ne suffit pas
+
+Plusieurs pratiques observées sur le terrain ne satisfont pas à l'obligation :
+
+- Une mention dans les conditions générales d'utilisation du site
+- Un hashtag générique comme "#AI" sans précision sur le contenu concerné
+- Un avertissement accessible uniquement en cliquant sur un lien "mentions légales"
+- Des métadonnées C2PA non accompagnées d'une mention visible
+
+La mention doit être perceptible sans effort par un utilisateur ordinaire qui consulte le contenu. Sur un post Instagram, cela signifie une légende explicite ou un watermark textuel. Sur une page web, une mention sous l'image ou dans la légende suffit.
+
+### Lien avec l'article 50 §1 sur les chatbots
+
+Cette obligation d'étiquetage des contenus synthétiques (art. 50 §4) est distincte de l'obligation de transparence pour les chatbots (art. 50 §1), qui contraint les PME à indiquer que leur utilisateur interagit avec un système automatisé et non avec un humain. Si vous avez déployé un chatbot client, les règles applicables sont décrites dans notre article sur [ce qu'une PME doit afficher quand elle déploie un chatbot](/blog/transparence-ia-article-50-pme-chatbot).
+
+## Plan de conformité en 4 étapes
+
+**Combien de temps faut-il à une PME pour se mettre en conformité sur l'étiquetage des contenus IA ?** Pour une PME utilisant deux ou trois outils IA dans son marketing, six heures de travail suffisent à traiter sérieusement le sujet. Voici le plan d'action.
+
+1. **Inventaire (2 heures)** : listez tous les canaux publics (site, réseaux sociaux, newsletters, présentations clients) où votre entreprise publie des contenus générés ou modifiés par IA. Pour chaque canal, notez le type de contenu (image, vidéo, texte) et l'outil utilisé.
+
+2. **Vérification du marquage outil (1 heure)** : pour chaque outil identifié, vérifiez si les fichiers exportés contiennent déjà un marquage C2PA. Téléchargez un fichier exemple et soumettez-le sur contentcredentials.org/verify. Si le marquage est présent, l'obligation du fournisseur est remplie côté outil. Votre obligation d'étiquetage visible reste entière.
+
+3. **Ajout des mentions visibles (2 heures)** : ajoutez une mention claire sur chaque contenu concerné existant. Pour les contenus futurs, intégrez l'étiquetage dans votre processus de publication. Les icônes de la Commission européenne sont une option pratique et reconnue.
+
+4. **Documentation dans le registre IA (1 heure)** : consignez dans votre registre IA de gouvernance les usages actifs, les outils, les canaux de publication et la politique d'étiquetage retenue. Cette documentation constitue une preuve de bonne foi en cas de contrôle de l'AI Office.
+
+> **A retenir.** Six heures suffisent à une PME utilisant deux ou trois outils IA pour son marketing pour traiter ce sujet sérieusement. Ce n'est pas un chantier réglementaire lourd, c'est un processus à intégrer dans les habitudes de publication.
+
+Pour la partie documentation, le détail de ce que doit contenir un registre IA conforme est décrit dans notre article sur la [gouvernance IA en entreprise : registre, politique d'usage et DPO](/blog/gouvernance-ia-entreprise-registre-politique-dpo).
+
+## Les pièges à éviter
+
+Trois erreurs d'interprétation ressortent régulièrement sur ce sujet.
+
+### Croire que l'outil gère tout
+
+Le marquage technique intégré par Canva ou Adobe Firefly satisfait l'obligation du fournisseur d'outil. Il ne vous dispense pas de votre obligation de déployeur. Ces deux niveaux coexistent et ne s'annulent pas. Un contenu qui sort de Canva avec des métadonnées C2PA doit quand même être accompagné d'une mention visible quand vous le publiez.
+
+### Appliquer l'exception éditoriale aux images
+
+L'exception "relecture humaine" ne concerne que les textes publiés avec l'intention d'informer le public. Elle ne s'applique pas aux images, aux vidéos, aux contenus audio, ni aux contenus marketing dont le but n'est pas d'informer le public au sens journalistique du terme. Sur ce point, la lettre du texte est claire.
+
+### Confondre obligation d'étiquetage et interdiction de deepfakes
+
+L'obligation d'étiquetage (art. 50 §4) concerne le contenu synthétique publié avec l'accord des personnes éventuellement représentées. L'interdiction des deepfakes intimes non consentis (art. 5 §1 ba) concerne une catégorie de contenu qui ne peut tout simplement pas exister, quelle que soit la mention affichée. Ce sont deux régimes juridiques distincts.
+
+Pour mémoriser la différence :
+
+- **Obligation art. 50 §4** : vous pouvez publier le contenu, mais vous devez afficher une mention visible
+- **Interdiction art. 5 §1 ba** : le contenu ne doit pas exister, l'étiquetage ne change rien à l'infraction
+- **Sanction art. 50** : jusqu'à 15 M€ ou 3 % du CA mondial
+- **Sanction art. 5** : jusqu'à 35 M€ ou 7 % du CA mondial (plafond supérieur car infraction plus grave)
+
+Pour l'ensemble du cadre réglementaire applicable à votre PME, notre [guide AI Act PME 2026](/blog/ai-act-pme-guide-2026) reste la référence de cluster.
+
+## Questions fréquentes
+
+### Une PME qui utilise Canva IA pour ses visuels Instagram doit-elle ajouter une mention visible ?
+
+Oui. Canva intègre un marquage technique dans les métadonnées du fichier (standard C2PA), mais ce marquage est lisible par machine, pas par le public. L'article 50 §4 de l'AI Act oblige la PME qui publie le visuel à ajouter une mention visible (par exemple : "Visuel généré par IA") sur le post ou la page où l'image apparaît. Les deux obligations coexistent et ne s'annulent pas.
+
+### L'exception pour les œuvres artistiques couvre-t-elle la publicité marketing ?
+
+Non, dans la grande majorité des cas. L'exception artistique de l'article 50 §4 vise les œuvres dont la nature fictive ou satirique est évidente pour tout public. Une publicité pour un produit ou un service ne remplit généralement pas ce critère : son but est précisément de paraître réelle et crédible. L'obligation d'étiquetage s'applique donc pleinement aux visuels et vidéos marketing générés par IA.
+
+### Que se passe-t-il si mon outil IA intègre déjà les Content Credentials (C2PA) ?
+
+Le marquage C2PA satisfait l'obligation du FOURNISSEUR de l'outil (article 50 §2 de l'AI Act). Cela ne dispense pas la PME de son obligation de DÉPLOYEUR (article 50 §4) : afficher une mention lisible par le public. Vous pouvez vérifier si un fichier contient un marquage C2PA sur contentcredentials.org/verify, mais cette étape ne remplace pas l'ajout d'une mention visible sur votre site ou vos réseaux.
+
+### La relecture humaine d'un texte généré par IA suffit-elle pour éviter l'obligation d'étiquetage ?
+
+Uniquement pour les textes publiés avec l'intention d'informer le public sur des sujets d'intérêt public (communiqués de presse, articles d'information). Dans ce cas précis, l'article 50 §4 prévoit une exception si le texte a fait l'objet d'un contrôle éditorial engageant la responsabilité de la personne qui publie. Cette exception ne s'applique ni aux images ni aux vidéos, et ne couvre pas les contenus marketing ou RH.
+
+### Quelle formulation exacte faut-il utiliser pour être conforme ?
+
+L'article 50 §4 n'impose pas de formule fixe. Il exige que la divulgation soit claire et visible. Des formulations comme "Visuel généré par IA", "Image produite avec l'aide de l'IA" ou "Contenu créé par IA générative" sont acceptables. La Commission européenne a également mis à disposition des icônes standardisées dans son Code of Practice on Marking and Labelling. L'essentiel : la mention doit être lisible par un utilisateur ordinaire sans effort particulier.
+
+## Passez de la théorie à l'action
+
+L'étiquetage des contenus est l'obligation AI Act la plus immédiate pour une PME active sur les réseaux sociaux ou le web. Mais elle n'est qu'un des volets de votre conformité : registre IA, obligations de l'article 4, usages à haut risque dans vos processus internes. Identifier l'ensemble de ce périmètre en une fois évite de traiter chaque obligation dans l'urgence.
+
+Smart Impulsion propose la Smart Analyse : en une demi-journée à une journée, sur un seul de vos processus ou sur votre périmètre compliance IA global, vous obtenez une cartographie des obligations qui vous concernent réellement et un plan d'action priorisé. Tarif fixe, de 1 000 à 2 000 € HT.
+
+[Découvrir la Smart Analyse](/services/audit)`,
+    author: "Laurent Bouzon",
+    date: "1 decembre 2026",
+    dateISO: "2026-12-01",
+    readTime: "11 min",
+    category: "Compliance & AI Act",
+    image: "/ai-act-marquage-etiquetage-contenu-ia-pme-2-decembre-hero.png",
+    imageAlt: "Image d'illustration pour l'article \"Étiquetage contenu IA : obligations PME au 2 décembre 2026\"",
+    faq: [
+      {
+        question: "Une PME qui utilise Canva IA pour ses visuels Instagram doit-elle ajouter une mention visible ?",
+        answer: "Oui. Canva intègre un marquage technique dans les métadonnées du fichier (standard C2PA), mais ce marquage est lisible par machine, pas par le public. L'article 50 §4 de l'AI Act oblige la PME qui publie le visuel à ajouter une mention visible (par exemple : « Visuel généré par IA ») sur le post ou la page où l'image apparaît. Les deux obligations coexistent et ne s'annulent pas.",
+      },
+      {
+        question: "L'exception pour les œuvres artistiques couvre-t-elle la publicité marketing ?",
+        answer: "Non, dans la grande majorité des cas. L'exception artistique de l'article 50 §4 vise les œuvres dont la nature fictive ou satirique est évidente pour tout public. Une publicité pour un produit ou un service ne remplit généralement pas ce critère : son but est précisément de paraître réelle et crédible. L'obligation d'étiquetage s'applique donc pleinement aux visuels et vidéos marketing générés par IA.",
+      },
+      {
+        question: "Que se passe-t-il si mon outil IA intègre déjà les Content Credentials (C2PA) ?",
+        answer: "Le marquage C2PA satisfait l'obligation du FOURNISSEUR de l'outil (article 50 §2 de l'AI Act). Cela ne dispense pas la PME de son obligation de DÉPLOYEUR (article 50 §4) : afficher une mention lisible par le public. Vous pouvez vérifier si un fichier contient un marquage C2PA sur contentcredentials.org/verify, mais cette étape ne remplace pas l'ajout d'une mention visible sur votre site ou vos réseaux.",
+      },
+      {
+        question: "La relecture humaine d'un texte généré par IA suffit-elle pour éviter l'obligation d'étiquetage ?",
+        answer: "Uniquement pour les textes publiés avec l'intention d'informer le public sur des sujets d'intérêt public (communiqués de presse, articles d'information). Dans ce cas précis, l'article 50 §4 prévoit une exception si le texte a fait l'objet d'un contrôle éditorial engageant la responsabilité de la personne qui publie. Cette exception ne s'applique ni aux images ni aux vidéos, et ne couvre pas les contenus marketing ou RH.",
+      },
+      {
+        question: "Quelle formulation exacte faut-il utiliser pour être conforme ?",
+        answer: "L'article 50 §4 n'impose pas de formule fixe. Il exige que la divulgation soit claire et visible. Des formulations comme « Visuel généré par IA », « Image produite avec l'aide de l'IA » ou « Contenu créé par IA générative » sont acceptables. La Commission européenne a également mis à disposition des icônes standardisées dans son Code of Practice on Marking and Labelling of AI-generated Content. L'essentiel : la mention doit être lisible par un utilisateur ordinaire sans effort particulier.",
+      },
+    ],
+    howTo: {
+      name: "Plan de mise en conformité AI Act étiquetage contenu",
+      description: "Méthode en 4 étapes pour qu'une PME respecte ses obligations d'étiquetage des contenus générés par IA, de l'inventaire des canaux à la documentation dans le registre IA.",
+      totalTime: "PT8H",
+      steps: [
+        {
+          name: "Inventaire des canaux et contenus IA",
+          text: "Listez tous les canaux publics (site, réseaux sociaux, newsletters, présentations clients) où votre entreprise publie des contenus générés ou retouchés par IA. Notez pour chacun le type de contenu (image, vidéo, texte) et l'outil utilisé. Durée estimée : 2 heures.",
+        },
+        {
+          name: "Vérification du marquage technique de l'outil",
+          text: "Pour chaque outil identifié (Canva, Adobe Firefly, Midjourney, DALL-E, Sora, etc.), vérifiez si les fichiers exportés intègrent un marquage C2PA. Téléchargez un fichier exemple et soumettez-le sur contentcredentials.org/verify. Cette étape confirme que l'obligation FOURNISSEUR (art. 50 §2) est remplie côté outil, sans vous dispenser de l'obligation DÉPLOYEUR. Durée estimée : 1 heure.",
+        },
+        {
+          name: "Ajout des mentions visibles sur les contenus publiés",
+          text: "Ajoutez une mention claire et visible sur chaque contenu concerné : légende de post, alt text enrichi, bas de page d'article, watermark textuel sur les visuels. Utilisez les icônes standardisées de la Commission européenne si vous souhaitez une approche reconnue. Durée estimée : 2 heures pour les contenus existants, 15 minutes par contenu futur une fois le process rodé.",
+        },
+        {
+          name: "Documentation dans le registre IA",
+          text: "Consignez dans votre registre IA de gouvernance les usages IA générative actifs, les outils, les canaux de publication et la politique d'étiquetage retenue. Cette documentation constitue une preuve de bonne foi en cas de contrôle de l'AI Office. Durée estimée : 1 heure.",
+        },
+      ],
+    },
+  },
+  {
     slug: "budget-ia-2027-pme-integrer-cycle-budgetaire",
     title: "Budget IA 2027 : l'intégrer dans votre cycle budgetaire PME",
     seoTitle: "Budget IA 2027 PME : méthode budgétaire",
