@@ -69,6 +69,250 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "competences-ia-recruter-pme-2027-fiches-de-poste",
+    title: "Compétences IA à recruter en PME en 2027 : le guide pour rédiger vos fiches de poste",
+    seoTitle: "Compétences IA à recruter en PME en 2027 : fiches de poste",
+    excerpt:
+      "Quelles compétences IA exiger dans vos recrutements 2027 en PME ? 3 types de postes non-tech, formulations concrètes et impact du Plan Impulsion IA.",
+    content: `# Compétences IA à recruter en PME en 2027 : comment rédiger vos fiches de poste
+
+Vous recrutez en décembre 2026 pour des postes à pourvoir en 2027. Et vous vous posez une question que peu de concurrents se posent encore : faut-il intégrer des critères IA dans vos fiches de poste, et si oui, lesquels ?
+
+Selon le Baromètre France Num 2026, 40 % des TPE-PME françaises utilisent désormais au moins une solution d'IA, soit 14 points de plus en un an. Le bassin de candidats qui ont déjà pratiqué l'IA dans un contexte professionnel s'est donc considérablement élargi. Dans le même temps, l'APEC révèle que seulement 29 % des cadres ont bénéficié d'une formation IA formelle en 2026, alors que 50 % en utilisent une au moins une fois par semaine (Source : APEC, Les cadres et l'IA 2026). Traduction : les candidats qui utilisent l'IA réellement sont souvent ceux qui l'ont apprise sur le tas, pas ceux qui ont coché une case de formation.
+
+Ce décalage formation-usage change l'équation du recrutement. Il ne s'agit plus d'exiger un diplôme ou une certification IA introuvable. Il s'agit de formuler des critères mesurables par l'usage. Et de ne pas tomber dans le piège des formulations creuses qui attirent les mauvais candidats tout en faisant fuir les bons.
+
+Trois questions méritent une réponse précise avant vos recrutements 2027 : quels critères IA intégrer concrètement dans vos fiches de poste pour des profils non-tech (commercial, gestionnaire, responsable opérationnel), comment éviter les formulations vides qui ne servent ni vous ni les candidats, et ce que le Plan Impulsion IA 2027 (Ministère du Travail, septembre 2026) change dans le bassin de candidats disponibles dès février 2027. Pour une vue d'ensemble sur [par où commencer avec l'IA en PME](/blog/ia-pour-pme-guide), consultez le guide pilier de ce cluster.
+
+## Pourquoi les fiches de poste changent en 2027
+
+**En 2027, les grandes entreprises intègrent massivement les compétences IA dans leurs critères de recrutement.** Les PME peuvent prendre une avance décisive en anticipant ce mouvement dès maintenant, sur des profils non-tech accessibles.
+
+Le marché de l'emploi suit toujours le marché de l'usage, avec un décalage de douze à dix-huit mois. Les grandes entreprises ont pris leur virage : selon l'APEC, 53 % d'entre elles déclarent vouloir donner plus de poids aux compétences IA dans leurs futurs recrutements de cadres (Source : APEC, Les cadres et l'IA 2026). Les PME sont en train de faire le même chemin, mais avec un avantage : elles peuvent se positionner sur des candidats que les grands groupes ne savent pas encore évaluer.
+
+> 66 % des cadres estiment que la maîtrise des outils IA sera une compétence importante pour leur avenir professionnel (Source : APEC, Les cadres et l'IA 2026).
+
+Ce chiffre dit quelque chose d'important du côté des candidats : ils savent que l'IA compte. Ceux qui l'utilisent vraiment attendent des employeurs qui comprennent ce que ça signifie concrètement. Une fiche de poste qui formule ce critère de façon précise est un signal de crédibilité.
+
+Trois raisons font que 2027 est le bon moment pour intégrer ces critères :
+
+1. Le bassin de candidats non-tech avec une pratique IA réelle atteint une masse critique, selon le Baromètre France Num 2026 (40 % des TPE-PME utilisent l'IA).
+2. Le Plan Impulsion IA 2027 (Ministère du Travail, septembre 2026) va structurer et qualifier ce bassin dès janvier 2027, via la plateforme Explore IA et la certification nationale CPF.
+3. Vos concurrents tardent encore. Anticiper maintenant, c'est recruter avant la compétition sur ces profils.
+
+Avant de rédiger votre fiche de poste, il est utile de connaître [votre niveau de maturité IA actuel](/blog/maturite-ia-pme-autodiagnostic) : les compétences à recruter dépendent directement des processus que vous voulez outiller.
+
+### Ce que l'IA change réellement pour vos postes existants
+
+**La transformation des postes existants et les critères d'embauche sont les deux faces d'un même mouvement.** Comprendre comment l'IA modifie vos postes actuels est le préalable pour définir ce que vous devez recruter demain.
+
+Pour bien comprendre pourquoi les critères de recrutement évoluent, il faut avoir en tête [ce que l'IA change concrètement pour vos postes actuels](/blog/ia-emploi-pme-transformation-postes). Un poste évolue en interne : vous avez besoin que le prochain recrutement parte d'un niveau plus élevé.
+
+## Le piège des formulations creuses
+
+**Les formulations IA vagues dans les fiches de poste n'attirent pas les bons candidats et ne vous donnent aucun critère évaluable en entretien.** La règle est simple : un critère IA utile est toujours lié à un usage métier précis.
+
+Ouvrez les offres d'emploi publiées entre septembre et novembre 2026. Vous y trouvez des formulations comme :
+
+- "Bonne connaissance des outils IA" (trop vague pour évaluer quoi que ce soit)
+- "Sensibilité aux nouvelles technologies" (ne dit rien sur un usage réel)
+- "Capacité à s'adapter aux évolutions numériques" (peut désigner n'importe quel candidat)
+- "À l'aise avec les outils digitaux et l'intelligence artificielle" (aucune mesurabilité)
+
+Ces formulations ne servent à rien. Elles n'attirent pas les bons candidats. Elles n'écartent pas les mauvais. Et elles ne vous donnent aucun critère évaluable en entretien.
+
+> Un candidat qui cite son abonnement ChatGPT sur son CV n'a pas nécessairement une compétence IA utile pour votre poste. Un candidat qui vous décrit comment il rédige ses devis deux fois plus vite depuis six mois, oui.
+
+### Les deux règles d'une bonne formulation IA dans une fiche de poste
+
+La première règle : le critère doit pouvoir être évalué en entretien en moins de vingt minutes, sans équipement spécial. Une mise en situation sur un outil accessible suffit.
+
+La deuxième règle : le critère doit correspondre à un usage qui se répète au moins deux fois par semaine dans le poste. Pas un usage exceptionnel, pas une curiosité.
+
+## Fiche de poste commercial et avant-vente
+
+**Pour un commercial en PME B2B, les compétences IA prioritaires portent sur trois activités : la préparation des rendez-vous, la production des comptes-rendus et la rédaction des propositions.** Ces tâches sont répétitives, chronophages, et l'IA peut y diviser par deux le temps passé.
+
+### Les compétences IA à formuler
+
+Pour un poste commercial en PME B2B, les usages IA qui produisent un effet mesurable sont concentrés sur ces trois activités. Ce sont des tâches répétitives, chronophages, et peu différenciantes sur le fond.
+
+Formulations à intégrer dans la fiche de poste :
+
+- "Capacité à produire un compte-rendu de rendez-vous structuré en moins de dix minutes avec l'aide d'un outil IA, sans passer par une relecture de notes manuscrites"
+- "Maîtrise de la recherche d'information assistée par IA pour préparer un entretien prospect ou qualifier une opportunité"
+- "Capacité à rédiger une proposition commerciale type à partir d'un brief de dix lignes, avec correction et personnalisation autonomes"
+
+> Ces formulations s'évaluent en entretien par une mise en situation de quinze à vingt minutes. Vous donnez le brief au candidat, vous lui laissez accéder à l'outil de son choix, et vous regardez comment il travaille, pas seulement ce qu'il produit.
+
+### Ce que vous ne devez pas mettre
+
+Pour ce poste, les formulations à éviter absolument : tout ce qui touche à l'automatisation commerciale, à l'analyse prédictive de portefeuille, ou à des outils CRM IA spécifiques. Ces angles vous feraient sortir de votre périmètre de recrutement non-tech et entrer dans un territoire qui n'est pas celui d'une PME sans équipe IT dédiée.
+
+### Signal d'alerte en entretien
+
+Un candidat qui vous explique longuement comment l'IA va révolutionner le métier de commercial sans pouvoir vous montrer un compte-rendu qu'il a produit en dix minutes n'a pas la compétence. L'usage prime sur le discours.
+
+## Fiche de poste gestionnaire administratif
+
+**Pour un gestionnaire administratif ou assistant de direction, les compétences IA prioritaires couvrent trois usages : la synthèse de documents, la structuration de réponses courantes et l'automatisation des tâches de mise en forme.** Ces usages sont accessibles sans formation technique et produisent des gains visibles en quelques semaines.
+
+### Les compétences IA à formuler
+
+Pour un poste de gestion administrative ou d'assistant de direction, les gains IA les plus importants portent sur ces trois usages.
+
+Formulations à intégrer dans la fiche de poste :
+
+- "Capacité à synthétiser un document de dix pages en un résumé structuré de dix lignes avec un outil IA, en identifiant les points d'action"
+- "Maîtrise de la rédaction assistée par IA pour des courriers, emails et comptes-rendus de réunion standardisés"
+- "Capacité à paramétrer une routine simple d'automatisation de tâches répétitives (classement, mise en forme, extraction de données) sans compétence de programmation"
+
+> Le dernier critère est volontairement accessible. Des outils comme les fonctions IA intégrées aux suites bureautiques permettent ce type d'automatisation sans une seule ligne de code. Il s'agit de tester si le candidat a déjà exploré ces fonctions, pas s'il sait programmer.
+
+### Mettre en situation sans complexifier
+
+La mise en situation pour ce profil peut être très simple : vous fournissez un compte-rendu de réunion de deux pages brut et un contrat de prestation d'une page. Vous demandez au candidat de produire, avec l'outil de son choix, un résumé du compte-rendu et une liste de questions à poser avant de signer. Vingt minutes. Vous évaluez la pertinence des questions, pas la performance de l'outil.
+
+## Fiche de poste responsable d'équipe opérationnelle
+
+**Pour un responsable d'équipe opérationnelle (atelier, logistique, SAV), les compétences IA pertinentes portent sur le reporting, la communication interne et la documentation de procédures.** Ces trois activités représentent une part significative du temps passé hors production directe.
+
+### Les compétences IA à formuler
+
+C'est le profil pour lequel les dirigeants hésitent le plus à intégrer des critères IA. À tort. Un responsable d'atelier, un chef d'équipe logistique ou un responsable SAV passe une partie significative de son temps sur du reporting, de la communication interne et de la documentation de procédures.
+
+Formulations à intégrer dans la fiche de poste :
+
+- "Capacité à produire un rapport d'activité hebdomadaire structuré à partir de données terrain, avec l'assistance d'un outil IA, en moins de trente minutes"
+- "À l'aise avec l'utilisation d'un assistant IA pour rédiger ou mettre à jour une procédure ou une fiche d'intervention"
+- "Capacité à lire et interpréter un tableau de bord généré automatiquement par un outil de reporting, sans formation technique préalable"
+
+> Ces trois critères ne supposent pas que le candidat ait utilisé ces outils dans son poste précédent. Ils supposent qu'il soit à l'aise avec le principe, qu'il n'ait pas de résistance à la nouveauté, et qu'il soit capable d'apprendre en deux à trois heures de pratique. C'est ce que vous évaluez en entretien.
+
+### Ce qui différencie un bon candidat sur ce profil
+
+- **Signal négatif** : "je fais ça très bien sans IA" : résistance de principe, pas d'ouverture
+- **Signal neutre** : "j'adore l'IA, j'en suis passionné" : enthousiasme sans usage concret vérifiable
+- **Signal positif** : "j'ai commencé à utiliser un outil de rédaction automatique pour mes comptes-rendus il y a trois mois, ça me fait gagner vingt minutes par semaine, j'ai encore du mal avec les tableaux mais je m'y mets" : précision, honnêteté, usage partiel réel
+
+Cette précision et cette honnêteté sur un usage partiel valent bien plus qu'une maîtrise théorique affichée. Pour une réflexion complémentaire sur [comment utiliser l'IA dans votre processus de recrutement](/blog/ia-recrutement-pme-guide-decision) lui-même, un article dédié couvre cette question.
+
+## Ce que le Plan Impulsion IA 2027 change
+
+**Le Plan Impulsion IA 2027 (Ministère du Travail, septembre 2026) introduit trois dispositifs concrets qui vont modifier le marché des candidats dès le premier trimestre 2027.** Pour les PME recrutantes, c'est une fenêtre d'opportunité : anticiper ces critères maintenant, c'est être prêt à évaluer les candidats qualifiés quand ils arrivent.
+
+**Explore IA, lancement janvier 2027.** Cette plateforme de sensibilisation en libre accès, développée par France Num en partenariat avec le Ministère du Travail, cible les actifs peu ou pas formés à l'IA. Elle va qualifier des candidats qui n'ont pas eu accès à une formation entreprise mais qui ont un usage personnel réel. Pour vous, c'est un signal : des candidats issus de PME sans culture IA vont arriver avec un premier niveau de pratique certifiée.
+
+**La certification nationale d'État "Utiliser l'IA dans son activité professionnelle".** Éligible au CPF, cette certification est prévue pour le premier trimestre 2027 avec dépôt à France Compétences. Elle va créer une preuve documentée de compétence IA pour des profils non-tech. Dans vos fiches de poste 2027, vous pourrez référencer cette certification comme critère optionnel valorisant, sans l'exiger.
+
+**408 task forces France Travail et le kit Recrut'IA.** Ces task forces ont pour mission de sensibiliser les TPE-PME aux compétences IA dans le recrutement et d'outiller les conseillers France Travail pour accompagner les PME dans la définition de leurs critères. Concrètement : si vous travaillez avec un conseiller France Travail pour un recrutement, vous pouvez lui demander d'intégrer les critères IA que vous avez définis dès maintenant.
+
+> Le Plan Impulsion IA 2027 n'est pas une contrainte réglementaire pour votre recrutement. Les obligations de l'AI Act (Règlement (UE) 2024/1689) sur les outils IA utilisés dans le recrutement (annexe III, emploi) ont été reportées au 2 décembre 2027 par le Digital Omnibus (Règlement (UE) 2026/1744). Ce plan est une opportunité de sourcing : il structure et qualifie un bassin de candidats non-tech qui existait mais restait invisible.
+
+Les principaux chantiers du Plan Impulsion IA 2027 en matière de recrutement et de compétences :
+
+- Plateforme Explore IA (jan 2027) : sensibilisation des actifs peu formés, en libre accès, pilotée par France Num
+- Certification nationale CPF (T1 2027) : qualification documentée des candidats non-tech, dépôt France Compétences
+- Kit Recrut'IA via 408 task forces France Travail : accompagnement des PME recrutantes dans la définition des critères IA
+- Dispositif Impulsion IA RH pour les TPE-PME, incluant des ressources sectorielles
+
+*(Source : Plan Impulsion IA, Ministère du Travail, septembre 2026)*
+
+Pour vous, le calendrier est favorable. Vous rédigez vos fiches de poste en décembre 2026. Les candidats qualifiés par ces dispositifs arrivent en flux à partir de février-mars 2027. Anticiper les critères maintenant, c'est être prêt à les évaluer quand ils se présentent. Si vous vous interrogez parallèlement sur les objectifs IA à fixer à vos collaborateurs existants, l'article dédié sur [fixer des objectifs IA dans vos entretiens annuels](/blog/objectifs-ia-entretiens-annuels-pme) couvre cette question pour la saison des entretiens en cours.
+
+## Passez de la théorie à l'action
+
+**Avant de savoir quel niveau de compétence IA recruter, vous devez savoir précisément quel processus vous voulez outiller.** C'est ce préalable qui détermine si les critères de votre fiche de poste sont pertinents ou surdimensionnés.
+
+Vous savez désormais quels critères IA intégrer dans vos fiches de poste pour trois types de profils non-tech. Mais un problème pratique reste entier : avant de savoir quel niveau de compétence IA recruter, vous devez savoir précisément quel processus vous voulez outiller.
+
+Un commercial IA-compétent n'apporte de valeur que si vous avez décidé lequel de vos processus commerciaux justifie cet investissement. Un gestionnaire IA-compétent ne change rien si les documents qu'il synthétise ne sont pas ceux qui font perdre du temps à votre équipe en ce moment.
+
+> La question n'est pas seulement "qui recruter" : c'est "pour quel processus recruter, et avec quel niveau de maturité IA de mon côté pour accueillir cette compétence".
+
+C'est exactement ce que couvre la **Smart Analyse** proposée par Smart Impulsion : un audit ciblé d'une demi-journée à une journée sur un seul processus, à 1 000 à 2 000 € HT. En partant du processus que vous voulez outiller, vous identifiez le niveau de compétence IA dont vous avez réellement besoin dans le recrutement. Pas plus, pas moins. Et vous rédigez votre fiche de poste avec une cible précise, pas une formulation creuse.
+
+[En savoir plus sur la Smart Analyse](/services/audit)
+
+## Questions fréquentes
+
+### Quelles compétences IA mettre dans une fiche de poste pour un commercial en PME ?
+
+Pour un commercial en PME, trois compétences IA concrètes méritent d'être formulées dans la fiche de poste : la capacité à produire un compte-rendu de rendez-vous structuré en moins de dix minutes avec un outil IA, la maîtrise de la recherche d'information assistée par IA pour préparer un entretien prospect, et la capacité à rédiger une proposition commerciale à partir d'un brief. Ces compétences sont évaluables en entretien par une mise en situation de quinze minutes. Source : APEC, Les cadres et l'IA 2026.
+
+### Faut-il recruter des personnes IA-compétentes ou former les collaborateurs en poste ?
+
+Les deux ne s'excluent pas, mais la priorité dépend de votre horizon. Si le poste est à fort turnover ou que vous recrutez sur un profil junior, intégrer un critère IA dans la fiche de poste est un gain immédiat. Pour les collaborateurs en poste, une formation ciblée sur les usages métier est souvent plus rapide. Le Plan Impulsion IA 2027 (Ministère du Travail) élargit les deux options : la certification nationale CPF et les 408 task forces France Travail facilitent le sourcing comme la montée en compétence interne.
+
+### Comment évaluer la compétence IA d'un candidat lors d'un entretien ?
+
+Évitez les questions théoriques du type "connaissez-vous ChatGPT". Proposez plutôt une mise en situation de quinze à vingt minutes avec un outil IA réel. Exemple pour un gestionnaire : "résumez ce contrat de trois pages avec l'outil IA de votre choix et identifiez les deux points d'attention". Ce que vous évaluez : la capacité à formuler une demande pertinente, à relire le résultat de façon critique, et à corriger. Selon l'APEC 2026, 50 % des cadres utilisent l'IA au moins une fois par semaine, donc les candidats ayant un usage réel existent.
+
+### Qu'est-ce que le Plan Impulsion IA 2027 change pour le recrutement en PME ?
+
+Le Plan Impulsion IA 2027 (Ministère du Travail, septembre 2026) introduit trois dispositifs concrets : la plateforme Explore IA (lancement janvier 2027) pour les actifs sans formation, une certification nationale d'État "Utiliser l'IA dans son activité professionnelle" éligible au CPF, et 408 task forces France Travail déployant le kit Recrut'IA auprès des PME. Concrètement pour votre recrutement : le bassin de candidats non-tech avec une pratique IA documentée va s'élargir dès le premier trimestre 2027. Anticiper ce critère maintenant vous donne une avance sur vos concurrents.
+
+### Un opérateur de production a-t-il besoin de compétences IA en 2027 ?
+
+Pas de la même façon qu'un commercial ou un gestionnaire. Pour un opérateur ou un chef d'atelier, les compétences IA pertinentes sont : lire et interpréter un tableau de bord généré par un outil de reporting IA, signaler une anomalie de façon structurée pour alimenter un système d'analyse, et utiliser un assistant IA pour rédiger une procédure ou un compte-rendu d'intervention. Ces compétences ne requièrent aucune formation technique. Elles sont accessibles en quelques heures de pratique et peuvent être intégrées dès la fiche de poste de responsable d'équipe.`,
+    author: "Laurent Bouzon",
+    date: "3 decembre 2026",
+    dateISO: "2026-12-03",
+    readTime: "9 min",
+    category: "IA & PME",
+    image: "/competences-ia-recruter-pme-2027-fiches-de-poste-hero.png",
+    imageAlt: "Image d'illustration pour l'article \"Compétences IA à recruter en PME en 2027 : le guide pour rédiger vos fiches de poste\"",
+    faq: [
+      {
+        question: "Quelles compétences IA mettre dans une fiche de poste pour un commercial en PME ?",
+        answer: "Pour un commercial en PME, trois compétences IA concrètes méritent d'être formulées dans la fiche de poste : la capacité à produire un compte-rendu de rendez-vous structuré en moins de dix minutes avec un outil IA, la maîtrise de la recherche d'information assistée par IA pour préparer un entretien prospect, et la capacité à rédiger une proposition commerciale à partir d'un brief. Ces compétences sont évaluables en entretien par une mise en situation de quinze minutes. Source : APEC, Les cadres et l'IA 2026.",
+      },
+      {
+        question: "Faut-il recruter des personnes IA-compétentes ou former les collaborateurs en poste ?",
+        answer: "Les deux ne s'excluent pas, mais la priorité dépend de votre horizon. Si le poste est à fort turnover ou que vous recrutez sur un profil junior, intégrer un critère IA dans la fiche de poste est un gain immédiat. Pour les collaborateurs en poste, une formation ciblée sur les usages métier est souvent plus rapide. Le Plan Impulsion IA 2027 (Ministère du Travail) élargit les deux options : la certification nationale CPF et les 408 task forces France Travail facilitent le sourcing comme la montée en compétence interne.",
+      },
+      {
+        question: "Comment évaluer la compétence IA d'un candidat lors d'un entretien ?",
+        answer: "Évitez les questions théoriques du type 'connaissez-vous ChatGPT'. Proposez plutôt une mise en situation de quinze à vingt minutes avec un outil IA réel. Exemple pour un gestionnaire : 'résumez ce contrat de trois pages avec l'outil IA de votre choix et identifiez les deux points d'attention'. Ce que vous évaluez : la capacité à formuler une demande pertinente, à relire le résultat de façon critique, et à corriger. Selon l'APEC 2026, 50 % des cadres utilisent l'IA au moins une fois par semaine, donc les candidats ayant un usage réel existent.",
+      },
+      {
+        question: "Qu'est-ce que le Plan Impulsion IA 2027 change pour le recrutement en PME ?",
+        answer: "Le Plan Impulsion IA 2027 (Ministère du Travail, septembre 2026) introduit trois dispositifs concrets : la plateforme Explore IA (lancement janvier 2027) pour les actifs sans formation, une certification nationale d'État 'Utiliser l'IA dans son activité professionnelle' éligible au CPF, et 408 task forces France Travail déployant le kit Recrut'IA auprès des PME. Concrètement pour votre recrutement : le bassin de candidats non-tech avec une pratique IA documentée va s'élargir dès le premier trimestre 2027. Anticiper ce critère maintenant vous donne une avance sur vos concurrents.",
+      },
+      {
+        question: "Un opérateur de production a-t-il besoin de compétences IA en 2027 ?",
+        answer: "Pas de la même façon qu'un commercial ou un gestionnaire. Pour un opérateur ou un chef d'atelier, les compétences IA pertinentes sont : lire et interpréter un tableau de bord généré par un outil de reporting IA, signaler une anomalie de façon structurée pour alimenter un système d'analyse, et utiliser un assistant IA pour rédiger une procédure ou un compte-rendu d'intervention. Ces compétences ne requièrent aucune formation technique. Elles sont accessibles en quelques heures de pratique et peuvent être intégrées dès la fiche de poste de responsable d'équipe.",
+      },
+    ],
+    howTo: {
+      name: "Comment recruter des collaborateurs avec des compétences IA en PME",
+      description: "Guide pour intégrer des compétences IA dans vos fiches de poste 2027 (postes non-tech)",
+      totalTime: "PT30M",
+      steps: [
+        {
+          name: "Évaluer la maturité IA de votre PME",
+          text: "Réalisez un autodiagnostic de maturité IA pour identifier les processus à outiller et cibler les postes où les compétences IA apportent un gain mesurable",
+        },
+        {
+          name: "Identifier les postes à fort levier IA",
+          text: "Priorisez trois types de postes non-tech : commercial ou avant-vente, gestionnaire administratif, responsable d'équipe opérationnelle",
+        },
+        {
+          name: "Formuler les compétences IA dans les fiches de poste",
+          text: "Rédigez des formulations mesurables et évaluables en entretien : un critère IA doit pouvoir être testé en mise en situation de quinze à vingt minutes maximum",
+        },
+        {
+          name: "Intégrer les certifications Plan Impulsion IA 2027",
+          text: "Référencez la certification nationale d'État 'Utiliser l'IA dans son activité professionnelle' (éligible CPF, dépôt France Compétences T1 2027) comme critère optionnel valorisant",
+        },
+        {
+          name: "Évaluer le candidat en entretien par mise en situation",
+          text: "Proposez un exercice pratique de quinze à vingt minutes avec un outil IA réel : ce que vous évaluez est la capacité à formuler, relire et corriger, pas la maîtrise théorique",
+        },
+      ],
+    },
+  },
+  {
     slug: "objectifs-ia-entretiens-annuels-pme",
     title: "Objectifs IA dans les entretiens annuels : comment les fixer concrètement dans votre PME",
     seoTitle: "Objectifs IA en entretien annuel : méthode pour PME",
