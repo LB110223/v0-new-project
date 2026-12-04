@@ -69,6 +69,255 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "preparer-audit-ia-pme",
+    title: "Préparer son audit IA en PME : ce que rassembler, qui mobiliser, en combien de temps",
+    seoTitle: "Préparer son audit IA en PME : checklist et délais réalistes",
+    excerpt:
+      "Organigramme, processus, outils : les 3 pièces bloquantes à réunir avant votre audit IA, qui collecte quoi, et comment être prêt en 10 jours ouvrés.",
+    content: `58 % des dirigeants de PME et ETI considèrent l'IA comme une question de survie à 3 ou 5 ans, selon [Bpifrance Le Lab (2025)](https://presse.bpifrance.fr/lia-dans-les-pme-et-eti-francaises-une-revolution-tranquille). Pourtant, 9 % seulement des entreprises de 10 à 49 salariés ont effectivement déployé une technologie d'IA, d'après l'INSEE (enquête TIC 2024). Ce fossé entre perception et réalité, c'est précisément le terrain sur lequel un audit IA opère.
+
+> **Préparer son audit IA en PME** consiste à rassembler trois catégories de pièces avant que l'auditeur arrive : les pièces **bloquantes** (organigramme, description de 3 à 5 processus, liste des outils, sans lesquelles le premier atelier ne peut pas démarrer), les pièces **utiles** (volumétries, contrats éditeurs, projets IA tentés), et les pièces **secondaires** (cartographie SI complète, registre RGPD). Avec un canevas clair et une répartition précise des tâches, 10 jours ouvrés suffisent pour une PME sans DSI ni équipe dédiée.
+
+Mais voici ce que la plupart des dirigeants ignorent au moment de commander un audit : la valeur extraite dépend moins de la durée de la session que de la qualité de ce qui est apporté en entrée. Sur un format demi-journée à une journée, chaque heure passée à chercher un organigramme ou à reformuler un processus non documenté est une heure retirée à l'analyse stratégique.
+
+> Une PME bien préparée tire davantage de valeur d'un audit en demi-journée qu'une PME non préparée d'un audit en journée entière. La préparation est un investissement, pas une formalité administrative.
+
+Ce guide ne traite pas le déroulé de l'audit côté auditeur, ce que couvre [notre guide complet sur l'audit IA en PME](/blog/audit-ia-pme-guide-complet). Il répond à une question différente : que faire avant que l'auditeur arrive, et dans quel ordre ?
+
+## Pourquoi une PME sans DSI peut se préparer en 10 jours ouvrés
+
+La première objection d'un dirigeant face à une liste de préparation est souvent : "Nous n'avons pas les ressources pour ça." C'est une erreur de cadrage. Les pièces demandées avant un audit IA stratégique ne requièrent ni DSI, ni système d'information complexe, ni expert technique.
+
+Selon Bpifrance Le Lab (2025), 43 % des PME et ETI françaises n'utilisent pas l'analyse de données pour piloter leur activité. Cela ne les empêche pas de préparer un dossier utile. L'audit IA part précisément de cet état de départ, pas d'un état idéal.
+
+> Ce n'est pas votre degré de maturité numérique qui conditionne la préparation. C'est votre capacité à décrire honnêtement l'existant, même imparfait.
+
+Selon le Baromètre France Num 2025 (CREDOC/DGE, n=11 021 entreprises), 55 % des dirigeants de TPE-PME citent le manque de temps comme premier frein à la formation numérique. Ce frein s'applique aussi à la préparation d'un audit. La solution n'est pas de tout préparer, mais de savoir ce qui est bloquant, ce qui est utile, et ce qui peut attendre.
+
+Avec un canevas clair et une répartition précise des tâches, 10 jours ouvrés suffisent pour une PME sans équipe dédiée. Les deux premières journées suffisent à constituer les pièces sans lesquelles le premier atelier ne peut pas démarrer.
+
+## Quelles sont les pièces bloquantes d'un audit IA en PME ?
+
+Sans ces trois éléments, l'auditeur passe la première heure à collecter des informations de base. Sur un audit à temps limité, c'est un coût direct, pas une gêne mineure.
+
+### L'organigramme et la liste des interlocuteurs
+
+Pas un organigramme institutionnel figé depuis deux ans, mais un document qui reflète qui fait quoi aujourd'hui. Noms, fonctions réelles, périmètre de décision, et pour chacun : est-ce la personne qui prend les décisions ou celle qui connaît les processus ?
+
+L'auditeur en a besoin avant même le premier entretien. Il doit savoir qui interviewer sur quel sujet, identifier les zones de chevauchement de responsabilité, et repérer les silos. Sans cela, les 30 premières minutes de la session servent à reconstituer la carte de l'organisation.
+
+Format attendu :
+- Tableau ou schéma simple, une page
+- Noms complets, intitulés de poste, N+1 direct
+- Indication de présence ou d'absence le jour de l'audit
+- Mention des périmètres liés aux processus ciblés
+
+### La description de 3 à 5 processus clés
+
+C'est la pièce la plus sous-estimée de la préparation. Elle ne requiert ni consultant, ni outil, ni formation. Elle révèle en quelques heures ce qu'une semaine d'entretiens non préparés ne livrerait pas.
+
+Le canevas à distribuer à chaque opérationnel concerné comprend 5 questions :
+
+1. Qu'est-ce qui déclenche ce processus ?
+2. Quelles sont les étapes dans l'ordre, avec l'outil utilisé à chaque étape ?
+3. Combien de temps prend chaque étape, en moyenne ?
+4. Quelle est la principale source d'erreur ou d'irritation ?
+5. Quel serait le résultat idéal si tout se passait bien ?
+
+Une page de texte par processus. Une heure par personne. La personne qui remplit le document doit être celle qui fait le processus, pas son manager. Le manager décrit ce qu'il imagine. L'opérationnel décrit ce qu'il vit.
+
+### La liste des outils numériques utilisés, y compris les officieux
+
+Tous les outils, sans exception. CRM, ERP, tableurs partagés, outils de messagerie, applications mobiles, extensions de navigateur, outils IA déjà utilisés (ChatGPT, Copilot, outils de génération d'images). Y compris les outils que personne n'a officiellement validés.
+
+> Les outils "officieux" sont souvent les plus révélateurs. Un service qui a adopté en autonomie un outil d'automatisation ou d'IA générique signale une appétence réelle et un besoin non couvert par le SI officiel.
+
+Format attendu :
+- Nom de l'outil, éditeur, usage principal
+- Périmètre d'utilisation (service, nombre d'utilisateurs)
+- Statut : officiel (contrat en cours) ou usage informel
+- Estimation de la fréquence d'utilisation (quotidien, hebdo, ponctuel)
+
+## Quelles pièces enrichissent le diagnostic sans être bloquantes ?
+
+Ces éléments permettent à l'auditeur d'aller plus loin sur l'analyse ROI et les priorisations. Ils ne sont pas bloquants pour le premier atelier, mais leur absence limite la précision des recommandations.
+
+### Les exports de volumétrie
+
+Commandes traitées par mois, tickets support ouverts et résolus, factures émises, emails entrants par service. Ces chiffres permettent à l'auditeur de dimensionner les gains potentiels d'une automatisation ou d'un outil IA : sans volumétrie, les recommandations restent qualitatives.
+
+Une PME avec un ERP vieux de 15 ans ne produira pas les mêmes exports qu'une PME sous SaaS récent. L'article 30 du RGPD impose par ailleurs à toute organisation traitant des données personnelles de tenir un registre des activités de traitement. La CNIL définit ce registre comme devant "refléter la réalité de vos traitements de données personnelles" : sa mise à jour avant l'audit est à la fois utile pour l'auditeur et bénéfique pour l'entreprise de manière indépendante.
+
+### Les contrats et licences éditeurs
+
+La liste des logiciels en production, avec les conditions contractuelles principales : durée d'engagement, droits d'export des données, contraintes d'interopérabilité. L'auditeur cherche ici les verrous : un contrat qui interdit l'export des données clients est un obstacle à plusieurs scénarios IA qui semblent techniquement faisables.
+
+Ces documents se trouvent chez l'assistante de direction ou le comptable, rarement chez le dirigeant. C'est une tâche de délégation, pas de recherche approfondie.
+
+### La liste des projets IA tentés, même les abandonnés
+
+Un projet IA arrêté dit beaucoup plus sur une organisation qu'un projet qui n'a jamais démarré. Pourquoi a-t-il été abandonné ? Budget, adoption interne, complexité technique, déception sur les résultats ? Ces réponses évitent à l'auditeur de recommander une approche qui a déjà échoué dans le même contexte.
+
+Format attendu :
+- Nom du projet, date de lancement et d'arrêt
+- Périmètre visé et outil testé
+- Raison de l'arrêt (en une phrase)
+- Résultat obtenu avant l'arrêt, s'il y en a eu un
+
+### Les indicateurs suivis en comité de direction
+
+Chiffre d'affaires par canal, taux de marge par famille de produits, taux de satisfaction client, délais de traitement. L'auditeur cherche à comprendre comment la performance est mesurée en ce moment dans votre reporting, et donc où l'IA pourrait améliorer un indicateur réel, pas hypothétique.
+
+> Si un indicateur ne figure pas dans le reporting de direction, il ne sera probablement pas un critère de succès pour le projet IA. L'audit part des KPIs existants, pas d'une liste idéale.
+
+## Quelles pièces peuvent attendre après le premier audit ?
+
+Certaines pièces sont demandées par d'autres cabinets dans leur liste de préparation. Elles ne sont pas inutiles, mais leur constitution peut mobiliser une semaine entière pour un résultat marginal sur un premier audit.
+
+La liste des éléments à ne pas bloquer pour :
+- La cartographie complète du système d'information (architecture technique, schéma des flux)
+- L'audit de sécurité ou le bilan de conformité RGPD complet
+- Les procédures qualité formalisées au format ISO
+- L'historique détaillé des incidents système sur 2 ans
+
+Ces pièces sont pertinentes pour des audits longs ou pour des PME dont le périmètre inclut explicitement la sécurité ou la conformité. Pour un premier audit stratégique sur un ou deux processus, elles ne font pas la différence sur la qualité du diagnostic.
+
+| Catégorie | Documents | Délai de constitution | Impact si absent |
+|-----------|-----------|----------------------|-----------------|
+| **Bloquant** | Organigramme, description de 3-5 processus, liste des outils | 48 h | Premier atelier impossible |
+| **Utile** | Exports de volumétrie, contrats éditeurs, projets IA tentés, KPIs comité direction | 5 jours | Recommandations moins précises |
+| **Secondaire** | Cartographie SI complète, registre RGPD, historique incidents | Peut attendre | Aucun impact sur le premier diagnostic |
+
+Avant de vous lancer dans la constitution d'un dossier exhaustif, lisez [ce que contient un diagnostic IA sérieux](/blog/diagnostic-ia-pme) : cela vous permettra de calibrer précisément ce que l'auditeur cherchera en sortie, et donc ce qu'il est utile de préparer en entrée.
+
+## Qui collecte quoi dans une PME sans DSI ?
+
+Dans une PME sans DSI, la préparation ne peut pas reposer sur une seule personne. Voici la répartition la plus efficace observée en pratique.
+
+**Le dirigeant (2 à 4 heures)** :
+- Valide le périmètre de l'audit : quels processus, quels enjeux stratégiques
+- Remplit sa propre description de processus si un processus décisionnel est dans le périmètre
+- Fournit les indicateurs de comité de direction
+- Donne son évaluation de l'ambition IA (court terme vs transformation)
+
+**Les responsables de service (1 heure chacun)** :
+- Remplissent le canevas de description de processus pour leur périmètre
+- Listent les outils utilisés dans leur service, y compris officieux
+- Signalent les projets IA tentés dans leur périmètre
+
+**Le comptable ou DAF (1 à 2 heures)** :
+- Fournit les volumétries financières (commandes, factures, marges par segment)
+- Donne accès aux principaux indicateurs financiers suivis
+
+**L'assistante ou office manager (1 à 2 heures)** :
+- Réunit les contrats éditeurs et licences logicielles
+- Prépare la liste des accès aux outils (sans partager les mots de passe, uniquement les noms des outils et les périmètres)
+
+> Un dirigeant qui délègue précisément ces tâches obtient un dossier complet en 10 jours ouvrés. Un dirigeant qui centralise tout lui-même prend 3 semaines et livre un dossier incomplet.
+
+La préparation d'un audit IA n'est pas un projet informatique. C'est un exercice de coordination managériale : la qualité du résultat dépend de la clarté de la délégation.
+
+Si vous souhaitez d'abord évaluer votre point de départ avant de passer à la préparation documentaire, [l'autodiagnostic de maturité IA](/blog/maturite-ia-pme-autodiagnostic) vous donnera une photographie en 20 minutes de l'état réel de votre organisation sur cinq dimensions IA.
+
+## Ce que révèle l'état de préparation sur la maturité IA de l'entreprise
+
+L'état du dossier de préparation est en lui-même un signal de maturité. Ce n'est pas un jugement : c'est une information utile pour calibrer l'audit.
+
+### PME avec 0 outil IA déployé
+
+Les pièces bloquantes sont souvent disponibles en 48 heures. La difficulté principale est la description des processus, non parce qu'ils n'existent pas, mais parce qu'ils n'ont jamais été écrits. Cette PME arrive à l'audit avec un potentiel de transformation élevé et un risque d'adoption faible (pas d'inertie existante). L'auditeur passera du temps sur le "pourquoi commencer" et les deux ou trois cas d'usage à fort ROI.
+
+### PME avec 2 à 5 outils IA en usage
+
+La liste des outils est riche mais souvent désorganisée. Les projets abandonnés sont nombreux, ce qui est précieux. Cette PME a déjà une culture de l'expérimentation, même informelle. L'auditeur passera du temps sur la consolidation et la priorisation.
+
+Selon le Baromètre France Num (2025), 26 % des TPE-PME françaises utilisent au moins une solution d'IA en 2025, contre 13 % en 2024, soit un doublement en un an. Cette accélération signifie qu'un nombre croissant de PME arrivent à leur premier audit avec des usages IA déjà présents, mais pas pilotés.
+
+> L'audit IA révèle ce que l'entreprise ne sait pas encore sur elle-même. La préparation ne modifie pas ce que l'auditeur trouvera, mais elle détermine le temps qu'il lui faut pour le trouver.
+
+Selon Bpifrance Le Lab (2025), une entreprise engagée dans la digitalisation est cinq fois plus susceptible d'utiliser l'IA qu'une entreprise non digitalisée. Ce rapport illustre pourquoi la cartographie des outils existants et l'historique des processus documentés ne sont pas des détails administratifs : ils révèlent le socle sur lequel les projets IA vont s'appuyer.
+
+Pour aller plus loin sur ce que l'audit produit concrètement, consultez [les fourchettes de prix d'un audit IA en PME](/blog/cout-audit-ia-pme-fourchettes-2026) pour calibrer votre investissement, et [ce qu'il faut décider le lendemain de l'audit](/blog/lendemain-audit-ia-pme-5-decisions) pour anticiper la suite dès la préparation.
+
+### Trois signaux que votre préparation est solide
+
+1. Vous avez une description écrite d'au moins 3 processus, rédigée par la personne qui les exécute.
+2. Votre liste d'outils inclut au moins un outil que vous n'avez pas "officiellement" validé.
+3. Vous avez listé au moins un projet IA tenté ou abandonné, avec la raison de l'arrêt.
+
+Si ces trois conditions sont réunies, vous avez constitué l'essentiel de ce dont l'auditeur a besoin pour démarrer une analyse productive dès le premier atelier.
+
+Préparer son audit IA en PME ne nécessite ni DSI, ni outil dédié, ni consultant. Selon Bpifrance Le Lab (2025), 43 % des PME et ETI n'analysent pas leurs données pour piloter leur activité : ce n'est pas un obstacle à la préparation, c'est précisément ce que l'audit mesure. En 10 jours ouvrés, avec un organigramme à jour, trois à cinq descriptions de processus rédigées par ceux qui les exécutent, et la liste complète des outils en production, une PME de taille intermédiaire est prête à tirer le maximum d'une session d'audit demi-journée.
+
+## Passez de la théorie à l'action
+
+Vous avez maintenant une vision claire de ce qui est bloquant, de ce qui enrichit le diagnostic, et de ce qui peut attendre. L'étape suivante, c'est de passer de la préparation à l'analyse.
+
+Smart Impulsion propose la Smart Analyse : en une demi-journée à une journée, sur un seul de vos processus, vous repartez avec un diagnostic précis et une feuille de route chiffrée. Tarif fixe, de 1 000 à 2 000 € HT.
+
+[Découvrir la Smart Analyse](/services/audit)`,
+    author: "Laurent Bouzon",
+    date: "4 decembre 2026",
+    dateISO: "2026-12-04",
+    readTime: "11 min",
+    category: "Audit & Methodologie",
+    image: "/preparer-audit-ia-pme-hero.png",
+    imageAlt: "Image d'illustration pour l'article \"Préparer son audit IA en PME : ce que rassembler, qui mobiliser, en combien de temps\"",
+    faq: [
+      {
+        question: "Combien de temps faut-il pour préparer un audit IA en PME ?",
+        answer: "Avec un canevas clair et une mobilisation active, une PME sans DSI peut être prête en 10 jours ouvrés. Les pièces rapides (organigramme, liste des outils, budget) se constituent en 48 heures. La description des processus et les exports de volumétrie nécessitent 5 jours supplémentaires. La cartographie SI complète peut attendre le compte-rendu de l'audit.",
+      },
+      {
+        question: "Quels documents faut-il préparer avant un audit IA ?",
+        answer: "Trois niveaux de priorité : bloquant (organigramme, liste des outils numériques y compris officieux, descriptions de 3 à 5 processus clés), utile (exports de volumétrie, contrats éditeurs, liste des projets IA tentés ou abandonnés, indicateurs de comité de direction), secondaire (cartographie SI complète, registre RGPD mis à jour, historique d'incidents). Sans les pièces bloquantes, le premier atelier ne peut pas démarrer.",
+      },
+      {
+        question: "Faut-il avoir des données organisées avant un audit IA ?",
+        answer: "Non. Un audit IA stratégique part précisément de l'état réel des données. Mais savoir que l'on n'a pas de données organisées et pouvoir le décrire clairement (quels systèmes, quels formats, quels silos) est en soi une information précieuse pour l'auditeur. 43 % des PME et ETI n'analysent pas leurs données pour piloter leur activité (Bpifrance Le Lab 2025) : l'audit commence souvent par ce constat.",
+      },
+      {
+        question: "Qui impliquer en interne pour préparer un audit IA ?",
+        answer: "Le dirigeant cadre la stratégie et valide le périmètre. Les responsables de service décrivent leurs processus (1 page, 1 heure par personne). Le comptable ou DAF fournit les volumétries financières. L'assistante ou office manager sort les contrats éditeurs et les accès. Pas besoin de DSI ni d'expert technique : toutes les pièces demandées sont accessibles sans système d'information sophistiqué.",
+      },
+      {
+        question: "Comment décrire ses processus avant un audit IA ?",
+        answer: "Un canevas en 5 questions, à remplir par la personne qui fait le processus (pas son manager) : déclencheur du processus, étapes dans l'ordre, outils touchés à chaque étape, temps passé, principale irritation. Pas besoin de BPMN ni de schéma. Un document texte d'une page par processus suffit. Une heure par opérationnel est un objectif réaliste.",
+      },
+      {
+        question: "Que se passe-t-il si on arrive mal préparé à un audit IA ?",
+        answer: "Sur un audit en demi-journée, l'auditeur passe la première heure à collecter des informations de base qui auraient dû être prêtes. C'est 25 % du temps de mission consacré à de la logistique au lieu de l'analyse. Le diagnostic est moins précis, les recommandations moins actionnables. Dans certains cas, une seconde session est nécessaire pour compléter ce qui aurait pu être préparé en interne.",
+      },
+      {
+        question: "Est-ce que la préparation d'un audit IA est coûteuse ?",
+        answer: "Non. La préparation interne ne coûte rien en dehors du temps mobilisé : 2 à 4 heures pour le dirigeant, 1 heure par responsable de service. C'est précisément ce temps qui fait la différence sur un audit à durée fixe : chaque heure d'audit passée à chercher des données est une heure perdue sur l'analyse stratégique et la feuille de route.",
+      },
+    ],
+    howTo: {
+      name: "Préparer son audit IA en PME en 10 jours ouvrés",
+      description: "Guide pratique pour rassembler les pièces bloquantes, utiles et secondaires avant de recevoir un auditeur IA, sans DSI ni équipe dédiée.",
+      totalTime: "PT240H",
+      steps: [
+        {
+          name: "Jours 1-2 : constituer les pièces bloquantes",
+          text: "Préparer l'organigramme à jour avec les noms et rôles réels. Dresser la liste de tous les outils numériques utilisés, y compris les outils non officiels. Identifier les 3 à 5 processus à fort potentiel IA et les interlocuteurs qui les maîtrisent.",
+        },
+        {
+          name: "Jours 3-5 : recueillir les descriptions de processus",
+          text: "Distribuer le canevas en 5 questions à chaque responsable de service concerné. Prévoir une heure par personne. Collecter et centraliser les documents texte d'une page par processus avant la fin de la semaine 1.",
+        },
+        {
+          name: "Jours 6-8 : constituer les pièces utiles",
+          text: "Extraire les exports de volumétrie (commandes, factures, tickets). Réunir les contrats éditeurs et licences logicielles actives. Lister les projets IA tentés ou abandonnés avec leur contexte.",
+        },
+        {
+          name: "Jours 9-10 : finaliser le dossier",
+          text: "Rassembler les indicateurs suivis en comité de direction. Vérifier que le registre RGPD est à jour si un volet données personnelles est prévu. Envoyer le dossier à l'auditeur 48 heures avant la session.",
+        },
+      ],
+    },
+  },
+  {
     slug: "competences-ia-recruter-pme-2027-fiches-de-poste",
     title: "Compétences IA à recruter en PME en 2027 : le guide pour rédiger vos fiches de poste",
     seoTitle: "Compétences IA à recruter en PME en 2027 : fiches de poste",
