@@ -69,6 +69,278 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "capitalisation-savoir-faire-ia-pme",
+    title: "IA et capitalisation du savoir-faire PME : grille de décision",
+    seoTitle: "IA capitalisation savoir-faire PME : grille de décision",
+    excerpt:
+      "17,6 % des salariés ont 55-64 ans. Avant d'investir, évaluez le coût d'inaction, priorisez les savoirs critiques et sécurisez vos données.",
+    content: `Votre responsable technique part à la retraite dans six mois. Il connaît les réglages critiques de trois lignes de production, les tolérances que les plans ne mentionnent pas, et les fournisseurs à appeler en priorité quand une pièce manque. Rien de tout cela n'est écrit.
+
+La question n'est plus de savoir si vous devriez lancer un projet de capitalisation du savoir-faire. La question est : combien vous coûte de ne pas le faire, et par où commencer pour que l'IA que vous déploieriez ne tourne pas dans le vide ?
+
+Selon l'INSEE, 17,6 % des salariés français ont entre 55 et 64 ans en 2024, soit 3,5 points de plus qu'en 2014 (INSEE, Le marché du travail en 2024). La réforme des retraites a maintenu ces seniors en activité jusqu'à 60 ans, mais le taux d'activité chute brutalement à 45,2 % pour les 60-64 ans. La fenêtre de capitalisation est resserrée : vos experts sont disponibles, puis partent vite.
+
+Dans ce contexte, 58 % des dirigeants de PME-ETI françaises estiment que l'IA est importante pour la survie de leur entreprise à trois à cinq ans (Bpifrance Le Lab, juin 2025). Pourtant 57 % n'ont pas encore de stratégie IA formalisée (Bpifrance Le Lab, juin 2025). L'écart entre la perception du risque et l'action concrète est le premier obstacle à réduire.
+
+Voici une grille de décision avant d'investir : comment chiffrer le coût d'inaction, quels savoirs prioriser, quelles contraintes RGPD intégrer dès le départ, et quelle séquence suivre en quatre étapes.
+
+> **Définition.** La capitalisation du savoir-faire désigne le processus de formalisation et de structuration des connaissances d'une organisation, notamment les savoirs tacites (non écrits, portés par des individus) et procéduraux (comment effectuer une opération), pour les rendre accessibles et interrogeables par d'autres membres de l'équipe ou par un système d'IA.
+
+## Chiffrer le coût d'inaction avant de budgéter
+
+Avant de décider si un projet de capitalisation vaut la peine, il faut le chiffrer. Pas pour obtenir un ROI précis au centime, mais pour savoir si l'ordre de grandeur justifie l'investissement. Voici un micro-modèle à trois variables que vous pouvez renseigner en dix minutes.
+
+### Le micro-modèle à trois variables
+
+**Variable 1 : nombre d'experts critiques.** Comptez les personnes dont le départ bloquerait un processus ou dégraderait la relation client pendant plus de deux semaines. Dans une PME de 50 salariés, ce chiffre dépasse rarement quatre ou cinq personnes. C'est précisément ce que vous devez protéger en priorité.
+
+**Variable 2 : ancienneté moyenne de ces experts.** Un expert avec quinze ans d'ancienneté a accumulé des savoirs que son remplaçant mettra plusieurs mois à reconstruire par l'expérience, voire plus d'un an sur les postes techniques qualifiés selon la complexité du rôle. Ce n'est pas une donnée théorique : c'est le temps pendant lequel votre processus sera fragile.
+
+**Variable 3 : coût d'un remplacement non préparé.** Le coût total d'un remplacement cadre ou technicien senior inclut le recrutement, la période de faible productivité du remplaçant, et les erreurs sur les processus critiques. Selon le SHRM (Society for Human Resource Management, Talent Acquisition Benchmarking, 2022), le coût de remplacement d'un cadre ou technicien senior représente entre 100 et 200 % du salaire annuel pour les fonctions à fort savoir-faire. Sur ce seul poste de coût, l'investissement dans un projet de capitalisation se rembourse généralement plusieurs fois.
+
+> **Point clé.** Un projet de capitalisation des savoirs n'est pas un projet culturel. C'est un actif qui réduit votre exposition au risque opérationnel, mesurable en euros et en semaines de fragilité.
+
+### Trois types de coûts souvent sous-estimés
+
+Raisonnez sur des coûts directement observables dans votre activité :
+
+- **Temps de recherche quotidien.** Combien de fois par semaine vos équipes contactent-elles un senior pour résoudre un problème qu'elles pourraient résoudre seules si l'information était disponible ? Multipliez ce temps par 46 semaines de travail annuelles.
+- **Erreurs sur les processus critiques.** Chaque erreur sur un réglage de production, un montage contractuel ou un paramètre logistique a un coût direct. Les processus non documentés génèrent plus d'erreurs dès que la personne qui les maîtrise est absente.
+- **Perte de clients liés à un expert.** Certains experts entretiennent une relation personnelle avec des clients clés. Leur départ sans transmission peut entraîner une perte de compte dans les six à douze mois suivants.
+
+## Quels savoirs capturer en priorité : la grille en deux axes
+
+Toutes les connaissances ne méritent pas le même effort de capitalisation. Certaines sont faciles à structurer et critiques ; d'autres sont quasi-impossibles à formaliser et peu différenciantes. La grille en deux axes vous permet d'arbitrer avant de mobiliser vos équipes.
+
+### Les deux axes de priorisation
+
+**Axe 1 : criticité opérationnelle.** Un savoir est critique si sa perte produit un impact mesurable : blocage de la production, dégradation de la relation client, risque de non-conformité, ou allongement du cycle de décision. Un savoir non critique peut attendre.
+
+**Axe 2 : faisabilité de structuration.** Un savoir est structurable s'il peut s'exprimer sous forme de procédures, de règles conditionnelles, de cas et de contre-exemples. Les savoirs procéduraux (comment effectuer une opération pas-à-pas) sont les plus faciles à capturer. Les savoirs tacites purs (intuition, sens du contexte acquis par l'expérience) sont les plus difficiles.
+
+> **L'erreur la plus fréquente** est de vouloir capturer l'expertise globale d'un senior. La valeur est dans les 20 % de ses savoirs qui représentent 80 % de sa valeur opérationnelle.
+
+### Le tableau de priorisation
+
+| | **Criticité forte** | **Criticité faible** |
+|---|---|---|
+| **Faisabilité forte** | Priorité 1 : capturez maintenant | Priorité 3 : planifiez si vous avez le temps |
+| **Faisabilité faible** | Priorité 2 : approche hybride (entretiens + documents) | Priorité 4 : hors périmètre initial |
+
+Les savoirs de **Priorité 1** sont le coeur de votre premier projet : procédures de réglage machine, scripts de réponse aux incidents SAV, règles de calcul tarifaire complexe, procédures de réception fournisseurs. Ils sont critiques et se documentent bien.
+
+Les savoirs de **Priorité 2** demandent une approche différente : entretiens structurés avec l'expert, enregistrement de sessions de travail réelles (avec accord RGPD), constitution d'une bibliothèque de cas. Le résultat sera moins systématique mais reste utile pour accélérer la montée en compétences d'un remplaçant.
+
+### Exemples par type de fonction
+
+La composition du corpus varie selon le profil :
+
+- **Technicien de production senior** : réglages hors-spécification, tolérances non écrites, séquences de dépannage
+- **Responsable qualité** : interprétations des normes dans le contexte de votre process, historique des non-conformités avec leur résolution
+- **Commercial terrain expérimenté** : logique de qualification des opportunités, arguments par type d'objection client, contacts et contexte de chaque compte
+- **Responsable achats** : critères informels de qualification fournisseurs, historique des incidents et des solutions négociées
+
+Pour approfondir ce que l'IA peut faire par type de fonction dans une PME, consultez notre panorama des [cas d'usage IA en PME par métier](/blog/cas-usage-ia-pme-par-metier).
+
+La qualité du corpus que vous constituez conditionne directement la valeur du système IA. Un document Word non structuré, un PDF scanné sans texte indexable, ou des notes internes sans métadonnées produisent une base que l'IA ne peut pas interroger correctement. Avant de lancer la capture, posez-vous la question de la structuration : notre guide sur la [qualité des données IA en PME](/blog/qualite-donnees-ia-pme) détaille les prérequis à vérifier.
+
+## Les contraintes RGPD à intégrer dès le départ
+
+La capitalisation des savoirs mobilise des données qui ne sont pas neutres sur le plan réglementaire. Ignorer ces contraintes au lancement d'un projet expose à deux risques : devoir reprendre le travail entièrement, ou construire une base illicite que vous ne pourrez pas exploiter.
+
+La CNIL a publié en juillet 2025 treize fiches pratiques encadrant le développement de systèmes d'IA, dont les bases de connaissances internes (CNIL, Recommandations IA et RGPD, juillet 2025). Ces recommandations s'appliquent directement aux projets de capitalisation en PME. Les trois situations les plus fréquentes méritent une attention particulière.
+
+### Trois situations concrètes
+
+**Situation 1 : enregistrement audio ou vidéo de l'expert.** Un enregistrement de session de travail ou d'entretien constitue une donnée personnelle. Vous devez recueillir le consentement explicite du salarié, lui indiquer la finalité précise, la durée de conservation, et lui garantir un droit à l'effacement. L'intérêt légitime peut constituer une base légale valide pour le développement d'un système IA en entreprise selon la CNIL, mais à condition que l'intérêt poursuivi soit clairement documenté et que les données soient réellement nécessaires.
+
+**Situation 2 : capture de la messagerie interne.** Indexer des échanges de messagerie pour alimenter une base de connaissances revient à traiter des données personnelles de salariés à une fin différente de la communication initiale. Ce changement de finalité nécessite une base légale distincte. Une analyse d'impact sur la protection des données (AIPD) peut être requise si les risques pour les droits des personnes sont élevés.
+
+**Situation 3 : historique de tickets SAV ou de CRM.** Ces données contiennent souvent des informations sur des clients identifiables. Leur utilisation pour entraîner ou alimenter un système IA interne nécessite une vérification de compatibilité avec la finalité initiale de collecte, et une information des personnes concernées si nécessaire.
+
+> **La règle de minimisation des données** s'applique aussi aux bases de connaissances IA, au-delà de la seule phase de collecte. Ne capturez pas plus que ce dont le système a réellement besoin pour répondre aux questions de vos équipes.
+
+Avant de lancer la capture, trois vérifications RGPD à effectuer systématiquement :
+
+- Identifier la base légale applicable pour chaque type de données capturées (consentement, intérêt légitime documenté, exécution du contrat de travail)
+- Rédiger une notice d'information destinée aux salariés dont les savoirs ou les données seront intégrés à la base
+- Vérifier si le volume et la nature des données traitées nécessitent une analyse d'impact (AIPD) avant déploiement
+
+Pour aller plus loin sur vos obligations CNIL dans le cadre d'un projet IA, consultez notre article sur le [RGPD IA et les obligations CNIL pour les PME en 2026](/blog/rgpd-ia-pme-obligations-cnil-2026).
+
+## La séquence en quatre étapes pour une PME de 20 à 200 salariés
+
+Un projet de capitalisation des savoirs n'est pas un projet informatique. C'est d'abord un projet organisationnel. La séquence suivante est conçue pour des PME sans équipe data, sans développeur dédié, et avec un budget initial limité.
+
+### Étape 1 : cartographier les savoirs critiques (1 à 2 jours)
+
+Avant de capturer quoi que ce soit, passez une journée à lister les savoirs à risque. Réunissez le dirigeant, le DRH si votre structure en dispose, et deux ou trois responsables opérationnels.
+
+Pour chaque processus clé, évaluez ces trois points :
+
+- Si la personne qui maîtrise ce processus était absente deux semaines demain, qu'est-ce qui se bloquerait ou se dégraderait ?
+- Est-ce que ses collègues pourraient reprendre seuls avec les documents existants ?
+- Combien de fois par semaine des collègues sollicitent-ils cette personne pour un problème qu'elle seule peut résoudre ?
+
+Le résultat de cette journée : une liste de cinq à dix savoirs critiques classés selon la grille criticité/faisabilité. C'est le périmètre de votre premier projet.
+
+### Étape 2 : choisir le format de capture selon le type de savoir
+
+Le format de capture doit correspondre au type de savoir à collecter. Forcer un savoir procédural dans un entretien non structuré produit des notes inutilisables.
+
+Formats adaptés selon le cas :
+
+- **Entretien structuré par thème** : pour les savoirs de jugement et de décision (critères de qualification, arbitrages tarifaires, évaluation fournisseurs)
+- **Enregistrement de session de travail réelle** : pour les savoirs tacites de manipulation et de réglage, avec retranscription et validation par l'expert
+- **Procédure pas-à-pas avec captures d'écran ou photos** : pour les processus opérationnels reproductibles
+- **Base de cas annotés** : pour les situations d'exception et les résolutions d'incidents, construite à partir de l'historique existant
+
+Chaque session de capture doit se terminer par une validation de l'expert : ce qu'il vient de formaliser doit lui sembler juste et complet pour le niveau de détail visé.
+
+### Étape 3 : structurer pour l'interrogabilité
+
+Capturer n'est pas suffisant. Une bibliothèque de documents Word non structurés recrée un système de classeurs numériques, pas une mémoire interrogeable. Pour que l'IA puisse retrouver et synthétiser les bonnes informations, le corpus doit être organisé.
+
+Les trois conditions minimales de structuration :
+
+1. Des titres et sous-titres clairs et cohérents dans tous les documents
+2. Des métadonnées minimales : domaine métier, type de savoir, date de validation, nom du contributeur
+3. Un découpage en unités d'information homogènes (un paragraphe par idée, pas des pages de texte dense)
+
+Ces conditions ne nécessitent pas d'outil sophistiqué. Un wiki d'entreprise bien tenu répond à ces critères. L'outil n'est pas le sujet : c'est la discipline de structuration qui conditionne la valeur du système.
+
+### Étape 4 : valider et maintenir (revue trimestrielle)
+
+Une base de connaissances non maintenue devient obsolète en quelques mois. Les procédures évoluent, les fournisseurs changent, les normes sont mises à jour.
+
+Désignez un responsable de la base de connaissances parmi vos équipes opérationnelles, pas dans votre DSI. Organisez une revue trimestrielle légère : quinze minutes par domaine pour identifier ce qui a changé et doit être mis à jour.
+
+La maintenance est le point d'échec le plus fréquent des projets de capitalisation en PME. Prévoir ce budget de temps dès le départ est aussi important que la phase de capture initiale.
+
+> **À retenir.** Un projet de capitalisation qui ne prévoit pas de maintenance dès le lancement produit une base utile pendant six à douze mois, puis du bruit.
+
+## Évaluer le ROI : trois indicateurs mesurables
+
+La question du retour sur investissement d'un projet de capitalisation est légitime. Elle mérite une réponse outillée, pas une promesse qualitative. Ces trois métriques ne nécessitent pas de système de tracking sophistiqué.
+
+Pour aller plus loin sur les méthodes de calcul du ROI IA, consultez notre article sur le [ROI de l'intelligence artificielle en entreprise](/blog/roi-intelligence-artificielle-entreprise).
+
+### Indicateur 1 : temps de résolution des incidents complexes
+
+Mesurez le temps moyen entre la survenue d'un incident non routinier et sa résolution, avant et après le déploiement de la base de connaissances. Un incident complexe est un incident pour lequel un collaborateur doit actuellement contacter un expert ou chercher dans plusieurs sources pour trouver la réponse.
+
+Méthode de mesure : journal des incidents sur quatre semaines avant le projet, même exercice quatre semaines après le déploiement. Pas de logiciel requis, un tableau suffit.
+
+### Indicateur 2 : temps de formation des nouveaux entrants
+
+Mesurez la durée entre l'arrivée d'un nouveau collaborateur sur un poste et le moment où il est opérationnel de façon autonome sur les processus couverts par la base de connaissances.
+
+Ce délai est directement observable par le responsable de l'équipe. Sur un poste où la montée en compétences prenait historiquement six mois, un gain de quatre à six semaines représente un retour mesurable et directement imputable au projet.
+
+### Indicateur 3 : volume de demandes escaladées vers les seniors
+
+Comptez le nombre de demandes d'aide que vos seniors reçoivent par semaine de la part de collègues moins expérimentés. Cet indicateur mesure directement la charge d'interruption que subissent vos experts et le coût d'opportunité associé.
+
+Une réduction notable de ce volume est un résultat observé après un projet bien exécuté sur les processus critiques. Elle libère du temps expert pour des tâches à plus forte valeur ajoutée.
+
+Pour chaque indicateur, établissez une mesure de référence avant le déploiement :
+
+- Temps moyen de résolution d'un incident complexe sur les quatre dernières semaines (journal ou estimation avec le responsable)
+- Durée observée de montée en compétences du dernier entrant sur le même type de poste
+- Nombre de sollicitations reçues par semaine par chaque expert critique (auto-déclaratif suffit)
+
+Voici un résumé des trois indicateurs à suivre dès le lancement :
+
+1. Temps moyen de résolution des incidents complexes (mesure avant/après)
+2. Délai de montée en compétences autonomes des nouveaux entrants
+3. Volume hebdomadaire de demandes escaladées vers les seniors
+
+Ces trois métriques sont cohérentes avec les grilles de priorisation des projets IA que nous avons développées dans notre article sur la façon de [prioriser ses projets IA en PME](/blog/prioriser-projets-ia-pme).
+
+## Questions fréquentes
+
+### Par quels savoirs commencer quand les ressources sont limitées ?
+
+Identifiez les deux à trois processus où la perte d'une seule personne bloquerait la production ou la relation client pendant plus de deux semaines. Ne cherchez pas à tout capturer. Les savoirs à forte criticité opérationnelle et faciles à structurer en procédures pas-à-pas sont ceux qui produisent le retour le plus rapide.
+
+### Combien coûte de capturer le savoir d'un expert avant son départ ?
+
+Pour une PME, l'investissement initial couvre le temps de mobilisation de l'expert (entretiens structurés, formalisation) et la mise en place de l'outil de structuration. Le retour se mesure principalement sur le raccourcissement du temps de montée en compétences du remplaçant et les erreurs évitées sur les processus critiques.
+
+### Est-ce qu'enregistrer un expert sans son accord est légal ?
+
+Non. Un enregistrement audio ou vidéo constitue une donnée personnelle au sens du RGPD. Vous devez recueillir le consentement explicite de la personne, l'informer de la finalité et de la durée de conservation, et lui garantir un droit à l'effacement. La CNIL précise ces obligations dans ses recommandations de juillet 2025, qui s'appliquent spécifiquement aux bases de connaissances IA en entreprise.
+
+### Comment agir quand l'expert part dans trois mois et qu'on n'a encore rien fait ?
+
+Protocole d'urgence : une semaine de cartographie des savoirs critiques avec l'expert, deux à trois sessions de deux heures d'entretiens structurés par thème, et un outil no-code pour organiser les sorties. L'objectif minimal viable : dix à quinze procédures documentées et interrogeables avant le départ.
+
+### L'IA peut-elle vraiment capturer du savoir tacite ?
+
+Partiellement. L'IA capture très bien les savoirs procéduraux et contextuels. Elle capture mal l'intuition pure et les savoirs relationnels. La valeur est dans la structuration des connaissances, pas dans une quelconque capacité à lire dans les pensées d'un expert.
+
+### Quel type d'outil choisir pour construire une base de connaissances interne ?
+
+Il existe trois catégories : wiki avec recherche intelligente sur vos propres documents, outils de capture vocale et de structuration automatique, plateformes de gestion des connaissances avec recherche sémantique. Le critère principal n'est pas la richesse fonctionnelle mais l'interopérabilité avec vos outils métiers existants.
+
+### Comment mesurer le ROI d'un projet de capitalisation des savoirs ?
+
+Trois métriques concrètes suffisent : le temps de résolution des incidents complexes avant et après déploiement, le temps de formation des nouveaux entrants, et le volume de demandes escaladées vers les seniors par mois.
+
+## Passez de la théorie à l'action
+
+Selon l'INSEE, seulement 15 % des PME de dix à quarante-neuf salariés utilisent l'IA en 2025, contre 5 % en 2023 (INSEE Première n°2120, 2026). Le retard est réel, mais l'obstacle principal n'est pas le coût : 71 % des PME non-utilisatrices citent l'absence d'utilité perçue comme premier frein, et 54 % le manque d'expertise interne pour définir le périmètre (INSEE Première n°2120, 2026).
+
+Un projet de capitalisation des savoirs est l'un des cas d'usage IA les plus accessibles pour une PME : le problème est concret, le périmètre est borné, et les indicateurs de succès sont mesurables dès les premières semaines.
+
+La difficulté n'est pas technique. Elle est dans la décision de périmètre : quels savoirs, pour quel usage, avec quel niveau de structuration, et sous quelles contraintes RGPD. Ces choix se font avant d'ouvrir le premier outil.
+
+Une base de connaissances bien structurée est également un actif de valorisation lors d'une éventuelle cession : un repreneur paie davantage pour une PME dont les processus critiques sont documentés et interrogeables que pour une organisation dont tout le savoir-faire repose sur deux ou trois personnes physiques.
+
+**La Smart Analyse** est une demi-journée à une journée avec un consultant Smart Impulsion pour cartographier les deux à trois processus critiques à prioriser, évaluer si les données existantes sont suffisamment structurées pour alimenter une base de connaissances, et définir le périmètre d'un premier projet réaliste.
+
+L'intervention couvre un seul processus ou un seul périmètre fonctionnel. Elle produit une décision d'investissement éclairée, pas un rapport de diagnostic supplémentaire. Tarif : 1 000 à 2 000 euros HT.
+
+[Demander une Smart Analyse](/services/audit)`,
+    author: "Laurent Bouzon",
+    date: "8 decembre 2026",
+    dateISO: "2026-12-08",
+    readTime: "17 min",
+    category: "Cas d'usage",
+    image: "/capitalisation-savoir-faire-ia-pme-hero.png",
+    imageAlt: "Image d'illustration pour l'article \"IA et capitalisation du savoir-faire PME : grille de décision\"",
+    faq: [
+      {
+        question: "Par quels savoirs commencer quand les ressources sont limitées ?",
+        answer: "Identifiez les 2-3 processus où la perte d'une seule personne bloquerait la production ou la relation client pendant plus de deux semaines. Ne cherchez pas à tout capturer : concentrez-vous sur les savoirs à forte criticité opérationnelle et faciles à structurer en procédures pas-à-pas.",
+      },
+      {
+        question: "Combien coûte de capturer le savoir d'un expert avant son départ ?",
+        answer: "Pour une PME, l'investissement initial couvre le temps de mobilisation de l'expert (entretiens structurés, formalisation) et la mise en place de l'outil de structuration. Le retour se mesure principalement sur le raccourcissement du temps de montée en compétences du remplaçant et les erreurs évitées sur les processus critiques.",
+      },
+      {
+        question: "Est-ce qu'enregistrer un expert sans son accord est légal ?",
+        answer: "Non. Un enregistrement audio ou vidéo constitue une donnée personnelle au sens du RGPD. Vous devez recueillir le consentement explicite de la personne, l'informer de la finalité et de la durée de conservation, et lui garantir un droit à l'effacement. La CNIL a publié en juillet 2025 des recommandations spécifiques encadrant les bases de connaissances IA en entreprise (13 fiches pratiques).",
+      },
+      {
+        question: "Comment agir quand l'expert part dans 3 mois et qu'on n'a encore rien fait ?",
+        answer: "Protocole d'urgence en trois phases : une semaine de cartographie des savoirs critiques avec l'expert, deux à trois sessions de deux heures d'entretiens structurés par thème, et un outil no-code pour organiser les sorties. L'objectif minimal viable : dix à quinze procédures documentées et interrogeables avant le départ.",
+      },
+      {
+        question: "L'IA peut-elle vraiment capturer du savoir tacite ?",
+        answer: "Partiellement. L'IA capture très bien les savoirs procéduraux (comment faire) et contextuels (pourquoi faire cela dans ce cas précis). Elle capture mal l'intuition pure et les savoirs relationnels (qui appeler quand un problème bloque). La valeur est dans la structuration des connaissances, pas dans une quelconque magie technique.",
+      },
+      {
+        question: "Quel type d'outil choisir pour construire une base de connaissances interne ?",
+        answer: "Réponse indépendante de tout outil : il existe trois catégories (wiki avec recherche intelligente sur vos propres documents, outils de capture vocale et de structuration automatique, plateformes de gestion des connaissances avec recherche sémantique). Le critère principal n'est pas la richesse fonctionnelle mais l'interopérabilité avec vos outils métiers existants.",
+      },
+      {
+        question: "Comment mesurer le ROI d'un projet de capitalisation des savoirs ?",
+        answer: "Trois métriques concrètes suffisent : le temps de résolution des incidents complexes avant et après déploiement, le temps de formation des nouveaux entrants, et le volume de demandes escaladées vers les seniors par mois. Ces trois indicateurs sont mesurables sans système de tracking sophistiqué.",
+      },
+    ],
+  },
+  {
     slug: "preparer-audit-ia-pme",
     title: "Préparer son audit IA en PME : ce que rassembler, qui mobiliser, en combien de temps",
     seoTitle: "Préparer son audit IA en PME : checklist et délais réalistes",
