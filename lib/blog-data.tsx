@@ -69,6 +69,228 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "ia-communication-interne-pme",
+    title: "IA et communication interne en PME : par où commencer pour gagner du temps sans perdre la confiance de vos équipes",
+    seoTitle: "IA communication interne PME : par où commencer",
+    excerpt:
+      "IA communication interne PME : grille effort/ROI pour déléguer newsletter, comptes rendus et annonces RH, avec les règles CNIL et AI Act à respecter.",
+    content: `La plupart des dirigeants de PME consacrent chaque semaine plusieurs heures à des tâches de communication interne qui se ressemblent d'une semaine à l'autre : la newsletter d'équipe, le compte rendu du lundi, l'annonce de la nouvelle procédure RH, le rappel des congés du mois prochain. Ce sont des tâches nécessaires, mais elles n'exigent pas votre jugement à chaque phrase.
+
+**L'IA pour la communication interne en PME, c'est l'usage d'un outil d'IA générative (ChatGPT, Copilot ou équivalent) pour produire le premier jet de vos contenus récurrents (newsletter, comptes rendus, annonces RH) que vous relisez et validez avant diffusion.** Ce n'est pas de l'automatisation totale : c'est une délégation de la production, avec validation humaine systématique. La question n'est pas "est-ce que ça marche ?", elle est "quels flux déléguer en premier, avec quelles règles, pour libérer du temps sans casser la confiance de vos équipes ?"
+
+Selon l'enquête INSEE sur les Technologies de l'Information et de la Communication (TIC 2024), l'usage de l'IA dans les entreprises françaises a fortement progressé : pour les processus administratifs, la proportion d'entreprises utilisatrices a doublé en un an. Et selon le Baromètre France Num 2025 (Crédoc / Direction générale des Entreprises), 26 % des TPE-PME françaises déclarent utiliser l'IA (baromètre mesuré au printemps 2025), contre 13 % un an plus tôt. Le mouvement est réel. Ce qui manque encore dans la quasi-totalité des ressources disponibles, c'est une grille de priorisation claire : par où commencer, et ce qu'il ne faut pas toucher.
+
+Cet article comble ce manque. Pour un panorama des usages IA par fonction dans votre PME au-delà de la communication, consultez notre guide sur les [cas d'usage IA par métier en PME](/blog/cas-usage-ia-pme-par-metier).
+
+
+## Quels flux de communication interne l'IA peut-elle prendre en charge ?
+
+Les flux à structure fixe et à contenu récurrent sont délégables à l'IA dès cette semaine ; les flux portant une décision managériale ou une relation sensible restent entre vos mains. Tous les flux ne se valent pas : certains sont mécaniquement répétitifs et produisent peu de valeur relationnelle, d'autres portent la relation managériale et ne supportent pas la délégation.
+
+### Les flux à fort potentiel d'automatisation
+
+Voici les cas où l'IA générative apporte un gain réel avec un effort limité :
+
+- **Newsletter interne récurrente** : même structure semaine après semaine (actualités, chantiers en cours, chiffre de la semaine, annonce RH). Vous fournissez les faits bruts, l'IA rédige le premier jet.
+- **Compte rendu de réunion** : à partir d'une transcription (outil de visio intégré ou application dédiée), l'IA structure un CR avec décisions, actions et porteurs. Vous relisez et validez en 5 minutes.
+- **Annonces RH de routine** : rappel des délais de pose des congés, mise à jour d'une procédure, communication sur un avantage collectif. Des messages à contenu figé que l'IA rédige mieux et plus vite que vous ne les reformulez.
+- **Notes d'organisation récurrentes** : planning du mois, répartition des semaines de permanence, organisation d'une fermeture exceptionnelle.
+- **Réponses aux questions fréquentes des collaborateurs** : si vous avez une FAQ interne ou un document de référence, l'IA peut produire des réponses standardisées à soumettre à relecture.
+
+> Un compte rendu de réunion de 45 minutes produit sur base de transcription prend généralement moins de 10 minutes avec une IA bien paramétrée, contre 30 à 45 minutes de rédaction manuelle. Sur cinq réunions par semaine, l'économie est sensible.
+
+### Les flux à ne pas automatiser
+
+Certains contenus perdent leur sens s'ils ne portent pas votre voix :
+
+- Les messages d'arbitrage ou de recadrage individuel
+- Les annonces d'organisation sensibles (licenciement, restructuration, départ d'un collaborateur clé)
+- Les communications de cap stratégique ou de vision
+- Les échanges en situation de crise
+
+> Règle de priorisation : si le contenu porte un jugement, une décision ou une relation, il reste entre vos mains. Si c'est de l'information structurée et récurrente, l'IA peut produire le premier jet. Cette distinction entre contenu informatif délégable et contenu relationnel non-délégable est le socle des chartes d'usage IA recommandées par la CNIL (questions-réponses CNIL du 18 juillet 2024).
+
+Selon Bpifrance Le Lab (étude menée auprès de 1 209 dirigeants de PME et ETI, juin 2025), 73 % des projets IA en PME-ETI sont impulsés par le dirigeant lui-même. C'est cohérent : la communication interne est un ressort direct du dirigeant, et c'est lui qui a le plus à gagner d'un allégement des tâches rédactionnelles répétitives. Pour aller plus loin sur les tâches de rédaction et de gestion que vous pouvez déléguer à l'IA, voir notre article sur la [productivité du dirigeant de PME grâce à l'IA](/blog/ia-productivite-dirigeant-pme).
+
+
+## Par où commencer : grille effort/ROI pour PME sans équipe dédiée
+
+Pour une PME sans équipe dédiée, la bonne séquence est toujours la même : commencer par les outils grand public déjà disponibles (Niveau 1), puis connecter vos outils existants (Niveau 2), et n'envisager un chatbot interne (Niveau 3) qu'une fois le gain avéré. La logique de priorisation suit deux axes : le temps que vous consacrez aujourd'hui à ce flux, et la complexité de mise en place de l'automatisation.
+
+### Les quick wins (effort faible, gain rapide)
+
+Niveau 1 : Outils grand public, déployables cette semaine :
+
+1. Ouvrez ChatGPT ou Microsoft Copilot (si vous avez déjà un abonnement Microsoft 365)
+2. Rédigez un prompt de base pour votre newsletter hebdomadaire : contexte de l'entreprise, rubriques fixes, ton souhaité
+3. Enregistrez ce prompt comme modèle réutilisable
+4. Chaque semaine, alimentez le prompt avec vos faits bruts et relisez le résultat avant envoi
+
+Le gain est immédiat. Pas d'intégration, pas de déploiement, pas de prestataire. Vous pouvez tester ce matin.
+
+> Le compte rendu de réunion est le deuxième quick win le plus rentable : Teams, Meet et Zoom intègrent désormais la transcription automatique nativement. Le passage de cette transcription brute à un compte rendu structuré se fait en deux prompts. Selon Baromètre France Num 2025 (Crédoc / Direction générale des Entreprises), la transcription et la synthèse de réunion font partie des usages IA les plus fréquents dans les PME françaises ayant adopté l'IA.
+
+### Le niveau intermédiaire (effort modéré, gain structurel)
+
+Niveau 2 : Connexion à vos outils existants :
+
+- Paramétrer un workflow dans votre outil de messagerie (Slack, Teams) pour qu'une IA génère automatiquement un résumé hebdomadaire de l'activité des canaux
+- Créer des modèles de prompts pour chaque type d'annonce RH récurrente, stockés dans un document partagé accessible à votre assistant ou DRH
+- Utiliser un outil de transcription + résumé sur vos réunions de CODIR pour produire le CR à destination des managers
+
+Ce niveau ne nécessite pas de développement spécifique. Il suppose en revanche de formaliser vos prompts et de former les 2 ou 3 personnes qui les utiliseront.
+
+### Le niveau avancé (effort significatif, ROI plus long)
+
+Niveau 3 : Chatbot interne avec base de connaissances :
+
+Un chatbot interne connecté à vos documents (procédures, FAQ RH, politiques d'entreprise) permet à vos collaborateurs d'obtenir des réponses instantanées sans solliciter le management. C'est le cas d'usage le plus documenté dans les articles techniques, et aussi le plus complexe à déployer.
+
+Pour une PME sans équipe IT dédiée, ce niveau nécessite un prestataire, un budget et une réflexion sur la gouvernance des données. Il ne constitue pas un point de départ. C'est une étape suivante, à considérer une fois que les niveaux 1 et 2 sont en place et que le gain est avéré.
+
+Les [applications concrètes de l'IA générative en entreprise](/blog/ia-generative-entreprise-applications-concretes) couvrent le fonctionnement technique de ces approches pour ceux qui veulent comprendre les mécanismes sous-jacents.
+
+
+## Les règles à poser avant de déléguer à l'IA
+
+Trois règles suffisent pour encadrer l'usage de l'IA en communication interne : définir ce que vous ne soumettez jamais à l'IA, formaliser ce que vous vérifiez avant diffusion, et documenter vos pratiques. Déléguer la rédaction à une IA sans ce cadre est une source de problèmes, pas techniques : relationnels et réglementaires.
+
+### Ce que dit la CNIL
+
+La CNIL recommande aux organisations d'encadrer l'utilisation d'un système d'IA générative par des politiques ou chartes internes, définissant clairement les usages autorisés et les usages interdits. C'est une recommandation publiée le 18 juillet 2024 dans le cadre de ses questions-réponses sur l'usage des outils IA en entreprise.
+
+Dans le contexte de la communication interne, cela se traduit concrètement par quelques règles simples :
+
+- **Ce que vous ne soumettez pas à l'IA** : noms de collaborateurs, éléments de rémunération, données de santé, situations individuelles sensibles. La CNIL rappelle que les utilisateurs finaux ne doivent soumettre que des informations qu'ils sont autorisés à partager.
+- **Ce que vous vérifiez avant diffusion** : l'exactitude des faits, l'absence de formulation discriminatoire involontaire, la cohérence avec le ton de l'entreprise. La CNIL met en garde contre le risque de reproduire telles quelles les sorties de l'IA sans vérification humaine (recommandations CNIL sur l'IA générative, 2024).
+- **Ce que vous documentez** : les types de contenus produits avec l'IA, les outils utilisés, les règles de validation appliquées. Cette documentation est utile en cas de question d'un collaborateur ou d'un contrôle.
+
+> Un collaborateur qui apprend que la newsletter qu'il lit depuis six mois est entièrement générée par une IA sans relecture humaine risque de perdre confiance. Un collaborateur qui sait que l'IA produit un premier jet, relu et validé par son responsable, comprend la démarche. La transparence interne sur vos pratiques de production n'est pas une contrainte. C'est un levier de confiance.
+
+### La question de la consultation du CSE
+
+Si vous disposez d'un CSE, le Code du travail (article L. 2312-8) impose une consultation avant tout déploiement d'un outil affectant les conditions de travail ou les modalités de suivi des salariés. Des décisions de justice rendues en 2025 et 2026 ont conduit à des suspensions d'outils IA déployés sans cette consultation.
+
+Pour la communication interne, la question se pose surtout si l'outil utilisé génère des données sur les comportements des collaborateurs (fréquence de lecture, temps passé, réactions). Dans le cas d'une simple assistance à la rédaction, le périmètre est plus limité. Mieux vaut cependant clarifier le sujet avec votre DRH ou votre conseil juridique avant tout déploiement large.
+
+### Les prompts comme actif à gérer
+
+Les prompts que vous construisez pour votre communication interne ont de la valeur. Un prompt bien conçu pour votre newsletter hebdomadaire encode votre ton, votre structure, vos rubriques. C'est un actif qu'il faut stocker, versionner et ne pas laisser dans la tête d'un seul collaborateur.
+
+Quelques règles pratiques :
+
+- Stockez vos prompts dans un document partagé accessible à l'équipe concernée
+- Versionez-les quand vous les modifiez (date + raison de la modification)
+- Désignez un responsable de leur mise à jour
+- Testez-les sur un échantillon avant tout déploiement large
+
+
+## Ce que l'AI Act change pour votre communication interne générée
+
+Pour une PME, l'AI Act n'impose pas d'étiqueter les newsletters et CR internes générés par IA, mais impose bien d'identifier clairement tout chatbot interne déployé auprès des collaborateurs. L'AI Act (règlement UE 2024/1689) est entré en vigueur progressivement : ses obligations de transparence (article 50) s'appliquent depuis le 2 août 2026 et concernent directement les déployeurs PME.
+
+### Ce qui ne vous concerne pas (ou peu)
+
+L'article 50(4) de l'AI Act impose aux déployeurs d'étiqueter les contenus textuels générés par IA publiés "dans un but d'informer le public sur des questions d'intérêt public". Si votre newsletter interne et vos comptes rendus restent en interne et ne sont pas publiés au sens de cette définition, l'obligation stricte de l'article 50(4) ne s'applique pas.
+
+### Ce qui vous concerne dès aujourd'hui
+
+En revanche, si vous déployez un chatbot interne accessible à vos collaborateurs, l'article 50(1) s'applique : vous devez informer les utilisateurs qu'ils interagissent avec un système d'IA, sauf si cela est évident par nature.
+
+> Un chatbot interne appelé "Assistant RH" dont personne ne sait s'il est humain ou automatisé n'est pas conforme. Un chatbot clairement identifié comme outil IA dans son interface l'est. La distinction est simple à mettre en place, et elle protège aussi la confiance de vos équipes.
+
+L'article 50(2) concerne les fournisseurs d'outils IA générative : ils doivent marquer leurs sorties dans un format lisible par machine afin qu'elles soient détectables comme artificiellement générées. Cette obligation pèse sur vos prestataires, pas directement sur vous en tant que déployeur PME. Elle influe néanmoins sur le choix de vos outils.
+
+Pour une analyse détaillée des obligations de transparence et de leur application pratique dans le contexte d'un chatbot PME, notre article sur les [obligations de transparence de l'article 50 de l'AI Act](/blog/transparence-ia-article-50-pme-chatbot) couvre le sujet en profondeur.
+
+### La bonne pratique recommandée
+
+Même si l'obligation légale stricte ne s'applique pas à votre communication interne non publique, adopter une politique de transparence interne est une bonne pratique. Elle peut prendre la forme d'une mention simple ("Ce premier jet a été produit avec l'aide d'une IA et relu par [responsable]") dans le pied de vos newsletters ou CR. C'est ce que font déjà de nombreuses équipes dans les entreprises qui ont avancé sur ce sujet.
+
+La confiance des équipes dans les outils IA se construit sur la clarté, pas sur la dissimulation.
+
+
+## Ce que ça change pour votre organisation, concrètement
+
+Le principal bénéfice opérationnel de l'IA en communication interne n'est pas stylistique : c'est la régularité, le fait de produire chaque semaine, même dans les périodes chargées, parce que le coût de production est devenu tenable. Déléguer une partie de sa communication interne à l'IA ne change pas seulement le temps passé. Cela change la régularité.
+
+La principale raison pour laquelle les newsletters internes meurent dans les PME, c'est l'irrégularité. Le dirigeant a du contenu, mais il n'a pas le temps de le mettre en forme. Résultat : une semaine sur deux, la newsletter ne part pas. Les équipes désapprennent de la lire. Le canal perd sa crédibilité.
+
+Avec une IA comme rédacteur de premier jet, le temps de production passe de 45 minutes à 10-15 minutes. Sur cette base, la régularité devient accessible même dans les semaines chargées. Et la régularité, pour la communication interne, vaut plus que la perfection.
+
+> La vraie valeur de l'IA dans la communication interne n'est pas stylistique. C'est opérationnelle : elle abaisse suffisamment le coût de production pour que la régularité devienne tenable.
+
+Le même raisonnement s'applique aux comptes rendus. Dans les PME où les CR de réunion sont souvent absents ou produits trois jours après, le passage à une transcription + résumé IA change concrètement le fonctionnement.
+
+Ce que ça change, en pratique :
+
+- Les décisions sont tracées et accessibles à tous les participants.
+- Les actions sont listées avec les responsables identifiés.
+- Les délais sont visibles sans qu'on ait à les redemander.
+- Le dirigeant ne passe plus 20 minutes à résumer ce qui vient d'être dit.
+
+Sans sur-investissement.
+
+
+## Conclusion
+
+L'IA communication interne PME n'est pas un sujet réservé aux grandes entreprises avec une équipe communication. C'est un levier accessible dès cette semaine, avec des outils que vous avez probablement déjà, sur des tâches qui consomment votre temps sans vraiment requérir votre jugement.
+
+La grille de priorisation est simple : commencez par les flux répétitifs à structure fixe (newsletter, CR, annonces RH de routine), avec des outils grand public, sans intégration technique. Posez dès le départ les règles de ce que vous ne soumettez pas à l'IA et de ce que vous vérifiez avant diffusion. Et soyez transparent avec vos équipes sur vos pratiques de production.
+
+Les deux questions qui restent spécifiques à votre organisation : quels flux représentent le plus de temps perdu aujourd'hui ? Et quels sont les contenus internes trop sensibles pour être traités avec un outil grand public ?
+
+**La Smart Analyse de Smart Impulsion** est un audit d'une demi-journée à une journée centré sur un seul processus. Sur la communication interne, cela signifie : cartographier vos flux actuels, identifier les 2 ou 3 automatisations à fort ROI pour votre organisation spécifique, et poser le cadre de règles adapté à votre taille et à votre secteur. L'audit est payant (1 000 à 2 000 € HT), ciblé, et produit un livrable opérationnel. Si vous voulez savoir ce que ça représente avant de vous lancer, notre article sur [l'audit IA PME](/blog/audit-ia-pme-guide-complet) détaille la méthode et les livrables attendus. Ou rendez-vous directement sur [notre page Smart Analyse](/services/audit) pour en discuter.`,
+    author: "Laurent Bouzon",
+    date: "11 decembre 2026",
+    dateISO: "2026-12-11",
+    readTime: "9 min",
+    category: "Cas d'usage",
+    image: "/ia-communication-interne-pme-hero.png",
+    imageAlt: "Image d'illustration pour l'article \"IA et communication interne en PME : par où commencer pour gagner du temps sans perdre la confiance de vos équipes\"",
+    faq: [
+      {
+        question: "Quels flux de communication interne peut-on confier à l'IA dans une PME ?",
+        answer: "Les plus accessibles sont la newsletter hebdomadaire ou mensuelle, les comptes rendus de réunion à partir d'une transcription, les annonces RH de routine (rappels congés, évolutions procédures), et les notes d'organisation récurrentes. Les messages à forte charge managériale (arbitrages, annonces sensibles, recadrages) doivent rester entièrement rédigés par le dirigeant ou le manager concerné.",
+      },
+      {
+        question: "L'IA pour la communication interne, est-ce que ça nécessite un outil dédié ?",
+        answer: "Non. Les quick wins les plus rapides s'obtiennent avec des outils déjà en place : ChatGPT, Microsoft Copilot ou un modèle équivalent. Un chatbot interne connecté à vos documents internes représente une étape suivante, plus coûteuse et plus complexe à déployer.",
+      },
+      {
+        question: "L'AI Act s'applique-t-il à la communication interne générée par IA ?",
+        answer: "Pour la communication interne stricto sensu (non publiée au public), l'article 50(4) sur l'étiquetage des contenus d'intérêt public ne s'applique pas. En revanche, si vous déployez un chatbot interne accessible à vos collaborateurs, l'article 50(1) s'applique depuis le 2 août 2026 : vous devez informer l'interlocuteur qu'il interagit avec un système d'IA.",
+      },
+      {
+        question: "Faut-il consulter le CSE avant de déployer l'IA pour la communication interne ?",
+        answer: "Si l'outil modifie les conditions de travail ou les processus de suivi des salariés, le Code du travail (L. 2312-8) impose une consultation du CSE. Des suspensions d'outils IA ont été prononcées par des tribunaux en 2025-2026 faute de cette consultation. Mieux vaut clarifier le périmètre avec votre DRH ou votre conseil juridique avant tout déploiement.",
+      },
+      {
+        question: "Combien de temps peut-on réalistement gagner sur la communication interne avec l'IA ?",
+        answer: "Cela dépend du volume et de la régularité de vos flux actuels. Sur une newsletter hebdomadaire rédigée de zéro, le passage à une rédaction assistée par IA peut réduire le temps de production de moitié. Sur les comptes rendus de réunion, le gain est encore plus net dès lors qu'une transcription est disponible. L'objectif raisonnable pour une PME : libérer 2 à 4 heures par semaine sur l'ensemble des tâches de communication interne récurrentes.",
+      },
+    ],
+    howTo: {
+      name: "Déployer l'IA dans la communication interne d'une PME : méthode en 3 niveaux",
+      description: "Méthode progressive pour qu'un dirigeant de PME commence à déléguer ses flux de communication interne à l'IA, sans intégration technique, en partant des quick wins jusqu'au chatbot interne.",
+      totalTime: "PT8H",
+      steps: [
+        {
+          name: "Niveau 1 : Quick wins avec outils grand public",
+          text: "Ouvrez ChatGPT ou Microsoft Copilot. Rédigez un prompt de base pour votre newsletter hebdomadaire (contexte de l'entreprise, rubriques fixes, ton souhaité). Enregistrez ce prompt comme modèle réutilisable. Chaque semaine, alimentez le prompt avec vos faits bruts et relisez le résultat avant envoi. Pas d'intégration, pas de déploiement, pas de prestataire.",
+        },
+        {
+          name: "Niveau 2 : Connexion aux outils existants",
+          text: "Paramétrez un workflow dans votre outil de messagerie (Slack, Teams) pour générer un résumé hebdomadaire de l'activité des canaux. Créez des modèles de prompts pour chaque type d'annonce RH récurrente, stockés dans un document partagé. Formez les 2 ou 3 personnes qui les utiliseront. Aucun développement spécifique requis.",
+        },
+        {
+          name: "Niveau 3 : Chatbot interne connecté à vos documents",
+          text: "Déployez un chatbot interne connecté à vos documents (procédures, FAQ RH, politiques d'entreprise). Cette étape nécessite un prestataire, un budget, et une réflexion préalable sur la gouvernance des données. À envisager uniquement une fois les niveaux 1 et 2 en place et le gain avéré.",
+        },
+      ],
+    },
+  },
+  {
     slug: "audit-ia-ou-formation-ia-pme-par-quoi-commencer",
     title: "Audit IA ou formation IA : par quoi commencer en PME quand on part de zéro",
     seoTitle: "Audit IA ou formation IA PME : par quoi commencer",
