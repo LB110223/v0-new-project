@@ -69,6 +69,251 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "plan-impulsion-ia-2027-pme",
+    title: "Plan Impulsion IA 2027 en PME : ce qui change (et ce qu'il faut faire en décembre)",
+    seoTitle: "Plan Impulsion IA 2027 : ce qui change pour votre PME",
+    excerpt:
+      "80 M€, 12 mesures, lancement janvier 2027 : ce que le plan Impulsion IA change vraiment pour votre PME et les 4 décisions à prendre avant décembre.",
+    content: `Le plan Impulsion IA 2027 est annoncé depuis septembre 2026. 80 M€, 12 mesures, 30 millions d'actifs visés, selon le Ministère du Travail (travail-emploi.gouv.fr). Depuis lors, les prestataires de formation IA l'utilisent comme argument commercial et vos boîtes mail s'en ressentent.
+
+**En résumé :** le plan Impulsion IA 2027 est le volet compétences du programme national « Osez l'IA ». Il renforce les enveloppes OPCO et CPF pour les formations IA, crée trois nouveaux dispositifs (Explore IA, Impulsion IA RH, certification nationale), mais ne finance pas directement les PME. La plupart de ces dispositifs entrent en vigueur entre janvier et mai 2027.
+
+Mais voici ce que cet article ne fait pas : vous décrire les 12 mesures dans l'ordre chronologique. Cette lecture existe déjà, en plusieurs exemplaires, et elle ne répond pas à la vraie question d'un dirigeant de PME en décembre 2026.
+
+La vraie question est : **qu'est-ce que vous devez faire dans les prochaines semaines pour ne pas rater les premières échéances de janvier 2027 ?**
+
+Le point de départ, lui, est factuel. En 2025, 18 % des entreprises implantées en France déclaraient utiliser au moins une technologie d'intelligence artificielle, soit 8 points de plus qu'en 2024 et une multiplication par trois depuis 2023, selon l'INSEE Première n°2120 (juillet 2026). Pour les entreprises de 10 à 49 salariés, le taux atteint 15 %. La dynamique est réelle. Le plan Impulsion IA 2027 s'inscrit dans cette accélération. Il ne la crée pas.
+
+## Le plan Impulsion IA 2027 : ce que c'est vraiment (et ce que ce n'est pas)
+
+### 12 mesures pour 3 objectifs
+
+Le plan Impulsion IA 2027 est le volet formation et compétences du programme national « Osez l'IA ». Il est structuré en 3 axes :
+
+1. **Acculturer et former les actifs** (mesures 1 à 6) : plateforme Explore IA via Pix, certification nationale IA portée par l'Afpa et l'ANSSI, priorité CPF accordée aux formations IA, accords de branche sectoriels (EDEC IA).
+2. **Sensibiliser et accompagner les entreprises** (mesures 7 à 9) : dispositif Impulsion IA RH pour TPE-PME, label « Employeur IA responsable », mobilisation du réseau consulaire (CCI, CMA).
+3. **Soutenir le dialogue social** (mesures 10 à 12) : observatoire IA-emploi, obligations de négociation dans les branches, droits d'information des représentants du personnel.
+
+> Ce plan n'est pas un fonds de financement direct aux PME. Il renforce des dispositifs existants et en crée de nouveaux. En décembre 2026, la plupart des nouveaux dispositifs ne sont pas encore opérationnels.
+
+Pour votre [financement OPCO et CPF pour la formation IA](/blog/financement-formation-ia-pme-opco-cpf-france-2030), les règles du jeu n'ont pas changé depuis mai 2026. Ce que le plan change, c'est la priorité accordée aux formations IA dans ces enveloppes à partir du 1er janvier 2027.
+
+### Ce qui existe maintenant vs ce qui arrive en 2027
+
+Voici la distinction que les prestataires de formation ne font pas toujours clairement :
+
+**Disponible aujourd'hui (décembre 2026) :**
+- Votre OPCO, qui peut financer des formations IA dans votre plan de développement des compétences 2027. Les budgets OPCO pour 2027 se fixent en novembre-décembre. Si vous n'avez pas encore contacté votre OPCO, vous perdez du temps.
+- Les résultats des EDEC IA sectoriels, annoncés le 14 décembre 2026 : les PME de certaines branches bénéficieront d'outils dédiés (chartes sectorielles, autodiag, formations cofinancées à 50 % par l'État).
+- Le MOOC Afpa « L'IA décryptée », accessible sans frais depuis le 22 septembre 2026 (utile comme première étape d'acculturation interne).
+- L'autodiagnostic IA Bpifrance, disponible en ligne.
+
+**Ce qui arrive en 2027 (et ne justifie pas d'attendre) :**
+- 1er janvier 2027 : CPF IA priorité nationale (sous réserve du vote du projet de loi de finances 2027)
+- Janvier 2027 : ouverture publique d'Explore IA et démarrage des tests pilotes Impulsion IA RH
+- T1 2027 : dépôt de la certification nationale IA (Afpa/ANSSI)
+- Mai 2027 : lancement large d'Impulsion IA RH
+
+
+
+## Les 4 semaines qui comptent avant la fermeture de décembre
+
+Mi-décembre, vous bouclez vos entretiens annuels, votre budget 2027 et vos priorités de janvier. C'est précisément maintenant que les décisions de formation pour le premier trimestre se prennent. Ou ne se prennent pas.
+
+> Attendre les dispositifs de janvier pour commencer à réfléchir, c'est décaler votre calendrier de 6 à 8 semaines. Dans un contexte où 53 % des employés auront besoin d'une montée en compétences d'ici 2028 selon l'IBM 2026 CEO Study (2 000+ dirigeants, 33 pays), ce délai n'est pas neutre.
+
+### OPCO : vérifiez votre plan de développement des compétences avant le gel
+
+Les enveloppes OPCO pour 2027 se négocient en fin d'année. Si votre plan de développement des compétences 2027 n'intègre pas de ligne formation IA, il est trop tard pour l'ajouter une fois janvier arrivé.
+
+Trois actions concrètes avant le 20 décembre :
+
+- Contactez votre conseiller OPCO et demandez si des enveloppes spécifiques formation IA sont disponibles pour 2027 dans votre branche.
+- Vérifiez si votre branche figure parmi les bénéficiaires des EDEC IA dont les résultats sont publiés le 14 décembre 2026.
+- Inscrivez 2 à 3 formations IA dans votre plan de développement des compétences 2027, même si vous n'avez pas encore sélectionné le prestataire. La ligne budgétaire prime sur le choix précis du prestataire.
+
+Pour les entreprises de moins de 50 salariés, la prise en charge via OPCO peut atteindre 100 % du coût pédagogique, avec des plafonds variables selon l'OPCO (de 1 500 à 3 500 € par participant selon les branches).
+
+### CPF IA : identifier vos 2-3 collaborateurs prioritaires
+
+Le CPF devient une priorité nationale pour l'IA au 1er janvier 2027. Rappel de mécanique : le CPF est un droit individuel. C'est le collaborateur qui initie la demande, pas l'entreprise. Votre rôle en tant qu'employeur est de flécher, pas d'imposer.
+
+La bonne approche pour ces prochaines semaines :
+
+- Identifiez 2 à 3 postes où l'IA aurait un impact mesurable sur la productivité ou la qualité.
+- Croisez avec les collaborateurs qui ont le plus de droits CPF accumulés : ce sont les candidats naturels pour une formation certifiante IA dès janvier.
+- Préparez une conversation en entretien annuel sur l'objectif de [formation IA pour 2027](/blog/objectifs-ia-entretiens-annuels-pme). Le plan Impulsion IA vous donne un cadre externe crédible pour l'enclencher.
+
+Visez les collaborateurs qui utiliseront l'IA en production dans les 3 mois suivant la formation.
+
+> Former un collaborateur sur un outil qu'il n'utilisera pas dans son travail quotidien, c'est financer une curiosité, pas une compétence. Les formations IA qui produisent un ROI sont celles liées à un usage défini avant l'achat.
+
+Les formations IA achetées pour des collaborateurs sans cas d'usage concret immédiat n'ont pas de ROI mesurable.
+
+### Impulsion IA RH : se positionner pour le pilote de janvier 2027
+
+**Qu'est-ce que le dispositif Impulsion IA RH ?** C'est un mécanisme d'accompagnement spécifiquement conçu pour les TPE-PME, intégré au plan Impulsion IA 2027, qui vise à aider les petites entreprises à déployer des formations IA adaptées à leurs processus réels, via les OPCO et le réseau consulaire. Il n'est pas encore opérationnel en décembre 2026.
+
+Mais en décembre 2026, ni l'opérateur, ni le budget précis, ni les conditions d'accès ne sont confirmés.
+
+Ce qui est su à ce stade :
+- Tests pilotes auprès d'un « petit groupe d'entreprises » en janvier 2027
+- Lancement large prévu en mai 2027
+- Accès probable via le réseau OPCO et CCI
+
+L'action utile maintenant : signalez votre intérêt auprès de votre OPCO ou de votre CCI et demandez à être informé dès que les modalités d'accès au pilote seront publiées. Vous ne pouvez pas vous inscrire formellement aujourd'hui. Mais les PME qui auront signalé leur intérêt auprès des bons interlocuteurs seront mieux positionnées en janvier.
+
+
+
+## Les 3 pièges à éviter
+
+### Piège 1 : attendre Explore IA pour ne rien faire maintenant
+
+**Qu'est-ce qu'Explore IA ?** Explore IA est la plateforme nationale de sensibilisation à l'IA portée par Pix (l'opérateur public de certification numérique), prévue pour une ouverture publique en janvier 2027. Elle propose des parcours de découverte de l'IA accessibles à tous les actifs, sans prérequis techniques. Elle est distincte des formations métier certifiantes.
+
+Elle ouvre en janvier 2027. Elle est utile pour une première acculturation collective. Elle ne remplace ni une formation métier, ni une mise en production sur vos outils réels.
+
+Plusieurs prestataires utilisent l'argument « attendez Explore IA, ce sera le point de départ » pour justifier l'inaction de leurs prospects. C'est une posture confortable pour tout le monde sauf pour vous. Vos concurrents qui ont commencé à former leurs équipes en 2026 auront 6 à 12 mois d'avance en pratique opérationnelle.
+
+### Piège 2 : sur-investir en formation avant tout diagnostic
+
+Le plan Impulsion IA 2027 finance la formation. Il ne dit pas quelle formation, ni pour qui, ni sur quel processus. C'est précisément la question qu'il laisse sans réponse, et que vous devez résoudre avant de mobiliser un OPCO.
+
+> « Une entreprise qui se contente d'envoyer un lien vers une plateforme publique, sans relier la formation aux outils réellement utilisés, aux données traitées et aux décisions prises, dispose d'une mesure faible. » (source : natural-net.fr, analyse du plan Impulsion IA 2027)
+
+On constate régulièrement ce scénario : une PME mobilise son OPCO pour une formation IA généraliste de 2 jours, le prestataire la délivre, les participants valident l'attestation, et six mois plus tard personne n'utilise rien de nouveau. Le problème n'était pas le budget : c'était l'absence de diagnostic préalable sur le processus cible et le niveau réel des équipes.
+
+### Piège 3 : confondre CPF individuel et plan de formation entreprise
+
+Ce sont deux outils distincts, deux décisions distinctes, et deux délais distincts.
+
+Le **CPF** est un droit individuel :
+- Initié par le collaborateur
+- Utilisable sur les formations certifiantes éligibles
+- Non soumis à l'accord de l'employeur pour les formations hors temps de travail
+
+Le **plan de développement des compétences** est un levier employeur :
+- Décidé et financé par l'entreprise via l'OPCO
+- Intègre toutes les formations, certifiantes ou non
+- Se planifie en fin d'année pour l'exercice suivant
+
+Ces deux outils sont complémentaires, pas interchangeables. Un dirigeant qui compte uniquement sur le CPF de ses collaborateurs pour financer la formation IA 2027 abandonne le levier le plus actionnable (le plan de compétences via OPCO) et perd le contrôle sur le choix des formations et les profils formés.
+
+
+
+## Avant d'acheter une formation : le diagnostic de niveau
+
+### Pourquoi l'ordre compte
+
+Le plan Impulsion IA 2027 finance le « comment ». Il ne répond pas au « quoi » ni au « qui ». Ce sont pourtant ces deux questions qui déterminent le ROI réel de votre investissement formation.
+
+L'article IBM 2026 CEO Study cité plus haut l'illustre : 53 % des employés auront besoin d'une montée en compétences, mais pas sur les mêmes outils, ni avec le même niveau d'intensité. La massification visée par le plan (30 millions d'actifs) est incompatible avec la priorisation que vous devez faire pour votre PME de 30 ou 80 salariés.
+
+Consulter notre guide sur [l'arbitrage entre audit IA et formation IA](/blog/audit-ia-ou-formation-ia-pme-par-quoi-commencer) reste le préalable logique à tout engagement de budget formation.
+
+### Ce que le diagnostic doit révéler
+
+Avant de mobiliser un OPCO ou de flécher un CPF, trois questions méritent une réponse documentée :
+
+1. **Quel processus est prioritaire ?** Pas le processus le plus visible ou le plus demandé par vos équipes, mais celui où l'IA produit un gain mesurable sur la durée et le coût.
+2. **Quel collaborateur est prêt à être formé ?** Le niveau technique minimal varie selon les formations. Une formation sur l'automatisation de processus ne s'adresse pas aux mêmes profils qu'une formation sur l'analyse de données. Former le mauvais profil, c'est financer une formation qui ne se traduit pas en production.
+3. **Avez-vous d'abord besoin de formation ou d'implémentation ?** C'est la question que personne ne pose, et qui conditionne tout le reste. Former vos équipes sur un outil que vous n'avez pas encore déployé revient à investir dans la théorie. Former vos équipes sur un outil déjà en place mais mal configuré revient à optimiser un problème structurel sans le résoudre.
+
+Si vous désignez un [référent IA interne pour piloter le plan en interne](/blog/referent-ia-interne-pme), c'est à lui que revient ce travail de diagnostic, pas au prestataire de formation, qui a intérêt à vous vendre la formation.
+
+Une approche structurée du [plan de formation IA en PME](/blog/formation-ia-dirigeants-guide-pratique) commence par ce diagnostic, pas par le catalogue de formations.
+
+
+
+## Questions fréquentes
+
+**Qu'est-ce que le plan Impulsion IA 2027 ?**
+
+Le plan Impulsion IA 2027 est le volet formation et compétences du plan national « Osez l'IA », annoncé par le Ministère du Travail le 22 septembre 2026. Il regroupe 12 mesures structurées en 3 axes : acculturer et former les actifs (mesures 1 à 6), sensibiliser et accompagner les entreprises (mesures 7 à 9), soutenir le dialogue social (mesures 10 à 12). Budget annoncé : plus de 80 M€ inscrits au projet de loi de finances 2027. Objectif officiel : former ou acculturer plus de 30 millions d'actifs d'ici 2027.
+
+**Le plan Impulsion IA 2027 finance-t-il la formation directement ?**
+
+Non. Le plan Impulsion IA 2027 n'est pas un fonds de financement direct aux PME. Il renforce des dispositifs existants (OPCO, CPF) et crée de nouveaux mécanismes : Explore IA (plateforme de sensibilisation via Pix), Impulsion IA RH (accompagnement TPE-PME), certification nationale IA (Afpa/ANSSI). En décembre 2026, les OPCO existants restent le levier le plus actionnable pour financer des formations IA dans votre plan de développement des compétences 2027.
+
+**Quand le dispositif Impulsion IA RH sera-t-il disponible pour les PME ?**
+
+Tests pilotes auprès d'un petit groupe d'entreprises en janvier 2027, lancement large en mai 2027. L'opérateur et le budget précis ne sont pas encore confirmés à la date de publication de cet article (décembre 2026). Une PME qui attend ce dispositif pour agir perdra 5 à 6 mois par rapport aux entreprises qui mobilisent leur OPCO dès maintenant. Action recommandée : signalez votre intérêt auprès de votre OPCO ou CCI maintenant pour être positionné dès l'ouverture des candidatures.
+
+**Qu'est-ce que la priorité CPF IA au 1er janvier 2027 ?**
+
+À partir du 1er janvier 2027 (sous réserve du vote du PLF 2027), l'IA devient une priorité nationale pour le Compte Personnel de Formation. Concrètement : les formations IA éligibles au CPF bénéficieront de taux de prise en charge plus favorables. Point de vigilance : le CPF est un droit individuel. C'est le collaborateur qui initie la demande, pas l'employeur. Ne confondez pas cet outil avec le plan de développement des compétences, que vous pilotez via votre OPCO.
+
+**Par quoi commencer avant de mobiliser le plan Impulsion IA 2027 ?**
+
+Par un diagnostic de niveau interne sur trois questions : quel processus est prioritaire pour l'IA dans votre entreprise, quel profil de collaborateur est prêt à être formé, avez-vous d'abord besoin de formation ou d'implémentation. Sans ce diagnostic préalable, vous risquez d'acheter une formation inadaptée au contexte réel de votre PME et de mobiliser un budget OPCO ou CPF sans ROI mesurable.
+
+
+
+## Passez de la théorie à l'action
+
+Le plan Impulsion IA 2027 est une opportunité réelle. 80 M€ mobilisés, des dispositifs de financement renforcés, une priorité nationale accordée aux formations IA : le contexte est favorable.
+
+Mais le plan ne fait pas le diagnostic à votre place. Il ne vous dit pas quel processus automatiser en priorité, quel collaborateur former en premier, ni si vous avez d'abord besoin de formation ou de mise en production.
+
+C'est précisément ce que couvre un **Smart Analyse** : une demi-journée à une journée sur un seul processus, pour identifier ce qui mérite d'être formé et ce qui mérite d'être implémenté, avant que vous engagiez un budget OPCO ou un CPF sur la mauvaise formation.
+
+**Tarif : 1 000 à 2 000 € HT selon la complexité du processus audité.**
+
+Avant de décider comment mobiliser le plan Impulsion IA 2027 pour votre PME, commencez par savoir ce que vous devez vraiment faire. [Demandez un Smart Analyse](/services/audit).`,
+    author: "Laurent Bouzon",
+    date: "15 decembre 2026",
+    dateISO: "2026-12-15",
+    readTime: "11 min",
+    category: "Formation IA",
+    image: "/plan-impulsion-ia-2027-pme-hero.png",
+    imageAlt: "Image d'illustration pour l'article \"Plan Impulsion IA 2027 en PME : ce qui change (et ce qu'il faut faire en décembre)\"",
+    faq: [
+      {
+        question: "Qu'est-ce que le plan Impulsion IA 2027 ?",
+        answer: "Le plan Impulsion IA 2027 est le volet formation et compétences du plan national « Osez l'IA », annoncé par le Ministère du Travail le 22 septembre 2026. Il regroupe 12 mesures structurées en 3 axes : acculturer et former les actifs, sensibiliser et accompagner les entreprises, soutenir le dialogue social. Budget annoncé : plus de 80 M€ inscrits au projet de loi de finances 2027. Objectif : former ou acculturer plus de 30 millions d'actifs.",
+      },
+      {
+        question: "Le plan Impulsion IA 2027 finance-t-il la formation directement ?",
+        answer: "Non. Le plan Impulsion IA 2027 n'est pas un fonds de financement direct aux PME. Il renforce des dispositifs existants (OPCO, CPF) et crée de nouveaux mécanismes (Explore IA, Impulsion IA RH, certification nationale). En décembre 2026, les OPCO existants restent le levier le plus actionnable pour financer des formations IA dans votre plan de développement des compétences 2027.",
+      },
+      {
+        question: "Quand le dispositif Impulsion IA RH sera-t-il disponible pour ma PME ?",
+        answer: "Le dispositif Impulsion IA RH, spécialement conçu pour les TPE-PME, est en phase de tests pilotes auprès d'un petit groupe d'entreprises en janvier 2027. Le lancement large est prévu en mai 2027. En décembre 2026, le nom de l'opérateur et le budget précis ne sont pas encore confirmés. Une PME qui attend ce dispositif pour agir perdra 5 à 6 mois.",
+      },
+      {
+        question: "Qu'est-ce que la priorité CPF IA au 1er janvier 2027 ?",
+        answer: "À partir du 1er janvier 2027 (sous réserve du vote du projet de loi de finances 2027), l'IA devient une priorité nationale pour le Compte Personnel de Formation. Concrètement, les formations IA éligibles au CPF bénéficieront de taux de prise en charge plus favorables. Le CPF reste un outil individuel : c'est le collaborateur qui initie la demande, pas l'entreprise. Il ne faut pas le confondre avec le plan de développement des compétences, qui relève de la décision de l'employeur via l'OPCO.",
+      },
+      {
+        question: "Par quoi commencer avant de mobiliser le plan Impulsion IA 2027 ?",
+        answer: "Avant de mobiliser un OPCO ou un CPF dans le cadre du plan Impulsion IA, la première étape est un diagnostic de niveau interne : quel processus est prioritaire pour l'IA dans votre entreprise, quel profil de collaborateur est prêt à être formé, et avez-vous d'abord besoin de formation ou d'implémentation ? Sans ce diagnostic, vous risquez d'acheter une formation inadaptée au contexte réel de votre PME.",
+      },
+    ],
+    howTo: {
+      name: "Profiter du plan Impulsion IA 2027 en PME : 4 actions avant fin décembre",
+      description: "Les 4 actions à prendre avant la fermeture de décembre 2026 pour être positionné sur les dispositifs Impulsion IA 2027 dès janvier.",
+      totalTime: "PT4H",
+      steps: [
+        {
+          name: "Vérifier son OPCO et son plan de développement des compétences",
+          text: "Contactez votre OPCO avant le 20 décembre pour savoir si votre plan de développement des compétences 2027 est validé et si des enveloppes formation IA sont disponibles.",
+        },
+        {
+          name: "Identifier les 2-3 collaborateurs prioritaires pour une certification CPF IA",
+          text: "Croisez les postes à fort impact IA avec ceux qui ont le plus de CPF accumulés. Visez les collaborateurs qui utiliseront l'IA en production, pas ceux qui veulent juste essayer.",
+        },
+        {
+          name: "Se positionner pour le dispositif Impulsion IA RH",
+          text: "Vérifiez si votre OPCO ou CCI participe au pilote Impulsion IA RH de janvier 2027. C'est une enveloppe dédiée aux PME, pas accessible via les canaux habituels.",
+        },
+        {
+          name: "Faire un diagnostic de niveau interne avant d'acheter",
+          text: "Avant de commander une formation, évaluez le niveau réel de vos équipes sur 3 outils IA et 2 processus cibles. Sans ce diagnostic, vous risquez d'acheter une formation inadaptée.",
+        },
+      ],
+    },
+  },
+  {
     slug: "referent-ia-interne-pme",
     title: "Référent IA interne PME : faut-il nommer quelqu'un ? La décision en 3 étapes",
     seoTitle: "Référent IA interne PME : la décision en 3 étapes",
