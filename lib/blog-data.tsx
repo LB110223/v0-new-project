@@ -69,6 +69,258 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "rapport-ia-conseil-administration-pme-2027",
+    title: "Rapport IA pour votre conseil d'administration : ce que le dirigeant PME doit présenter en décembre",
+    seoTitle: "Rapport IA PME : présenter l'IA à votre CA en 2027",
+    excerpt:
+      "Que présenter à votre CA sur l'IA 2026 : les 5 blocs du rapport PME, le risque juridique en cas d'incident et le calendrier AI Act 2027.",
+    content: `Le conseil d'administration démarre. Un administrateur pose la question directement : "Qu'est-ce qu'on a dépensé en IA cette année, et qu'est-ce que ça nous a rapporté ?"
+
+Silence.
+
+Le dirigeant a bien lancé trois projets. Il sait que ChatGPT est utilisé dans plusieurs services. Il a un vague souvenir d'un tableau Excel quelque part. Mais un document structuré, défendable, avec des chiffres et une position sur 2027 ? Rien.
+
+Cette scène se répète dans des centaines de PME en ce mois de décembre 2026. L'IA est entrée dans les entreprises, souvent par la fenêtre. Les CA, eux, l'attendent par la grande porte.
+
+**Qu'est-ce qu'un rapport IA pour le CA ?** C'est un document d'une page, présenté en séance annuelle ou semestrielle, qui répond à quatre questions : quels systèmes IA l'entreprise exploite-t-elle, quels risques juridiques et réglementaires cela crée-t-il, quelles mesures de gouvernance sont en place, et quelles décisions d'investissement sont prévues pour l'exercice suivant. Ce n'est pas une présentation technique : c'est un acte de gouvernance.
+
+> **Chiffre à retenir :** 18 % des entreprises françaises utilisent l'IA en 2025, un chiffre multiplié par trois depuis 2023 (INSEE Première n°2120, juillet 2026). Votre CA a probablement lu ce chiffre. Il sait que vous êtes concerné.
+
+## Ce que votre CA attend vraiment, et ce que vous lui préparez d'habitude
+
+Les administrateurs et actionnaires ne demandent pas un exposé sur les modèles de langage. Ils posent quatre questions, dans cet ordre :
+
+- Qu'est-ce qu'on exploite aujourd'hui, et est-ce que c'est maîtrisé ?
+- Que peut-il nous arriver si quelque chose déraille ?
+- Qu'avons-nous mis en place pour limiter ce risque ?
+- Où allons-nous en 2027, et pour combien ?
+
+La plupart des dirigeants préparent une réponse à la première question (parfois). Les trois autres restent sans réponse documentée.
+
+> **Alerte :** 66 % des répondants estiment que leur conseil d'administration ne connaît pas suffisamment l'IA (Deloitte Canada, Gouvernance de l'IA 2, 2025). Ce déficit de connaissance ne dispense pas le dirigeant de sa responsabilité : il l'alourdit.
+
+### PME familiale vs ETI avec CA formalisé
+
+Les attentes ne sont pas identiques selon la structure de gouvernance.
+
+Dans une **PME familiale**, les actionnaires veulent du ROI et des risques. Combien avez-vous investi, qu'avez-vous récupéré, quelles expositions nouvelles avez-vous créées. Le ton est celui d'un rapport de gestion ordinaire. Pas besoin de parler d'AI Act si aucun système à haut risque n'est en production (les systèmes à haut risque étant ceux listés à l'annexe III du règlement européen AI Act : outils RH de recrutement ou d'évaluation de la performance, systèmes de scoring de crédit, outils déployés dans les infrastructures critiques ou dans le secteur éducatif).
+
+Dans une **ETI avec un CA formalisé**, la conformité réglementaire devient un sujet à part entière. Les administrateurs indépendants, souvent conseillés par des juristes, posent des questions sur la gouvernance, les audits, la traçabilité. L'AI Act cesse d'être une abstraction pour devenir une obligation de documentation.
+
+> La structure du rapport est la même dans les deux cas. L'emphase change selon la nature des interlocuteurs et le niveau de risque réglementaire de l'entreprise.
+
+## Les 5 blocs du rapport IA pour le CA : ce qui est non négociable
+
+Un rapport IA pour le CA tient sur une page. C'est sa force, pas sa limite. Voici les cinq blocs à produire, dans l'ordre de lecture logique pour un non-technicien.
+
+1. **L'inventaire des usages actifs**
+   - Liste des systèmes IA utilisés en production (nom de l'outil, processus concerné, volume d'utilisation mensuel)
+   - Distinction entre usages officiels (achetés par l'entreprise) et usages "shadow" (outils IA utilisés par les collaborateurs avec leurs propres comptes personnels, sans validation ni contrôle de l'entreprise)
+   - Nombre de collaborateurs exposés par service
+
+2. **Le ROI mesuré sur 2026**
+   - Gains chiffrés projet par projet : temps récupéré, coûts évités, revenus additionnels attribuables
+   - Investissements totaux : licences, temps de mise en place, formation
+   - Ratio net par projet (en cohérence avec la méthode décrite dans l'article sur le [ROI de l'IA en entreprise](/blog/roi-intelligence-artificielle-entreprise))
+
+3. **Les risques et expositions**
+   - Exposition RGPD : quelles données personnelles transitent par des systèmes IA tiers ?
+   - Exposition AI Act : l'entreprise déploie-t-elle des systèmes classifiés à haut risque selon l'annexe III du règlement ?
+   - Incidents constatés en 2026 : erreurs, biais, fuites, refus de service
+
+4. **La gouvernance mise en place**
+   - Politique d'usage IA existante (ou absence à documenter)
+   - Procédures de validation avant déploiement
+   - Référent interne identifié (ou absence)
+   - Pour structurer ce bloc, le [cadre de gouvernance IA pour PME et ETI](/blog/gouvernance-ia-entreprise-cadre-pme-eti) détaille les quatre composantes attendues
+
+5. **Le cap 2027**
+   - 1 à 3 décisions d'investissement avec justification ROI
+   - Budget prévisionnel et critères d'arrêt
+   - Points de vigilance réglementaires (voir calendrier ci-dessous)
+
+> **Format recommandé :** un tableau par bloc, une colonne "statut" (vert/orange/rouge), une colonne "action requise du CA" (vote, information, prise de note). Le CA sait immédiatement ce qu'on attend de lui.
+
+Pour sélectionner les bons indicateurs à faire figurer dans le bloc ROI, les [KPIs de projet IA pour PME](/blog/kpis-projet-ia-pme) offrent une grille directement utilisable.
+
+## Ce que l'absence de ce rapport vous expose à
+
+**Que risque concrètement un dirigeant PME qui ne présente pas de rapport IA à son CA ?** L'absence de documentation IA n'est pas une posture neutre. Elle crée trois types d'exposition concrète.
+
+### Responsabilité personnelle du dirigeant
+
+L'IA n'a pas de personnalité juridique. Toute décision prise à partir d'un système d'IA, qu'il s'agisse d'un algorithme de scoring fournisseur, d'un outil de génération de contrats ou d'un assistant RH, reste imputable au dirigeant ou à l'entreprise.
+
+Depuis le **9 décembre 2026**, la directive européenne 2024/2853 sur la responsabilité du fait des produits défectueux étend explicitement ce régime aux logiciels et systèmes d'IA. Un logiciel IA qui cause un préjudice entre dans le champ de cette directive. L'entreprise qui l'a déployé répond des dommages.
+
+En cas de litige, la question posée par le tribunal sera simple : "Saviez-vous que ce système IA était utilisé, et qu'aviez-vous fait pour en maîtriser les risques ?" Un rapport CA documentant les usages et les mesures prises répond à cette question. L'absence de rapport y répond aussi, mais différemment.
+
+### Le shadow IA : un risque non documenté
+
+Voici un chiffre qui devrait figurer dans tout rapport CA de décembre 2026 : **96 % des dirigeants français soupçonnent que leurs employés utilisent des outils d'IA générative avec des identifiants personnels** (Management RSE / ChangeNOW 2025).
+
+Soupçonner n'est pas documenter. Et ne pas documenter, c'est ne pas gérer.
+
+Ces usages non officiels créent des expositions RGPD (données clients ou RH transmises à des serveurs tiers), des risques de confidentialité (codes sources, contrats, données financières) et des incohérences dans les processus que personne ne contrôle.
+
+> **Red flag :** Si vous ignorez combien de collaborateurs utilisent des outils IA avec leur adresse email personnelle dans vos processus métier, vous ne pouvez pas répondre à la question "que peut-il nous arriver" devant votre CA. Cette question reviendra, et il vaut mieux y répondre en décembre que lors d'un incident.
+
+### L'exposition vis-à-vis des auditeurs et des tiers
+
+Un commissaire aux comptes, un repreneur potentiel ou un partenaire financier qui effectue une due diligence en 2027 inclura systématiquement une revue des usages IA dans son périmètre. L'absence de documentation sera lue comme une lacune de gouvernance, au même titre qu'une politique de sécurité informatique absente.
+
+## Le calendrier réglementaire qui rend ce rapport urgent en décembre 2026
+
+**Pourquoi décembre 2026 est-il le bon moment pour produire ce rapport ?** Le timing n'est pas anodin. Deux échéances réglementaires majeures convergent sur 2027.
+
+### Directive 2024/2853 : applicable depuis le 9 décembre 2026
+
+La directive européenne 2024/2853 sur la responsabilité du fait des produits défectueux est entrée en vigueur au niveau européen le 9 décembre 2026. Elle inclut explicitement les logiciels et systèmes d'IA dans son champ. Tout incident causé par un système IA déployé après cette date entre dans son périmètre.
+
+Préparer un rapport CA en décembre 2026, c'est photographier l'état de votre parc IA exactement au moment où ce régime entre en vigueur. C'est votre base de référence juridique.
+
+### AI Act Article 26 : deadline au 2 décembre 2027
+
+Pour les déployeurs de systèmes IA classifiés à haut risque (liste à l'annexe III du règlement : systèmes RH, crédit, infrastructure critique, éducation, justice), **l'article 26 de l'AI Act impose la conservation des logs d'utilisation pendant au moins six mois**. La deadline pour ces obligations est fixée au **2 décembre 2027**.
+
+- Les PME du secteur financier qui utilisent des systèmes de scoring sont concernées
+- Les ETI utilisant des outils IA dans le recrutement ou la gestion de la performance sont concernées
+- Les entreprises de services essentiels déployant des systèmes IA dans leur infrastructure opérationnelle sont concernées
+
+> **À noter :** La plupart des PME n'exploitent pas de systèmes à haut risque au sens strict. Mais l'inventaire documenté dans votre rapport CA est précisément ce qui vous permet de l'affirmer avec certitude devant votre CA, et non pas de le supposer.
+
+Pour approfondir les obligations réglementaires et leur calendrier, l'article de [revue annuelle des projets IA en PME](/blog/revue-annuelle-projets-ia-pme) détaille les points de contrôle internes à effectuer avant de préparer le rapport CA.
+
+## Comment produire ce rapport sans y passer trois semaines
+
+### Le problème de la matière première
+
+Le rapport CA ne se rédige pas à partir de rien. Il nécessite une matière première factuelle : inventaire des outils, chiffres de ROI mesurés, incidents documentés, état des conformités. C'est précisément cette matière qui manque dans la plupart des PME en décembre.
+
+Deux situations se présentent :
+
+- **Vous avez fait une revue annuelle interne en novembre :** le rapport CA se rédige en deux heures à partir de cette base. Vous agrégez, vous reformulez pour un public non-technique, vous ajoutez la dimension réglementaire.
+- **Vous n'avez pas de revue interne :** vous devez produire la matière et le rapport simultanément, sous contrainte de temps. C'est là que l'effort explose.
+
+### Les quatre questions structurantes
+
+Quelle que soit votre situation de départ, le rapport se construit autour de quatre questions, dans cet ordre :
+
+1. Qu'exploitons-nous ? (inventaire)
+2. Que peut-il arriver ? (risques)
+3. Que faisons-nous ? (gouvernance)
+4. Qu'est-ce qui change en 2027 ? (cap)
+
+Ces quatre questions tiennent sur une page. Chaque réponse tient en cinq lignes maximum. Le CA n'a pas besoin de plus pour exercer sa responsabilité de surveillance.
+
+### Les pièges à éviter
+
+- Ne pas confondre ce rapport avec une présentation technique. Zéro acronyme non expliqué, zéro benchmark de modèles.
+- Ne pas lister des projets "en cours d'évaluation" sans préciser le budget engagé et la date de décision attendue.
+- Ne pas omettre les usages shadow sous prétexte qu'ils ne sont "pas officiels" : ils créent des risques réels.
+- Ne pas produire un document de 20 pages. Un rapport CA de 20 pages sur l'IA ne sera pas lu.
+
+> **Principe de base :** Si votre CA ne peut pas lire et comprendre ce rapport en moins de dix minutes, il n'est pas au bon niveau d'abstraction.
+
+## Questions fréquentes
+
+### Que doit contenir un rapport IA pour le conseil d'administration d'une PME ?
+
+Un rapport IA pour le CA répond à quatre questions : qu'exploitons-nous, que peut-il arriver, que faisons-nous, qu'est-ce qui change. Concrètement, cela couvre un inventaire des usages actifs, le ROI mesuré sur l'exercice, les risques RGPD et AI Act identifiés, les mesures de gouvernance en place, et le cap d'investissement pour 2027. Le tout tient sur une page pour une PME de moins de 100 salariés.
+
+### Le dirigeant est-il responsable en cas d'incident causé par l'IA ?
+
+Oui. L'IA n'a pas de personnalité juridique. Depuis le 9 décembre 2026, la directive 2024/2853 étend le régime de responsabilité du fait des produits défectueux aux logiciels et systèmes d'IA. Le dirigeant qui ne peut pas documenter qu'il connaissait les systèmes déployés et avait mis en place des mesures de maîtrise se retrouve dans une position défavorable.
+
+### Comment présenter les investissements IA à ses actionnaires familiaux ?
+
+Avec un tableau synthétique par projet : investissement engagé, gain mesuré (en temps ou en euros), statut (actif, arrêté, en test). Pas de jargon. L'actionnaire familial veut savoir si l'argent a été bien dépensé et si l'entreprise ne prend pas de risques inconsidérés. Répondre à ces deux questions suffit.
+
+### À quelle fréquence informer son CA sur les projets IA ?
+
+Un point annuel en fin d'exercice est le minimum. Pour une ETI avec un CA formalisé et des projets IA actifs dans des processus à fort enjeu, un point semestriel est préférable. L'AI Act impose aux déployeurs de systèmes à haut risque des obligations de registre qui supposent une revue interne au moins trimestrielle.
+
+### Qu'est-ce que l'AI Act impose au dirigeant PME vis-à-vis de son CA ?
+
+Pour les PME déployant des systèmes classifiés à haut risque (annexe III du règlement), l'article 26 impose la conservation des logs d'utilisation pendant au moins six mois, avec une deadline au 2 décembre 2027. Le rapport CA documentant les systèmes déployés constitue la preuve de gouvernance attendue. Pour la majorité des PME qui n'exploitent pas de systèmes à haut risque, l'inventaire documenté permet simplement de confirmer cette situation avec certitude.
+
+## Passez de la théorie à l'action
+
+La difficulté n'est pas de rédiger le rapport. Elle est de disposer de la matière première factuelle pour le remplir honnêtement : un inventaire fiable, des chiffres de ROI mesurés, une analyse des risques réglementaires.
+
+Smart Impulsion propose la **Smart Analyse** : en une demi-journée à une journée, sur un seul de vos processus clés, vous obtenez un diagnostic structuré. Le livrable couvre :
+
+- l'inventaire des usages IA identifiés sur le processus audité
+- les risques RGPD et AI Act associés, avec le niveau d'exposition
+- les gains mesurables, chiffrés et défendables devant un tiers
+
+Ce diagnostic constitue directement la matière première du bloc ROI et du bloc risques de votre rapport CA.
+
+Tarif fixe, de 1 000 à 2 000 € HT. [Découvrir la Smart Analyse](/services/audit)
+
+> Le rapport CA IA n'est pas un exercice de communication. C'est un acte de gouvernance, avec une date sur le document et une signature implicite du dirigeant.
+
+En décembre 2026, avec la directive 2024/2853 applicable depuis le 9 décembre et l'AI Act article 26 qui entre en vigueur en décembre 2027, l'absence de ce document expose le dirigeant de façon mesurable.
+
+Un administrateur ou un actionnaire qui pose la question mérite une réponse documentée. Pas une impression générale.`,
+    author: "Laurent Bouzon",
+    date: "18 decembre 2026",
+    dateISO: "2026-12-18",
+    readTime: "10 min",
+    category: "Strategie & ROI",
+    image: "/rapport-ia-conseil-administration-pme-2027-hero.png",
+    imageAlt: "Image d'illustration pour l'article \"Rapport IA pour votre conseil d'administration : ce que le dirigeant PME doit présenter en décembre\"",
+    faq: [
+      {
+        question: "Que doit contenir un rapport IA pour le conseil d'administration d'une PME ?",
+        answer: "Un rapport IA pour le CA doit tenir sur une page et répondre à quatre questions : qu'exploitons-nous comme systèmes IA en production, que peut-il arriver en cas d'incident (exposition juridique et réglementaire), que faisons-nous pour maîtriser ces risques, et qu'est-ce qui change en 2027 (AI Act, nouveaux projets). Concrètement, cela couvre l'inventaire des usages, le ROI mesuré, les risques RGPD et AI Act, et le cap d'investissement pour l'exercice suivant.",
+      },
+      {
+        question: "Le dirigeant est-il responsable pénalement en cas d'incident causé par l'IA ?",
+        answer: "Oui. L'IA n'a pas de personnalité juridique : toute décision prise à partir d'un système d'IA reste imputable au dirigeant ou à l'entreprise. Depuis le 9 décembre 2026, la directive européenne 2024/2853 sur la responsabilité du fait des produits défectueux étend explicitement ce régime aux logiciels et systèmes d'IA. L'absence de documentation sur les usages IA constitue une circonstance aggravante en cas de litige.",
+      },
+      {
+        question: "Comment présenter les investissements IA à ses actionnaires ?",
+        answer: "Pour des actionnaires familiaux, l'angle ROI et risques est prioritaire : combien avons-nous investi, qu'avons-nous mesuré comme gains, et quelles expositions avons-nous créées. Évitez le jargon technique : parlez de processus concernés, de temps récupéré, de coûts évités. Un tableau synthétique par projet avec investissement, gain mesuré et statut (actif, arrêté, en test) suffit pour une PME de moins de 50 salariés.",
+      },
+      {
+        question: "À quelle fréquence informer son CA sur les projets IA ?",
+        answer: "Un point annuel en fin d'exercice est le minimum. Pour une ETI avec un CA formalisé et des projets IA actifs dans des processus à fort enjeu (finance, RH, relation client), un point semestriel est préférable. L'AI Act impose par ailleurs aux déployeurs de systèmes à haut risque de tenir des registres accessibles, ce qui suppose une revue interne au moins trimestrielle.",
+      },
+      {
+        question: "Qu'est-ce que l'AI Act impose au dirigeant PME vis-à-vis de son conseil ?",
+        answer: "Pour les PME déployant des systèmes IA à haut risque (catégories listées à l'annexe III du règlement), l'article 26 de l'AI Act impose de conserver les logs d'utilisation pendant au moins six mois. La deadline réglementaire pour ces obligations est fixée au 2 décembre 2027. Un rapport CA documentant les systèmes déployés constitue la preuve de gouvernance attendue par un auditeur ou un juge.",
+      },
+    ],
+    howTo: {
+      name: "Produire le rapport IA pour son conseil d'administration",
+      description: "Méthode en 5 étapes pour construire un rapport IA clair et défendable devant son CA ou ses actionnaires en fin d'exercice",
+      totalTime: "PT8H",
+      steps: [
+        {
+          name: "Cartographier les usages IA actifs",
+          text: "Lister tous les systèmes IA utilisés dans l'entreprise, qu'ils soient officiels ou non.",
+        },
+        {
+          name: "Agréger le ROI mesuré",
+          text: "Consolider les gains chiffrés projet par projet depuis la revue annuelle interne.",
+        },
+        {
+          name: "Identifier les risques et expositions",
+          text: "Documenter l'exposition réglementaire (AI Act, RGPD) et les incidents éventuels.",
+        },
+        {
+          name: "Formuler le cap 2027",
+          text: "Présenter 1 à 3 décisions d'investissement IA pour l'année à venir avec leur justification ROI.",
+        },
+        {
+          name: "Tenir sur une page",
+          text: "Structurer le rapport autour de 4 questions : qu'exploitons-nous, que peut-il arriver, que faisons-nous, qu'est-ce qui change.",
+        },
+      ],
+    },
+  },
+  {
     slug: "internaliser-ou-sous-traiter-ia-pme-2027",
     title: "Internaliser ou sous-traiter son IA en PME : arbitrage 2027",
     seoTitle: "Internaliser ou sous-traiter l'IA en PME : comment choisir",
