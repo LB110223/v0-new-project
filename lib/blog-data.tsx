@@ -69,6 +69,306 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "ai-act-annexe-iii-pme-plan-conformite-2027",
+    title: "AI Act annexe III PME : votre plan de conformité en 4 jalons avant le 2 décembre 2027",
+    seoTitle: "AI Act annexe III PME : plan conformité 2027",
+    excerpt:
+      "AI Act annexe III PME : plan conformité 2027 en 4 jalons trimestriels. Obligations déployeur, budget estimatif et priorisation avant le 2 décembre.",
+    content: `# AI Act annexe III PME : votre plan de conformité en 4 jalons avant le 2 décembre 2027
+
+> **En résumé.** (1) L'annexe III de l'AI Act s'applique aux PME déployeuses à partir du 2 décembre 2027 (règlement (UE) 2026/1744). (2) Un SaaS de tri de CV, scoring crédit ou suivi de performance vous classe probablement déployeuse au sens de l'article 26. (3) L'exception article 6(3) peut exclure votre système, mais elle se documente, elle ne se déclare pas. (4) Budget indicatif : 5 à 8 jours/homme sur 12 mois pour une PME sans DPO ni DSI dédié.
+
+Votre DRH a mis en place un ATS qui trie automatiquement les candidatures. Votre DAF utilise un outil SaaS qui score la solvabilité de vos clients ou de vos fournisseurs. Ces deux situations ont un point commun : elles entrent probablement dans le périmètre de l'annexe III de l'AI Act, et les obligations de conformité s'appliquent à votre PME à partir du **2 décembre 2027**.
+
+Le règlement (UE) 2026/1744, entré en vigueur le 27 juillet 2026, a reporté cette échéance de 16 mois par rapport à la date initiale. Ce délai supplémentaire n'est pas une invitation à attendre : c'est une fenêtre pour construire une conformité solide sans précipitation.
+
+Selon l'[enquête TIC 2024 de l'INSEE](https://www.insee.fr/fr/statistiques/8616837), 10 % des entreprises françaises de 10 salariés ou plus utilisent l'IA en 2024, contre 6 % en 2023. Et 69 % d'entre elles l'ont acquise via des logiciels ou systèmes prêts à l'emploi. Ce dernier chiffre est stratégique : si vous avez acheté un SaaS avec des fonctionnalités IA, vous êtes très probablement **déployeuse**, pas fournisseuse. Vos obligations sont celles de l'article 26, pas des articles 9 à 17 réservés aux fournisseurs.
+
+Ce guide vous donne un plan de charge opérationnel en 4 jalons trimestriels pour être en règle le 2 décembre 2027, sans DPO ni DSI dédiés, avec un budget indicatif et une priorisation pragmatique.
+
+> **À retenir.** L'annexe III s'applique au 2 décembre 2027 (règlement (UE) 2026/1744, [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng)). Ne confondez pas avec les obligations de transparence (article 50), déjà applicables depuis le 2 août 2026.
+
+## Êtes-vous vraiment concernée par l'annexe III ?
+
+**Réponse directe :** oui, si votre outil IA contribue à une décision affectant une personne physique dans les domaines emploi, crédit, éducation ou justice. Non, si l'outil est purement préparatoire sans profilage (exception article 6(3) : à documenter expressément).
+
+Avant d'engager les moindres ressources sur un plan de conformité, posez-vous cette question : votre système IA entre-t-il réellement dans le périmètre annexe III, ou l'exception de l'article 6(3) s'applique-t-elle ?
+
+### Les 8 catégories de systèmes haut risque annexe III
+
+L'annexe III du règlement (UE) 2024/1689 liste 8 catégories. Les PME françaises sont le plus souvent concernées par :
+
+- **Emploi et gestion des travailleurs** : tri de CV, classement de candidats, suivi de la performance, affectation des tâches
+- **Services essentiels** : scoring de crédit, évaluation de la solvabilité, cotation du risque assurance
+- **Éducation et formation** : évaluation des acquis, orientation, admission
+- **Administration de la justice** : aide à la décision judiciaire ou d'arbitrage
+
+Si votre outil SaaS touche à l'un de ces domaines et contribue à une décision qui affecte une personne physique, vous êtes probablement dans le périmètre.
+
+### L'exception article 6(3) : un pivot souvent méconnu
+
+L'article 6(3) du règlement prévoit qu'un système techniquement classifiable annexe III n'est **pas** considéré haut risque s'il ne contribue pas réellement au résultat décisionnel, par exemple s'il remplit une tâche purement préparatoire sans établir de profil des personnes concernées.
+
+> **Red flag.** L'exception article 6(3) ne se déclare pas automatiquement. Elle se documente. Et elle ne tient pas si votre système établit un profil de candidat, classe des personnes, ou produit un score qui oriente directement une décision. Ne la revendiquez pas sans avoir qualifié le fonctionnement exact de votre outil.
+
+Cette qualification est le premier chantier, à réaliser avant même de démarrer le T1. Une PME qui se lance dans 9 mois de conformité annexe III pour un système qui relève de l'exception article 6(3) gaspille ses ressources. À l'inverse, une PME qui invoque l'exception à tort s'expose aux sanctions prévues au chapitre XII du règlement.
+
+Pour approfondir les obligations générales de l'AI Act avant de lire la suite, consultez notre [guide AI Act pour les PME](/blog/ai-act-pme-guide-2026).
+
+## Le plan en 4 jalons trimestriels
+
+Voici le séquençage recommandé pour une PME de 20 à 250 salariés. Les estimations de charge sont indicatives : elles supposent une PME sans équipe conformité dédiée, avec un référent interne mobilisable à temps partiel.
+
+### Vue d'ensemble du plan
+
+1. **J0** (décembre 2026) : qualifier le risque réel, exception article 6(3) ou périmètre annexe III confirmé
+2. **T1 2027** (janvier-mars) : cartographie des systèmes et audit des fournisseurs
+3. **T2 2027** (avril-juin) : documentation et désignation du référent conformité
+4. **T3 2027** (juillet-septembre) : supervision humaine opérationnelle et journalisation
+5. **T4 2027** (octobre-novembre) : information CSE, FRIA si applicable, test final avant le 2 décembre
+
+## Jalon T1 (janv.-mars 2027) : cartographier et auditer les fournisseurs
+
+Une fois le périmètre confirmé, le T1 a un objectif unique : savoir exactement quels systèmes IA vous déployez, dans quels processus, et ce que vos fournisseurs sont capables de vous fournir.
+
+### Cartographier vos systèmes IA processus par processus
+
+Dressez la liste de tous les outils SaaS avec des fonctionnalités IA dans votre entreprise. Pour chaque outil :
+
+- Quel processus pilote-t-il ? (recrutement, crédit client, production, RH)
+- Prend-il des décisions ou les prépare-t-il seulement ?
+- Affecte-t-il des personnes physiques directement ?
+- Avez-vous accès aux journaux (logs) automatiques ?
+
+Ce recensement est souvent surprenant. Les PME découvrent que certains modules de leur ERP ou de leur CRM embarquent des fonctionnalités de scoring ou de recommandation IA, parfois sans que cela ait été explicitement négocié.
+
+> **Point clé.** Votre ATS de recrutement, votre outil de scoring crédit fournisseur et le module d'évaluation de performance de votre SIRH peuvent chacun relever de l'annexe III. Chacun appelle une ligne de conformité distincte. Ne les traitez pas comme un seul chantier.
+
+### Auditer les notices fournisseurs
+
+L'article 26(1) du règlement impose au déployeur d'utiliser le système conformément à la notice du fournisseur, qui doit elle-même être conforme à l'article 13. Pour chaque système identifié comme haut risque :
+
+- Vérifiez si votre fournisseur dispose d'une notice conforme à l'article 13 (en français ou dans une langue accessible)
+- Si le fournisseur est américain ou hors UE, demandez par écrit sa feuille de route de mise en conformité AI Act
+- Obtenez un engagement contractuel sur la fourniture de la notice avant le 2 décembre 2027
+- Si le fournisseur ne peut pas s'engager, évaluez dès maintenant les alternatives
+
+**Estimation T1 :** 1 à 2 jours/homme internes pour le recensement, plus les échanges fournisseurs (variable selon le nombre d'outils et la réactivité des prestataires).
+
+## Jalon T2 (avr.-juin 2027) : documenter et désigner le référent
+
+Le T2 est le chantier de structuration. Vous avez cartographié le périmètre : il faut maintenant construire les bases documentaires et désigner un interlocuteur interne.
+
+### Désigner un référent conformité IA
+
+Ce n'est pas nécessairement un juriste ou un DSI. Dans une PME sans ces fonctions, le référent peut être le DRH, la DAF, ou un responsable opérationnel qui connaît bien les processus concernés. Ses responsabilités :
+
+- Tenir à jour le dossier de déploiement pour chaque système annexe III
+- Être l'interlocuteur des autorités en cas de contrôle
+- Coordonner les échanges avec les fournisseurs
+- S'assurer que les superviseurs humains sont formés et en place
+
+### Constituer le dossier de déploiement
+
+Pour chaque système annexe III confirmé, constituez un dossier qui documente :
+
+- L'identité du système (nom, version, fournisseur, usage exact)
+- La qualification du périmètre (annexe III confirmé ou exception article 6(3) documentée)
+- La notice fournisseur conforme (ou l'état d'avancement si elle n'est pas encore disponible)
+- Les mesures de supervision humaine mises en place
+- La configuration de la journalisation des logs
+
+> **A retenir.** Vous n'avez pas à produire la documentation technique du système (article 11) ni à réaliser l'évaluation de conformité (article 43) : ce sont des obligations fournisseur. Votre dossier de déploiement est substantiellement plus simple. Selon l'INSEE TIC 2024, 69 % des entreprises acquièrent leur IA via des logiciels prêts à l'emploi. Si c'est votre cas, ne vous chargez pas des obligations fournisseur.
+
+### Vérifier la journalisation des logs (article 26(6))
+
+L'article 26(6) oblige le déployeur à conserver les journaux automatiques générés par le système haut risque pendant au moins 6 mois. Vérifiez dès le T2 :
+
+- Que votre fournisseur SaaS propose bien une journalisation automatique des décisions ou recommandations IA
+- Que vous avez accès à ces exports (pas uniquement le fournisseur)
+- Que la durée de rétention paramétrée est d'au moins 6 mois
+
+Si le fournisseur ne propose pas cette fonctionnalité ou ne vous donne pas accès aux exports, c'est un point contractuel à régler immédiatement. Un fournisseur qui ne journalise pas rend la conformité article 26 techniquement impossible.
+
+**Estimation T2 :** 2 à 3 jours/homme internes pour la documentation et les échanges fournisseurs.
+
+## Jalon T3 (juil.-sept. 2027) : mettre la supervision humaine en place
+
+La supervision humaine (article 26(2)) est l'obligation déployeur la plus opérationnelle. Elle est aussi la plus souvent mal comprise.
+
+### Ce que supervision humaine veut vraiment dire
+
+Superviser ne signifie pas simplement valider un formulaire après que l'IA a produit un résultat. L'article 26(2) exige que les personnes chargées de la supervision :
+
+- Comprennent le fonctionnement du système et ses limites
+- Soient capables de détecter des anomalies ou des biais dans les résultats
+- Puissent ignorer ou corriger la recommandation IA lorsque c'est nécessaire
+- Exercent ce contrôle de façon effective, pas nominale
+
+> **Red flag.** Un processus RH où le superviseur valide systématiquement les recommandations de l'ATS sans les questionner ne satisfait pas l'obligation de supervision humaine. La supervision doit être réelle, pas cosmétique. Formez vos superviseurs aux critères concrets qui justifient une révision.
+
+### Former les superviseurs
+
+Pour chaque processus annexe III, formez les personnes concernées sur :
+
+- Les cas où la recommandation IA doit être révisée (biais connu, données manquantes, profil atypique)
+- La procédure de révision et de documentation des décisions qui dévient de la recommandation
+- Les droits des personnes concernées à une explication et à un recours
+
+Cette formation n'a pas à être longue. Une demi-journée de sensibilisation par groupe de superviseurs, avec un support écrit de référence, suffit dans la plupart des PME.
+
+**Estimation T3 :** 1 journée de formation pour les superviseurs, plus le paramétrage des alertes et points de contrôle dans les outils.
+
+Pour en savoir plus sur la classification haut risque et les critères de l'annexe III, lisez notre article sur [les systèmes IA haut risque et l'annexe III pour les PME](/blog/ai-act-haut-risque-annexe-iii-pme).
+
+## Jalon T4 (oct.-nov. 2027) : informer le CSE et finaliser
+
+Le T4 est le chantier de clôture. Il comprend deux obligations spécifiques souvent sous-estimées : l'information des représentants du personnel et, pour certains déployeurs, la FRIA (analyse d'impact sur les droits fondamentaux, article 27).
+
+### Informer le CSE avant déploiement (article 26(7) + Code du travail)
+
+L'article 26(7) du règlement impose au déployeur d'informer les travailleurs (ou leurs représentants) avant la mise en service d'un système haut risque sur le lieu de travail. En France, cette obligation se cumule avec l'article L.2312-38 du Code du travail, qui oblige l'employeur à informer le CSE avant toute méthode d'aide au recrutement et avant tout traitement automatisé de gestion du personnel.
+
+Cette double base légale signifie que l'obligation existe indépendamment de l'AI Act, pour tout employeur ayant un CSE (obligatoire à partir de 11 salariés en France). Si vous n'avez pas encore informé votre CSE de l'utilisation d'un ATS ou d'un outil de gestion RH avec IA, c'est à régulariser.
+
+Le contenu de l'information doit couvrir :
+
+- La nature du système IA utilisé et son périmètre d'application
+- Les décisions ou processus qu'il influence
+- Les mesures de supervision humaine mises en place
+- Les droits des salariés (explication, recours)
+
+### La FRIA (article 27) : pour qui, dans quelles conditions
+
+L'analyse d'impact sur les droits fondamentaux (FRIA) est principalement exigée des organismes publics et des déployeurs privés qui fournissent des services essentiels. Pour la majorité des PME déployeuses d'outils RH ou de scoring crédit, la question est ouverte : si votre PME est qualifiée de déployeur de services essentiels au sens de l'article 27, la FRIA est obligatoire avant le premier déploiement.
+
+> **Point clé.** La FRIA doit être réalisée AVANT le premier déploiement. Si vous déployez un système annexe III pour la première fois au T4 2027, prévoyez la FRIA en T3. Si votre système est déjà déployé, vérifiez votre qualification au regard de l'article 27 et documentez votre position.
+
+### Test de conformité final
+
+Avant le 2 décembre 2027, parcourez l'ensemble du dossier de déploiement processus par processus :
+
+- Notice fournisseur conforme à l'article 13 : reçue et archivée
+- Journalisation 6 mois : active, accessible, testée
+- Supervision humaine : formée, procédures documentées
+- CSE informé : procès-verbal ou compte-rendu de réunion conservé
+- FRIA réalisée si applicable
+
+**Estimation T4 :** 1 journée pour le test final et la réunion CSE, plus le temps de rédaction de la FRIA si applicable.
+
+**Total estimatif sur 12 mois : 5 à 8 jours/homme internes**, hors prestation externe de qualification du risque initial.
+
+> **À retenir.** Ces estimations supposent que votre fournisseur joue le jeu et fournit les notices, les logs et les certifications requises dans les délais. Si un fournisseur est défaillant, le délai s'allonge. C'est pourquoi le T1 (audit fournisseurs) est un jalon critique : il révèle les dépendances à risque.
+
+## Les 3 pièges à éviter
+
+La plupart des PME qui abordent la conformité annexe III commettent les mêmes erreurs.
+
+**Piège 1 : commencer par la documentation avant d'avoir qualifié le risque.** Si vous n'avez pas répondu à la question de l'exception article 6(3), vous risquez de consacrer plusieurs mois à documenter un processus qui n'est pas dans le périmètre. La qualification préalable est le premier geste, pas une formalité.
+
+**Piège 2 : confondre supervision humaine et validation nominale.** Apposer une signature sur un résultat IA sans l'avoir vraiment examiné ne satisfait pas l'article 26(2). La supervision doit être effective. Si vos superviseurs ne comprennent pas le système ni ses limites, la conformité est cosmétique.
+
+**Piège 3 : traiter la conformité annexe III comme un projet IT.** C'est un projet transverse qui implique les RH, la direction, le juriste, les opérations et les fournisseurs. Déléguer uniquement à la DSI produit des dossiers techniques sans ancrage métier, qui ne tiennent pas à l'épreuve d'un contrôle.
+
+Pour comprendre ce qui s'applique déjà à votre PME depuis août 2026, consultez notre article sur [ce que l'AI Act impose aux PME depuis le 2 août 2026](/blog/ai-act-2-aout-2026-ce-qui-sapplique-pme).
+
+Le règlement (UE) 2026/1744 a aussi introduit d'autres simplifications pour les PME au-delà du simple report de l'annexe III. Notre article sur [le Digital Omnibus et ses implications pour les PME](/blog/digital-omnibus-ia-pme-ce-qui-change) détaille ces allègements.
+
+## Questions fréquentes
+
+### L'annexe III s'applique-t-elle à ma PME si j'utilise simplement ChatGPT ou Copilot ?
+
+Non, dans la quasi-totalité des cas. ChatGPT et Microsoft Copilot sont des outils d'IA générative à usage général : ils n'entrent pas dans les catégories de l'annexe III, qui cible des systèmes prenant des décisions affectant directement des personnes physiques dans des domaines sensibles (emploi, crédit, justice). En revanche, si vous utilisez un outil SaaS qui intègre une IA de tri de CV ou de scoring de crédit, même en arrière-plan, l'annexe III peut s'appliquer.
+
+### Dois-je enregistrer mon système sur la base de données EU AI ?
+
+L'enregistrement sur la base de données EU AI (article 48) est une obligation du fournisseur, pas du déployeur. En tant que PME déployeuse d'un SaaS, vous n'avez pas à enregistrer le système vous-même. Vérifiez en revanche que votre fournisseur a réalisé cet enregistrement : c'est un indicateur de sa conformité.
+
+### Mon fournisseur dit que son outil n'est pas haut risque. Dois-je le croire ?
+
+Non, sans documentation. L'article 6(3) exige que la qualification non-haut-risque soit documentée et justifiée. Demandez à votre fournisseur la documentation de cette qualification : pourquoi son système ne contribue pas au résultat décisionnel, sur quelle analyse. Si la réponse est vague ou absente, traitez le système comme potentiellement haut risque le temps d'obtenir une documentation solide.
+
+### Que se passe-t-il si je rate l'échéance du 2 décembre 2027 ?
+
+Les sanctions sont prévues au chapitre XII du règlement. Sans entrer dans les montants, les autorités nationales compétentes (en France, le régulateur désigné, avec la CNIL et l'ANSSI en soutien) pourront constater les manquements et prendre des mesures. Mieux vaut une conformité partielle bien documentée qu'une absence totale de démarche. Priorisez les 2 ou 3 obligations les plus visibles (supervision humaine, information CSE, journalisation) si vous devez arbitrer.
+
+### Ai-je besoin d'un DPO pour gérer la conformité annexe III ?
+
+Non nécessairement. Le DPO est une obligation RGPD, pas AI Act. L'AI Act parle d'un "référent" ou d'un point de contact, sans imposer un profil juridique précis. Dans une PME, le DPO (s'il existe) peut prendre en charge la coordination avec l'AI Act, mais un responsable opérationnel ou RH bien formé peut tenir ce rôle. Ce qui compte, c'est la traçabilité des décisions et la disponibilité d'un interlocuteur compétent.
+
+### Mes obligations sont-elles différentes si je suis dans le secteur de la santé ?
+
+Oui. Les systèmes d'aide au diagnostic médical peuvent relever d'une autre catégorie de l'annexe III ou de réglementations sectorielles spécifiques (dispositifs médicaux). La qualification est plus complexe dans le secteur de la santé, et le recours à un expert juridique spécialisé est recommandé dès la phase J0.
+
+## Passez à l'action maintenant
+
+Qualifier le niveau de risque réel de votre système IA est le premier geste, et souvent le plus difficile : la frontière entre un outil préparatoire (exception article 6(3)) et un système réellement haut risque annexe III n'est pas toujours évidente, surtout quand votre fournisseur n'a pas encore mis à jour sa documentation. Si vous souhaitez d'abord revoir le cadre global du règlement, notre [guide complet AI Act PME 2026](/blog/ai-act-pme-guide-2026) pose les fondamentaux avant d'aborder ce plan de conformité annexe III.
+
+Smart Impulsion propose la Smart Analyse : en une demi-journée à une journée, sur un de vos processus IA, vous identifiez si ce processus entre réellement dans le périmètre annexe III et quels sont les 2 ou 3 chantiers prioritaires avant le 2 décembre 2027. Tarif fixe, de 1 000 à 2 000 € HT.
+
+[Découvrir la Smart Analyse](/services/audit)`,
+    author: "Laurent Bouzon",
+    date: "21 decembre 2026",
+    dateISO: "2026-12-21",
+    readTime: "10 min",
+    category: "Compliance & AI Act",
+    image: "/ai-act-annexe-iii-pme-plan-conformite-2027-hero.png",
+    imageAlt: "Image d'illustration pour l'article \"AI Act annexe III PME : votre plan de conformité en 4 jalons avant le 2 décembre 2027\"",
+    faq: [
+      {
+        question: "L'annexe III de l'AI Act s'applique-t-elle vraiment à ma PME ?",
+        answer: "Oui, si votre PME utilise un outil IA classé haut risque au sens de l'annexe III (tri de CV, scoring crédit, suivi de performance des salariés, aide au diagnostic), vous êtes concernée comme déployeuse (article 26 du règlement). Les obligations de conformité annexe III s'appliquent à partir du 2 décembre 2027, selon le règlement (UE) 2026/1744.",
+      },
+      {
+        question: "Quelle est la différence entre fournisseur et déployeur dans l'AI Act ?",
+        answer: "Le fournisseur développe ou met sur le marché le système IA (obligations articles 9-17). Le déployeur l'utilise dans son activité (obligations article 26-27). Selon l'INSEE TIC 2024, 69 % des entreprises françaises acquièrent leur IA via des logiciels prêts à l'emploi : elles sont déployeuses, pas fournisseuses. Leurs obligations sont substantiellement allégées.",
+      },
+      {
+        question: "Qu'est-ce que l'exception article 6(3) et comment savoir si elle s'applique ?",
+        answer: "L'article 6(3) exclut de l'annexe III un système IA qui n'influence pas réellement la décision (rôle purement préparatoire, pas de profilage). Si votre outil se contente d'agréger des données sans établir de profil ni contribuer à la décision finale, l'exception peut s'appliquer. Elle ne se déclare pas automatiquement : elle se documente et doit être évaluée processus par processus.",
+      },
+      {
+        question: "Quelles sont les 4 obligations principales du déployeur PME (article 26) ?",
+        answer: "Selon l'article 26 du règlement (UE) 2024/1689 : (1) utilisation conforme à la notice fournisseur, (2) supervision humaine par des personnes compétentes, (3) conservation des journaux automatiques au moins 6 mois, (4) information des travailleurs (ou du CSE) avant déploiement sur le lieu de travail. La FRIA (article 27) peut s'ajouter pour certains déployeurs de services essentiels.",
+      },
+      {
+        question: "Combien de temps et de budget prévoir pour se mettre en conformité annexe III ?",
+        answer: "Pour une PME de 20 à 250 salariés sans DPO ni DSI dédié, l'estimation indicative est de 5 à 8 jours/homme internes sur 12 mois, répartis sur 4 jalons trimestriels. Le premier jalon (qualification du risque réel) est le plus stratégique : il peut révéler que l'exception article 6(3) s'applique et éviter 6 mois de conformité inutile.",
+      },
+      {
+        question: "Que faire si mon fournisseur SaaS (américain ou hors UE) ne fournit pas de notice conforme ?",
+        answer: "L'article 26(1) oblige le déployeur à utiliser le système conformément à la notice fournisseur conforme à l'article 13. Si votre fournisseur ne la fournit pas, vous ne pouvez techniquement pas remplir cette obligation. C'est un risque contractuel à soulever dès le T1 2027 : demander une notice conforme, obtenir un engagement écrit du fournisseur sur sa mise à conformité, ou anticiper un changement de solution.",
+      },
+    ],
+    howTo: {
+      name: "Plan de conformité annexe III AI Act pour une PME",
+      description: "Plan en 4 jalons trimestriels pour qu'une PME déployeuse d'un système IA haut risque soit en règle avant le 2 décembre 2027, sans DPO ni DSI dédié.",
+      totalTime: "P9M",
+      steps: [
+        {
+          name: "J0 : Qualifier le risque réel (avant T1)",
+          text: "Vérifier si le système IA entre réellement dans le périmètre annexe III ou si l'exception article 6(3) s'applique. Documenter la qualification.",
+        },
+        {
+          name: "T1 2027 (janv.-mars) : Cartographie et audit fournisseur",
+          text: "Cartographier tous les systèmes IA utilisés, identifier les processus annexe III, auditer les notices fournisseurs et demander les mises en conformité manquantes.",
+        },
+        {
+          name: "T2 2027 (avr.-juin) : Documentation et désignation du référent",
+          text: "Désigner un référent conformité interne, constituer le dossier de déploiement, vérifier la journalisation automatique des logs sur 6 mois minimum.",
+        },
+        {
+          name: "T3 2027 (juil.-sept.) : Supervision humaine opérationnelle",
+          text: "Former les superviseurs aux critères de révision humaine, documenter les procédures de supervision, paramétrer les alertes et les points de contrôle.",
+        },
+        {
+          name: "T4 2027 (oct.-nov.) : Information CSE, FRIA et test final",
+          text: "Réaliser la FRIA si applicable, informer le CSE conformément à l'article 26(7) et à l'article L.2312-38 du Code du travail, effectuer un test de conformité complet avant le 2 décembre 2027.",
+        },
+      ],
+    },
+  },
+  {
     slug: "rapport-ia-conseil-administration-pme-2027",
     title: "Rapport IA pour votre conseil d'administration : ce que le dirigeant PME doit présenter en décembre",
     seoTitle: "Rapport IA PME : présenter l'IA à votre CA en 2027",
