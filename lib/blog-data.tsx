@@ -69,6 +69,245 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "cartographie-competences-ia-equipes-pme",
+    title: "Cartographie des compétences IA de vos équipes en PME : identifiez vos gaps en une demi-journée",
+    seoTitle: "Cartographie compétences IA équipes PME",
+    excerpt:
+      "Cartographiez les compétences IA de vos équipes en 3 étapes (direction, managers, terrain) en une demi-journée. Budget formation 2027 ciblé à la clé",
+    content: `Deux dirigeants de PME sur trois n'utilisent pas l'IA. Principale raison invoquée, selon l'enquête Eurostat sur les technologies de l'information dans les entreprises (2025) : le manque d'expertise interne. Pas le budget, pas la technologie, pas la réglementation. Les compétences.
+
+Pourtant, la réponse habituelle à ce constat reste l'achat. Un abonnement ChatGPT Enterprise, une licence Copilot, un prestataire de formation générique. Et ensuite ? Les outils s'installent, les taux d'adoption stagnent, et personne ne sait vraiment qui a besoin de quoi.
+
+**Qu'est-ce que la cartographie des compétences IA ?** C'est un diagnostic structuré qui recense les usages IA existants dans votre entreprise, évalue le niveau de maîtrise par profil (direction, managers, équipes terrain) et identifie les gaps à combler en priorité. L'exercice se conduit en une demi-journée, sans cabinet RH, sans outil GPEC.
+
+Cette cartographie permet d'inverser le séquencement habituel : avant d'acheter une formation ou de déployer un outil, vous posez deux questions simples : qui dans vos équipes fait quoi avec l'IA aujourd'hui, et où sont les vrais manques.
+
+Cet article vous donne le protocole.
+
+## Pourquoi cartographier avant d'acheter
+
+### Pourquoi une offre de formation générique ne suffit pas
+
+La formation IA s'est transformée en marché. Des centaines d'organismes proposent des parcours certifiants, des ateliers d'une journée, des MOOC sur mesure. Le problème : ces offres répondent à une demande générique, pas à votre situation. Envoyer votre DAF et votre responsable logistique au même atelier "ChatGPT pour l'entreprise" est un gaspillage, pas un investissement.
+
+L'INSEE, dans son enquête sur les technologies de l'information et de la communication dans les entreprises (2024), relevait que seulement 9 % des entreprises de 10 à 49 salariés et 15 % de celles de 50 à 249 salariés utilisent des technologies d'IA. Pour les entreprises de plus de 250 salariés, ce taux monte à 33 %. L'écart entre les PME et les grandes entreprises n'est pas d'abord technologique : il est lié à la capacité à identifier ce qu'on ne sait pas faire, puis à combler ces lacunes de manière ordonnée.
+
+> Un budget formation sans cartographie préalable, c'est acheter des médicaments avant d'avoir fait le bilan de santé.
+
+### L'AI Act impose-t-il vraiment une démarche documentée aux PME ?
+
+Oui. L'article 4 du règlement européen sur l'IA (AI Act), en vigueur depuis le 2 février 2025, formule une obligation de moyens. Les organisations qui utilisent ou déploient des systèmes d'IA doivent mettre en place des mesures pour soutenir le développement d'une littératie IA suffisante parmi leurs personnels concernés.
+
+Ce n'est pas une obligation de résultat : personne ne vous demande un score minimum. Mais l'absence totale de démarche documentée, dans un contexte de contrôle ou de litige, constitue un vrai risque. La cartographie est précisément le premier livrable de cette démarche : elle prouve que vous avez identifié les besoins, ce qui est la condition préalable à tout plan d'action.
+
+### La formation sans diagnostic se dilue
+
+L'OCDE relevait en novembre 2025 que seulement 23,6 % des PME utilisant l'IA générative forment réellement leurs salariés à ces outils. Autrement dit, trois quarts des PME déploient des technologies qu'elles ne maîtrisent pas encore. Bpifrance Le Lab, dans son rapport "L'IA dans les PME et ETI françaises, une révolution tranquille" (2025), montrait que 66 % des PME-ETI adoptantes proposent des formations, mais sans préciser si ces formations correspondent aux besoins réels identifiés.
+
+La cartographie comble cet écart. Elle transforme "on fait de la formation IA" en "on forme tel profil sur tel outil pour résoudre tel gap".
+
+> **À retenir :** Selon l'INSEE (2024), 9 % seulement des PME de 10-49 salariés utilisent l'IA. L'AI Act (article 4, en vigueur depuis février 2025) oblige à documenter une démarche de littératie IA. La cartographie des compétences est à la fois l'outil de pilotage interne et le premier livrable de conformité.
+
+## Quels profils diagnostiquer en priorité dans une PME ?
+
+La tentation est de vouloir tout couvrir. Résistez. Dans une PME, trois profils concentrent l'essentiel des enjeux de compétences IA : la direction, les managers intermédiaires, et les équipes terrain.
+
+### La direction : lire les résultats, pas les produire
+
+Le dirigeant ou le CODIR n'a pas besoin de savoir prompter. Il a besoin de comprendre ce que produit un système d'IA, d'en évaluer la fiabilité, et de prendre des décisions en conséquence.
+
+Le gap typique à ce niveau n'est pas l'ignorance totale de l'IA. C'est une confiance mal calibrée : soit une méfiance excessive qui freine l'adoption, soit une confiance aveugle dans des outputs non vérifiés. Les deux coûtent cher.
+
+Les questions à poser pour diagnostiquer ce profil :
+
+- Avez-vous déjà utilisé un outil IA pour préparer une décision stratégique ? Avec quel niveau de vérification des résultats ?
+- Lorsqu'un collaborateur vous présente une analyse produite avec l'IA, comment évaluez-vous sa fiabilité ?
+- Connaissez-vous les cas d'usage IA les plus répandus dans votre secteur ?
+
+Voir aussi l'article [Former son COMEX à l'IA : ce qui compte vraiment](/blog/former-comex-ia-pme-ce-qui-compte) pour une approche détaillée de la formation dirigeants.
+
+### Les managers intermédiaires : superviser sans déléguer aveuglément
+
+Les managers sont les premiers multiplicateurs d'adoption IA dans une PME. Mais ils sont aussi les premiers vecteurs d'usage risqué quand ils n'ont pas les bons repères.
+
+Le gap spécifique aux managers intermédiaires : ils doivent comprendre ce qu'un outil IA fait réellement (et ce qu'il ne fait pas) pour en superviser l'usage dans leur équipe. Sans ce niveau de compréhension, ils valident sans contrôle ou bloquent par prudence.
+
+- Quelle différence faites-vous entre un outil d'automatisation classique et un système d'IA générative ?
+- Comment vérifiez-vous les livrables produits par vos équipes avec l'aide d'un outil IA ?
+- Avez-vous une politique d'usage IA pour votre équipe, formelle ou informelle ?
+
+L'article [Former les managers intermédiaires à l'IA en PME](/blog/former-managers-intermediaires-ia-pme) détaille les modules adaptés à ce profil.
+
+### Les équipes terrain : utiliser sans dépendre
+
+Les équipes opérationnelles sont souvent en avance sur les managers : elles testent, bricolent, s'approprient. Mais elles manquent de cadre. Le gap le plus fréquent n'est pas l'absence d'usage, c'est l'absence de discernement : comment savoir quand faire confiance à l'output d'un outil, et quand le vérifier ou le rejeter.
+
+- Quels outils IA utilisez-vous au quotidien dans votre travail ?
+- Quand un outil produit un résultat inattendu, que faites-vous ?
+- Avez-vous déjà détecté une erreur dans un output IA ? Comment ?
+
+L'article [Former les équipes terrain à l'IA : ce qui marche](/blog/former-equipes-terrain-ia-pme-ce-qui-marche) couvre les formats pédagogiques adaptés à ce profil.
+
+> Les 3 profils ont des gaps distincts. Former tout le monde de la même manière, c'est ne former personne correctement.
+
+> **À retenir :** Direction = lire et évaluer les outputs pour décider. Managers = superviser l'usage dans leur équipe. Terrain = utiliser avec discernement. Trois niveaux, trois parcours, trois budgets distincts.
+
+## Comment cartographier les compétences IA en une demi-journée ?
+
+La demi-journée se découpe en trois blocs séquentiels. Pas d'outil spécifique requis : un tableur et un guide d'entretien suffisent.
+
+### Étape 1 : Inventaire des usages existants (30 minutes)
+
+Avant d'évaluer les compétences, il faut savoir ce qui se passe réellement. Pas ce qui est déclaré en CODIR, mais ce qui se fait concrètement dans les équipes.
+
+L'inventaire couvre :
+
+- La liste des outils IA utilisés dans l'entreprise (incluant les usages informels : ChatGPT en compte personnel, Copilot partagé sur un poste, etc.)
+- La fréquence d'usage par outil et par profil
+- Le type de tâches concernées (rédaction, analyse, recherche, traitement de données, etc.)
+- Le niveau de maîtrise déclaré par les utilisateurs eux-mêmes (faible / moyen / avancé)
+
+Comment collecter ces informations en 30 minutes : un message interne court (10 lignes maximum) envoyé à 3 à 5 représentants par profil, avec retour attendu dans les 48 heures. Pas de formulaire complexe, pas de note de cadrage. Juste : "Quels outils IA utilisez-vous, à quelle fréquence, pour quoi faire ?"
+
+Le résultat attendu : une liste de 5 à 8 outils avec leur taux d'adoption estimé par profil. C'est suffisant pour passer à l'étape suivante.
+
+### Étape 2 : Grille d'évaluation par profil (90 minutes)
+
+C'est le coeur du protocole. Pour chaque profil (direction, managers, terrain), on conduit 3 entretiens individuels de 20 minutes avec une grille structurée de 8 questions.
+
+Les 8 questions couvrent systématiquement :
+
+1. Usage actuel : "Décrivez votre utilisation la plus récente d'un outil IA."
+2. Niveau de confiance : "Comment évaluez-vous la fiabilité des résultats que vous obtenez ?"
+3. Vérification : "Que faites-vous pour valider un output avant de l'utiliser ?"
+4. Supervision : "Comment gérez-vous l'usage IA dans votre périmètre ?" (pour les managers)
+5. Besoins non couverts : "Quelles tâches voudriez-vous confier à un outil IA mais ne savez pas comment faire ?"
+6. Freins : "Qu'est-ce qui vous empêche d'utiliser l'IA plus souvent ou plus efficacement ?"
+7. Risques perçus : "Avez-vous déjà été confronté à un problème lié à l'usage d'un outil IA ?"
+8. Attentes : "Quelle compétence IA vous serait la plus utile dans les 12 prochains mois ?"
+
+> Ne demandez pas aux personnes ce qu'elles veulent apprendre. Demandez-leur ce qui les ralentit dans leur travail. Les gaps réels se cachent dans les freins, pas dans les aspirations.
+
+Les 3 entretiens par profil (soit 9 entretiens au total pour une PME couvrant les 3 niveaux) prennent 60 minutes si les entretiens sont bien préparés. Les 30 minutes restantes servent à noter les patterns récurrents.
+
+Résultat attendu : une grille de gaps par profil, avec 3 à 5 axes de progrès identifiés pour chaque niveau.
+
+### Étape 3 : Synthèse et priorisation budgétaire (60 minutes)
+
+La cartographie sans conclusion opérationnelle est un exercice académique. L'étape 3 transforme les gaps identifiés en décisions.
+
+La synthèse produit deux livrables :
+
+**La matrice gaps/priorités** : pour chaque profil et chaque gap identifié, on cote sur deux axes : impact sur la performance de l'équipe (faible / moyen / fort) et urgence réglementaire ou stratégique (faible / moyenne / forte). Les gaps qui tombent dans le quadrant "fort impact + forte urgence" sont les priorités 2027.
+
+**L'estimation budgétaire par module** : trois niveaux de coût standard :
+
+- Sensibilisation (1/2 journée, format atelier) : 200 à 400 € par personne
+- Formation pratique sur outil spécifique (1 à 2 jours) : 600 à 1 200 € par personne
+- Accompagnement continu (3 à 6 mois, format coaching ou suivi de projet) : 1 500 à 3 000 € par personne
+
+Le budget total s'obtient en multipliant le nombre de personnes concernées par niveau par le coût du module correspondant. Pour une PME de 30 personnes avec 3 profils distincts, le budget formation IA ciblé se situe typiquement entre 15 000 et 40 000 € pour une couverture complète sur 12 mois.
+
+> **À retenir :** Le protocole tient en 3 blocs (30 min + 90 min + 60 min), produit deux livrables concrets (grille de gaps et estimation budgétaire par profil) et ne nécessite ni cabinet RH ni logiciel GPEC.
+
+## De la cartographie au budget 2027
+
+### Lire la grille et prioriser
+
+La cartographie produit rarement une liste courte. Entre les gaps sur l'usage des outils, les lacunes en évaluation critique des outputs et les besoins spécifiques par métier, il est facile de se retrouver avec 20 axes de travail pour 3 profils.
+
+La règle de priorisation est simple : concentrez le budget sur les gaps qui freinent l'adoption des outils déjà déployés. Avant de former à de nouveaux cas d'usage, assurez-vous que les outils en place sont maîtrisés.
+
+Le tableau indicatif ci-dessous donne une grille de lecture par profil :
+
+| Profil | Gap type le plus fréquent | Module recommandé | Priorité 2027 |
+|--------|--------------------------|-------------------|---------------|
+| Direction | Évaluation de la fiabilité des outputs IA | Atelier 1/2 jour "Lire un résultat IA" | Haute |
+| Managers | Supervision des usages IA dans l'équipe | Formation 1 jour "Gouverner l'IA en équipe" | Haute |
+| Terrain | Discernement output IA / vérification | Atelier 1 jour sur outil principal | Moyenne |
+| Terrain (avancé) | Automatisation de tâches répétitives | Accompagnement 2 mois | Selon usage |
+
+### Financement OPCO : ce qui est éligible
+
+Les formations IA sont éligibles au plan de développement des compétences, finançable via l'OPCO dont dépend votre entreprise. Les conditions d'éligibilité varient selon l'organisme de formation choisi (certification Qualiopi obligatoire pour les financements OPCO) et selon votre secteur d'activité.
+
+L'article [Financement formation IA en PME : OPCO, CPF et France 2030](/blog/financement-formation-ia-pme-opco-cpf-france-2030) couvre en détail les dispositifs disponibles en 2026.
+
+La cartographie facilite également les discussions avec l'OPCO : un dossier de financement appuyé sur une analyse de besoins documentée a plus de chances d'aboutir qu'une demande générique sur "la formation IA pour tous".
+
+### Relier la cartographie à votre autodiagnostic de maturité IA
+
+Les compétences ne sont qu'un des quatre axes de la maturité IA d'une PME. Les trois autres portent sur les données disponibles, la maturité des processus candidats à l'automatisation, et le niveau de gouvernance en place.
+
+Pour une vision consolidée, l'article [Autodiagnostic de maturité IA pour PME](/blog/maturite-ia-pme-autodiagnostic) propose une grille couvrant les quatre axes.
+
+> La cartographie des compétences est un outil de décision, pas un audit RH. Elle répond à une question simple : où investir en formation pour obtenir le meilleur ROI sur l'adoption IA en 2027 ?
+
+## Passez de la théorie à l'action
+
+Vous avez le protocole. La question suivante est souvent : comment interpréter les résultats et les transformer en un plan de formation défendable devant votre CODIR ?
+
+Smart Impulsion propose la Smart Analyse : en une demi-journée à une journée, sur un seul de vos processus ou périmètres d'équipe, vous obtenez une cartographie de compétences IA documentée, une grille de gaps priorisés et une première estimation budgétaire par profil. Tarif fixe, de 1 000 à 2 000 € HT.
+
+[Découvrir la Smart Analyse](/services/audit)`,
+    author: "Laurent Bouzon",
+    date: "22 decembre 2026",
+    dateISO: "2026-12-22",
+    readTime: "10 min",
+    category: "Formation IA",
+    image: "/cartographie-competences-ia-equipes-pme-hero.png",
+    imageAlt: "Image d'illustration pour l'article \"Cartographie des compétences IA de vos équipes en PME : identifiez vos gaps en une demi-journée\"",
+    faq: [
+      {
+        question: "Combien de temps faut-il pour cartographier les compétences IA de son équipe ?",
+        answer: "Une demi-journée suffit pour une PME de 10 à 100 personnes, en suivant un protocole structuré en 3 étapes : inventaire des usages existants (30 minutes), grille d'évaluation par profil (90 minutes), et synthèse budgétaire (60 minutes). L'exercice ne requiert ni cabinet RH ni outil GPEC.",
+      },
+      {
+        question: "Faut-il impliquer tous les salariés dans la cartographie ?",
+        answer: "Non. La cartographie se concentre sur 3 à 5 représentants par profil (direction, managers, équipes terrain), pas sur l'ensemble des effectifs. L'objectif est d'identifier les gaps types par niveau, pas de faire un audit individuel exhaustif.",
+      },
+      {
+        question: "L'AI Act oblige-t-il vraiment les PME à former leurs équipes à l'IA ?",
+        answer: "L'article 4 de l'AI Act, en vigueur depuis le 2 février 2025, pose une obligation de moyens : les organisations qui utilisent ou déploient des systèmes d'IA doivent soutenir le développement d'une littératie IA suffisante. Ce n'est pas une obligation de résultat avec score minimum, mais l'absence totale de démarche documentée constitue un risque réel en cas de contrôle.",
+      },
+      {
+        question: "Quelle différence entre compétences IA pour la direction et pour les équipes terrain ?",
+        answer: "La direction a besoin de lire des résultats d'IA et d'évaluer la fiabilité d'un modèle pour décider. Les managers ont besoin de comprendre ce qu'un outil IA fait réellement pour en superviser l'usage. Les équipes terrain ont besoin de savoir utiliser les outils déployés sans en devenir dépendantes aveuglément. Trois niveaux distincts, trois parcours distincts.",
+      },
+      {
+        question: "Comment traduire la cartographie en budget formation ?",
+        answer: "La cartographie produit une grille de gaps par profil et par priorité. On peut ensuite dimensionner les modules selon 3 niveaux de coût : sensibilisation (200-400 € par personne), formation pratique sur outil (600-1 200 €) et accompagnement long terme (1 500-3 000 €). L'OPCO peut financer une partie via le plan de développement des compétences.",
+      },
+      {
+        question: "Peut-on réaliser la cartographie sans consultant externe ?",
+        answer: "Oui, pour la première passe. Le protocole décrit dans cet article est conçu pour être conduit en interne, avec un support simple de grille et 3 entretiens individuels par profil. Un consultant apporte de la valeur sur l'interprétation des résultats et la priorisation budgétaire, pas sur la collecte elle-même.",
+      },
+      {
+        question: "Quel est le lien entre cartographie des compétences IA et maturité IA de l'entreprise ?",
+        answer: "La cartographie des compétences est l'un des quatre axes d'un autodiagnostic de maturité IA. Les autres axes portent sur les données, les processus et la gouvernance. Une PME peut très bien avoir des outils IA déployés tout en ayant des gaps de compétences qui freinent leur adoption réelle.",
+      },
+    ],
+    howTo: {
+      name: "Cartographier les compétences IA de ses équipes en une demi-journée",
+      description: "Protocole en 3 étapes pour identifier les gaps de compétences IA par profil (direction, managers, terrain) sans cabinet RH ni outil GPEC, afin de bâtir un budget formation 2027 ciblé.",
+      totalTime: "PT3H30M",
+      steps: [
+        {
+          name: "Étape 1 : Inventaire des usages existants (30 min)",
+          text: "Dresser la liste des outils IA utilisés dans l'entreprise et identifier qui les utilise, à quelle fréquence, et avec quel niveau de maîtrise déclaré. Se concentrer sur les 5 à 8 outils les plus répandus, pas sur une liste exhaustive.",
+        },
+        {
+          name: "Étape 2 : Grille d'évaluation par profil (90 min)",
+          text: "Conduire 3 entretiens individuels de 20 minutes par profil (direction, managers, terrain), avec une grille de 8 questions couvrant usage actuel, niveau de confiance dans les résultats produits, besoins non couverts et freins perçus.",
+        },
+        {
+          name: "Étape 3 : Synthèse et priorisation budgétaire (60 min)",
+          text: "Consolider les résultats en une matrice gaps/priorités. Classer les besoins en 3 niveaux (urgent, planifiable, optionnel) et dimensionner les modules de formation correspondants avec une fourchette de coût par personne.",
+        },
+      ],
+    },
+  },
+  {
     slug: "ai-act-annexe-iii-pme-plan-conformite-2027",
     title: "AI Act annexe III PME : votre plan de conformité en 4 jalons avant le 2 décembre 2027",
     seoTitle: "AI Act annexe III PME : plan conformité 2027",
