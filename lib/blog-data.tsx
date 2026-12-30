@@ -69,6 +69,231 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "tableau-de-bord-portefeuille-projets-ia-pme",
+    title: "Tableau de bord portefeuille projets IA PME",
+    seoTitle: "Tableau de bord portefeuille projets IA PME",
+    excerpt:
+      "Tableau de bord portefeuille projets IA PME : 5 vues pour arbitrer sans outil supplémentaire. Guide pratique pour dirigeants PME.",
+    content: `# Tableau de bord portefeuille projets IA PME : piloter sans perdre le fil
+
+## De 1 projet à 5 projets IA : le problème que personne ne vous avait prévu
+
+En 2025, vous avez lancé votre premier projet IA. Peut-être un outil de synthèse documentaire, ou un assistant de rédaction commerciale. Ça marchait, alors vous avez lancé un deuxième. Puis un troisième. La question n'est plus de lancer des projets IA : c'est de les piloter ensemble, et c'est précisément ce à quoi sert un tableau de bord portefeuille projets IA PME.
+
+**Un tableau de bord portefeuille projets IA PME est un document de pilotage unique qui consolide tous vos projets IA actifs sur une même vue : état d'avancement, ROI mesuré, niveau de risque et taux d'adoption. Son but est de permettre au dirigeant de prendre des décisions d'arbitrage (kill, hold, scale) chaque trimestre, sans outil supplémentaire.**
+
+Selon McKinsey State of AI 2026 (1 719 participants), **56 % des organisations déploient désormais l'IA dans 3 fonctions ou plus**, contre 51 % un an plus tôt. Ce n'est plus l'exception, c'est le mouvement de fond.
+
+Le problème : vous étiez équipé pour piloter un projet. Vous n'êtes pas équipé pour piloter un portefeuille.
+
+> Un portefeuille n'est pas la somme de plusieurs projets. C'est un ensemble de projets qui se concurrencent les mêmes ressources et qui doivent être arbitrés ensemble.
+
+Ces ressources partagées, vous les connaissez bien :
+
+- Le temps des référents métier (la responsable RH qui valide le projet paie-fiche est aussi la référente du projet assistant-formation)
+- Les données source (la base client qui alimente trois projets différents)
+- Le budget formation pour accompagner l'adoption
+- Votre propre bande passante de décision
+
+Sans vue consolidée, l'arbitrage se fait à l'intuition. Et à l'intuition, on sous-estime systématiquement les projets qui avancent en silence et on surprotège ceux dans lesquels on a investi le plus, pas forcément les plus utiles.
+
+## Ce qu'un tableau de bord portefeuille IA doit trancher, et ce qu'il ne fait pas
+
+Soyons clairs sur ce que cet outil est censé faire.
+
+**Ce qu'il tranche :**
+
+- Quels projets méritent plus de ressources ce trimestre ?
+- Lequel est en danger sans intervention ?
+- Peut-on démarrer un nouveau projet ou faut-il d'abord consolider ?
+- Quel projet est prêt à être étendu à d'autres équipes ?
+
+**Ce qu'il ne fait pas :**
+
+- Il ne remplace pas le suivi opérationnel de chaque projet (c'est le rôle du chef de projet ou du référent métier)
+- Il ne mesure pas la qualité technique des modèles IA
+- Il ne produit pas automatiquement les données : quelqu'un doit les renseigner
+
+> Un tableau de bord de portefeuille n'est pas un outil de reporting vers l'actionnaire. C'est un outil de décision interne pour le dirigeant.
+
+Selon Bpifrance Le Lab 2025 (1 209 dirigeants), **73 % des projets IA en PME-ETI sont impulsés par le dirigeant**. Ce tableau de bord est donc naturellement un outil de direction, pas un outil DSI. Il doit être lisible par le dirigeant en 15 minutes, pas en 2 heures.
+
+## Les 5 vues qui suffisent (sans nouvel outil)
+
+Google Sheets, Excel, Notion : choisissez ce que vos équipes utilisent déjà. L'important est la structure, pas la plateforme.
+
+### Vue 1 : Carte d'état du portefeuille
+
+Une ligne par projet. Sept colonnes maximum :
+
+- Nom du projet et fonction métier concernée
+- Phase actuelle (exploration / pilote / déploiement / consolidation)
+- Date de lancement et date de fin prévue
+- Référent métier principal
+- Prestataire ou solution utilisée
+- Budget engagé à date
+- Statut synthétique (vert / orange / rouge)
+
+L'objectif de cette vue est simple : savoir en 30 secondes où en est chaque projet, sans avoir à appeler quelqu'un. Le statut couleur est subjectif et c'est normal : il représente votre appréciation globale, pas un calcul automatique.
+
+> La carte d'état révèle aussi les projets fantômes : ceux qu'on a lancés, qu'on a oubliés, et qui tournent en arrière-plan sans pilote désigné.
+
+### Vue 2 : Tableau ROI comparatif
+
+Le tableau ROI comparatif met face à face l'investissement engagé et le gain mesuré pour chaque projet. C'est la vue la plus inconfortable à construire. Et la plus utile.
+
+Pour chaque projet, quatre colonnes :
+
+- Investissement total engagé (prestataire + temps interne en heures × taux journalier + licences)
+- Gain mesuré ou estimé (en euros ou en heures économisées × coût horaire)
+- ROI calculé à date (gain / investissement)
+- ROI projeté à 12 mois
+
+La réalité que cette vue révèle : **lors de la première construction de ce tableau, 2 ou 3 cases de la colonne "gain mesuré" sont systématiquement vides**. Non pas parce que les projets ne génèrent pas de valeur, mais parce que la baseline n'a jamais été établie avant le démarrage.
+
+Sans mesure de l'état avant, on ne peut pas calculer l'état après. C'est le problème le plus fréquent que nous rencontrons lors d'un [accompagnement ROI IA](/blog/roi-intelligence-artificielle-entreprise).
+
+Selon McKinsey State of AI 2026, seulement **37 % des organisations déclarent une contribution positive de l'IA à leur EBIT**. Les 63 % restants n'ont le plus souvent pas les indicateurs de base en place pour le confirmer.
+
+**Si votre Vue 2 est majoritairement vide, c'est le signal qu'il faut agir avant de lancer de nouveaux projets.**
+
+La Smart Analyse est conçue pour cette situation précise : une demi-journée à une journée sur un seul processus pour établir la baseline et les KPIs de mesure, à 1 000 à 2 000 € HT. [Contactez-nous](/services/audit) pour en discuter.
+
+### Vue 3 : Radar risque
+
+Chaque projet porte des risques différents. Les regrouper dans une vue commune permet de détecter les accumulations.
+
+Pour chaque projet, évaluez 4 dimensions de 1 à 3 :
+
+- **Risque data** : dépendance à une source de données fragile ou non maîtrisée
+- **Risque fournisseur** : dépendance à un prestataire unique, contrat sans clause de réversibilité
+- **Risque adoption** : résistance identifiée des équipes ou formation insuffisante
+- **Risque réglementaire** : exposition au règlement AI Act ou traitement de données sensibles (RH, clients)
+
+Un projet avec un score total de 10 à 12 sur 12 mérite une revue d'urgence. Un portefeuille avec trois projets à risque réglementaire élevé simultanément crée une exposition cumulée que chaque projet pris isolément ne révèle pas.
+
+Les détails sur la mesure projet par projet sont couverts dans l'article [KPIs projet IA : quels objectifs fixer avant de signer](/blog/kpis-projet-ia-pme).
+
+### Vue 4 : Thermomètre adoption
+
+Un projet IA peut être techniquement opérationnel et ne pas être utilisé. C'est l'une des formes les plus coûteuses d'échec silencieux.
+
+Trois indicateurs suffisent :
+
+- Taux d'utilisation actif (nombre d'utilisateurs actifs / nombre d'utilisateurs cibles)
+- Fréquence d'usage (quotidien / hebdomadaire / ponctuel)
+- Score de satisfaction terrain (sondage rapide 1-5, trimestriel)
+
+> Un projet à 20 % d'adoption après 4 mois de déploiement n'est pas un problème technique. C'est un problème d'accompagnement au changement.
+
+Selon Bpifrance Le Lab 2025, **43 % des PME-ETI françaises n'analysent pas leurs données pour piloter leur activité**. Ce chiffre s'applique aussi aux données d'usage de leurs propres outils IA. Le thermomètre adoption force cette mesure.
+
+### Vue 5 : Colonne de décision (kill / hold / scale)
+
+La colonne de décision attribue à chaque projet l'une de trois options : scale (étendre), hold (réévaluer) ou kill (arrêter). C'est la vue la plus redoutée, celle que les dirigeants repoussent le plus souvent.
+
+Pour chaque projet, une décision parmi trois :
+
+- **Scale** : le projet fonctionne, l'adoption est bonne, le ROI est mesurable. On étend à d'autres équipes ou on augmente les volumes.
+- **Hold** : le projet est en cours, les signaux ne justifient pas encore une décision. On réévalue au prochain trimestre avec des critères définis.
+- **Kill** : le projet ne génère pas de valeur mesurable, l'adoption est trop faible ou le risque est trop élevé. On l'arrête proprement.
+
+La règle : **toute case "Hold" doit avoir une date limite et un critère de sortie**. "Hold jusqu'au T2 2027, critère : adoption > 50 % ou gain mesuré > 10 k€." Sans date ni critère, Hold devient un évitement de décision.
+
+## Construire les 5 vues en une demi-journée
+
+Voici la séquence opérationnelle :
+
+1. **Matin (2 heures)** : rassembler les référents métier de chaque projet. Remplir ensemble la Vue 1 (carte d'état) et la Vue 4 (thermomètre adoption). Ce sont les deux vues factuelles, sans jugement de valeur.
+
+2. **Fin de matinée (1 heure)** : construire la Vue 3 (radar risque). Chaque référent évalue son propre projet. Le dirigeant consolide et identifie les risques transverses.
+
+3. **Après-midi (1 heure)** : tenter de remplir la Vue 2 (ROI comparatif). Accepter les cases vides : elles sont une information, pas un échec. Identifier pour chaque case vide qui doit établir la baseline et en combien de temps.
+
+4. **Fin d'après-midi (30 minutes)** : seul ou avec un co-décideur, remplir la Vue 5. Prendre les décisions Kill / Hold / Scale. Pour chaque Hold, écrire la date et le critère.
+
+Le résultat n'est pas parfait. Il est suffisant pour diriger.
+
+> La première version d'un tableau de bord portefeuille est toujours incomplète. Sa valeur tient aux questions qu'il pose, pas aux réponses qu'il fournit.
+
+Pour aller plus loin sur la méthode de revue périodique, l'article [revue annuelle des projets IA en PME](/blog/revue-annuelle-projets-ia-pme) couvre le rituel trimestriel et annuel en détail.
+
+## Ce que le tableau de bord révèle souvent dès la première version
+
+Après avoir accompagné plusieurs PME dans cet exercice, voici les patterns récurrents :
+
+**La concentration de risque sur un seul référent métier.** Une personne est référente de 3 projets sur 5. Si elle part ou si elle est absente, la moitié du portefeuille est en danger. Le tableau de bord rend cette fragilité visible.
+
+**Le projet "mort-vivant".** Un projet officiellement en phase de déploiement, avec 8 % d'utilisation réelle et un référent qui ne répond plus aux relances. Sans la Vue 4, ce projet consomme de l'énergie sans que personne ne le formule clairement.
+
+**La baseline manquante sur les projets les plus anciens.** Les premiers projets ont souvent été lancés dans l'enthousiasme, sans mesure initiale. La Vue 2 révèle qu'on ne peut pas calculer leur ROI. La décision n'est pas "ces projets ne marchent pas" mais "il faut établir maintenant les indicateurs manquants".
+
+**Le nouveau projet qui ne devrait pas démarrer.** Une idée en cours de validation qui mobilise déjà un référent métier saturé. Sans vue consolidée, ce projet passerait inaperçu jusqu'à ce qu'il bloque quelque chose.
+
+La méthode de [priorisation des projets IA en PME](/blog/prioriser-projets-ia-pme) complète utilement cette approche pour les décisions d'arbitrage entre projets concurrents.
+
+## Questions fréquentes
+
+**Comment piloter plusieurs projets IA en même temps en PME ?**
+
+La clé est une vue consolidée trimestrielle avec 5 dimensions standardisées. Un Google Sheets structuré suffit. L'enjeu n'est pas l'outil, c'est la discipline de mise à jour et la réunion de décision qui suit.
+
+**Quels indicateurs mettre dans un tableau de bord IA pour dirigeant ?**
+
+Cinq catégories : état d'avancement, ROI comparatif, risque opérationnel et data, adoption terrain, décision de gouvernance. Évitez les métriques techniques. Un dirigeant pilote des décisions, pas des modèles.
+
+**Comment prioriser ses projets IA quand les ressources sont limitées ?**
+
+Identifier d'abord les collisions de ressources humaines, notamment les référents métier partagés. La règle pragmatique : ne jamais avoir plus de 2 projets en déploiement actif simultanément.
+
+**Faut-il un logiciel de gestion de portefeuille pour piloter ses projets IA ?**
+
+Non. Pour 3 à 8 projets, un Google Sheets structuré ou un espace Notion avec 5 vues standardisées est amplement suffisant. Les outils PPM sont dimensionnés pour des centaines de projets.
+
+**Comment savoir si un projet IA doit être arrêté ou continué ?**
+
+Trois signaux d'arrêt : adoption inférieure à 30 % après 3 mois, ROI négatif sans horizon identifiable, dépendance à une donnée source que l'entreprise ne contrôle plus. L'erreur est de maintenir par inertie. Arrêter tôt libère des ressources pour ce qui fonctionne.
+
+## Passez de la théorie à l'action
+
+La deuxième vue de ce tableau de bord (le ROI comparatif) est souvent vide lors de la première construction. Non par manque de volonté, mais parce que la baseline n'a jamais été établie avant le lancement des projets.
+
+C'est exactement le type de situation que la Smart Analyse est conçue à traiter : une demi-journée à une journée sur un seul processus pour poser les indicateurs de départ, évaluer ce qui est mesurable et ce qui ne l'est pas, et donner au dirigeant les outils pour piloter dans la durée. Tarif : 1 000 à 2 000 € HT selon le périmètre.
+
+Le tableau de bord portefeuille transforme les projets IA d'un sujet DSI en un sujet de direction générale. Les PME qui construisent cette visibilité maintenant prendront leurs décisions d'arbitrage 2027 sur des données réelles, pas sur de l'intuition.
+
+[Contactez-nous pour une Smart Analyse](/services/audit) sur le processus de votre choix.`,
+    author: "Laurent Bouzon",
+    date: "30 decembre 2026",
+    dateISO: "2026-12-30",
+    readTime: "9 min",
+    category: "Strategie & ROI",
+    image: "/tableau-de-bord-portefeuille-projets-ia-pme-hero.png",
+    imageAlt: "Image d'illustration pour l'article \"Tableau de bord portefeuille projets IA PME\"",
+    faq: [
+      {
+        question: "Comment piloter plusieurs projets IA en même temps en PME ?",
+        answer: "La clé est de créer une vue consolidée qui place tous vos projets sur un même plan : statut, ROI mesuré ou estimé, niveau de risque, adoption terrain. Un tableau Google Sheets ou Notion avec 5 onglets standardisés suffit. L'objectif n'est pas d'avoir un outil parfait, mais d'avoir une conversation structurée chaque trimestre entre le dirigeant et les référents métier.",
+      },
+      {
+        question: "Quels indicateurs mettre dans un tableau de bord IA pour dirigeant ?",
+        answer: "Cinq catégories couvrent l'essentiel : l'état d'avancement (phase du projet), le ROI comparatif (gain mesuré vs investissement engagé), le niveau de risque opérationnel et data, le taux d'adoption réelle par les équipes, et la décision de gouvernance (kill / hold / scale). Évitez les indicateurs techniques qui noient l'essentiel : un dirigeant pilote des décisions, pas des modèles.",
+      },
+      {
+        question: "Comment prioriser ses projets IA quand les ressources sont limitées ?",
+        answer: "La contrainte la plus fréquente en PME n'est pas le budget mais le temps des référents métier. Un projet qui mobilise le même responsable RH que trois autres projets crée un goulot d'étranglement invisible. Le tableau de bord révèle ces collisions de ressources. La règle pragmatique : ne jamais avoir plus de 2 projets en phase de déploiement actif simultanément.",
+      },
+      {
+        question: "Faut-il un logiciel de gestion de portefeuille pour piloter ses projets IA ?",
+        answer: "Non. Les outils de PPM (Project Portfolio Management) sont pensés pour des centaines de projets avec des équipes dédiées. Pour un portefeuille de 3 à 8 projets IA en PME, un Google Sheets structuré ou un espace Notion avec 5 vues standardisées est amplement suffisant. L'outil importe moins que la discipline de mise à jour trimestrielle.",
+      },
+      {
+        question: "Comment savoir si un projet IA doit être arrêté ou continué ?",
+        answer: "Trois signaux d'alerte justifient une décision d'arrêt : adoption terrain inférieure à 30 % après 3 mois de déploiement, ROI qui reste négatif sans horizon de retour identifiable, ou dépendance à une donnée source que l'entreprise ne contrôle plus. L'erreur fréquente est de maintenir un projet par inertie ou par attachement à l'investissement déjà réalisé. Arrêter tôt libère des ressources pour les projets qui fonctionnent.",
+      },
+    ],
+  },
+  {
     slug: "ia-developpement-export-pme",
     title: "IA et développement export en PME : les cas d'usage concrets pour gagner des marchés à l'international",
     seoTitle: "IA développement export PME : cas d'usage concrets",
