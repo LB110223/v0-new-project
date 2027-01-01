@@ -69,6 +69,217 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "arbitrages-ia-pme-2027-decisions-janvier",
+    title: "Les 5 décisions IA que vous ne pouvez plus reporter en janvier 2027",
+    seoTitle: "IA en PME : 5 arbitrages à trancher en janvier 2027",
+    excerpt:
+      "Portefeuille, conformité AI Act, formation, ROI : les 5 décisions IA que tout dirigeant PME doit trancher en janvier 2027. Méthode et coût de l'inaction.",
+    content: `Depuis le 4 juin 2025, un chiffre circule dans les conseils d'administration des PME françaises : 58 % des dirigeants considèrent l'IA comme importante voire très importante pour la pérennité de leur entreprise à 3-5 ans (Source : Bpifrance Le Lab, baromètre IA des PME-ETI, enquête auprès de 1 209 dirigeants, juin 2025). Le même baromètre mesure que seuls 32 % utilisent effectivement l'IA.
+
+Ce delta de 26 points résume le défi de janvier 2027. Ce n'est pas un problème de conviction : la conviction est là. C'est un problème de décisions non prises.
+
+Un **arbitrage IA PME** est une décision structurante qu'un dirigeant de PME ou ETI doit prendre sur son portefeuille de projets IA, sa relation prestataire, sa conformité réglementaire ou sa stratégie de formation, et qui conditionne la trajectoire IA de l'entreprise pour les douze mois suivants. Ces décisions se concentrent naturellement en janvier, après le bilan de l'année écoulée et avant le gel des budgets du premier trimestre.
+
+Vous revenez de fin d'année avec un ou deux projets IA en cours, des résultats difficiles à chiffrer, une deadline réglementaire qui se rapproche et des équipes qui attendent de savoir si la formation annoncée se concrétise. Cinq décisions attendent sur votre bureau. Les reporter jusqu'à mars ne les fera pas disparaître : elles reviendront en octobre, avec neuf mois de retard.
+
+Ce que vous avez appris en 2026 sur vos premiers projets, les succès, les erreurs de périmètre, les prestataires qui ont tenu leurs promesses, est le matériau de base pour [faire votre bilan IA 2026](/blog/bilan-ia-2026-pme-dirigeants) et prendre ces cinq décisions avec méthode. Voici comment les aborder.
+
+
+
+## Décision 1 : Consolider ou lancer un nouveau projet ?
+
+En janvier 2027, un dirigeant PME qui a déjà un projet IA en cours doit choisir entre le consolider jusqu'à un ROI documenté ou lancer un nouveau chantier. La réponse correcte dépend de l'âge et de la maturité du projet existant, pas de l'attractivité de la nouvelle opportunité.
+
+> "J'ai un projet en cours depuis huit mois, les équipes sont fatiguées, et mon DSI me propose de lancer un deuxième chantier sur la facturation automatisée parce que le fournisseur propose une démo gratuite."
+
+### Pourquoi lancer sans consolider est une erreur de timing
+
+Lancer un second projet IA avant d'avoir documenté le ROI du premier expose les deux projets à l'annulation lors du prochain cycle budgétaire. Selon Gartner (rapport IA agentique, juin 2025), plus de 40 % des projets d'IA agentique seront annulés d'ici fin 2027. La cause principale n'est pas technique : c'est l'absence de gouvernance et l'incapacité à démontrer une valeur métier claire avant que les coûts d'infrastructure ne s'accumulent.
+
+Le schéma est constant. Un premier projet démarre en mode exploratoire. Au bout de six à huit mois, les résultats sont là mais non documentés, personne n'a mis en place de mesure de référence avant le lancement. On lance un deuxième projet pour maintenir la dynamique. Les deux projets se partagent l'attention de l'équipe, aucun n'atteint le seuil de production stable. Au prochain arbitrage budgétaire, les deux sont menacés.
+
+**La règle pratique est simple :**
+
+- Si votre projet en cours a plus de six mois et n'a pas de ROI documenté, consolidez avant de lancer.
+- Si votre projet a produit un indicateur mesurable positif, vous avez le droit de planifier un deuxième chantier pour le trimestre suivant, pas pour janvier.
+- Si votre projet a moins de six mois, la question ne se pose pas : vous êtes en phase de déploiement, pas en phase d'expansion.
+
+> Lancer un deuxième projet pour compenser l'absence de résultats du premier n'est pas une stratégie d'accélération. C'est une stratégie de dilution.
+
+
+
+## Décision 2 : Internaliser ou continuer en sous-traitance ?
+
+Après douze mois de relation avec un prestataire IA, la question à trancher est la suivante : les conditions d'une reprise partielle en interne sont-elles réunies, ou la dépendance au prestataire reste-t-elle justifiée économiquement ? La plupart des dirigeants reportent cette analyse parce qu'elle implique des conversations difficiles avec un prestataire dont ils sont satisfaits sur le plan relationnel.
+
+### Les trois critères de la décision make-or-buy après un an
+
+La décision d'internaliser ou de continuer en sous-traitance repose sur trois critères indépendants de la qualité relationnelle avec le prestataire.
+
+> Votre prestataire peut être compétent et votre dépendance à son égard tout de même injustifiée au bout de douze mois.
+
+Posez-vous ces trois questions :
+
+1. Votre équipe dispose-t-elle d'au moins une personne capable de maintenir le modèle déployé sans passer par le prestataire pour chaque modification ?
+2. Le prestataire vous a-t-il transmis les données d'entraînement, les paramètres du modèle et la documentation technique dans un format exploitable par un tiers ?
+3. Le coût annuel estimé de la dépendance (chaque évolution facturée, chaque bug corrigé à taux journalier) est-il inférieur au coût d'un recrutement ou d'une formation interne équivalente ?
+
+Si vous répondez non aux deux premiers et oui au troisième, la sous-traitance reste justifiée pour 2027. Si vous répondez oui aux deux premiers, vous avez les conditions pour une reprise partielle en interne. Si vous répondez non au troisième, la question de la dépendance devient stratégique.
+
+Le sujet est traité en profondeur dans notre analyse [internaliser ou sous-traiter son IA en PME](/blog/internaliser-ou-sous-traiter-ia-pme-2027), qui détaille les critères de maturité par taille d'entreprise.
+
+### Ce que "continuer" coûte vraiment
+
+La dépendance à un prestataire IA unique a un coût qui n'apparaît pas dans le budget initial :
+
+- Chaque modification du périmètre fonctionnel passe par un avenant.
+- Les données d'entraînement et les modèles restent dans l'infrastructure du prestataire.
+- En cas de défaillance ou de rachat du prestataire, la continuité de service n'est pas garantie.
+
+Ce n'est pas un argument pour internaliser à tout prix. C'est un argument pour documenter la dépendance et décider consciemment.
+
+
+
+## Décision 3 : Préparer l'AI Act Annexe III maintenant ou attendre ?
+
+La réponse directe est : commencer maintenant. La deadline est le 2 décembre 2027, soit onze mois de préparation disponibles depuis janvier 2027. Les PME qui reportent à l'automne n'auront plus de marge de correction.
+
+L'Annexe III de l'AI Act désigne la liste des huit domaines d'application des systèmes IA qualifiés de haut risque par le règlement européen sur l'intelligence artificielle, incluant notamment l'emploi, la biométrie et les services financiers. Le règlement (UE) 2026/1744 (Digital Omnibus on AI, EUR-Lex, entré en vigueur le 27 juillet 2026) a reporté la date d'application de ces obligations au 2 décembre 2027. Cette décision a été interprétée par beaucoup de PME comme un signal de délai supplémentaire sans urgence. C'est une lecture erronée.
+
+### Ce que l'Annexe III couvre concrètement
+
+L'Annexe III de l'AI Act s'applique aux systèmes IA qualifiés de haut risque dans les domaines suivants :
+
+- Emploi et gestion des ressources humaines (tri de CV, évaluation des performances, décisions d'évolution)
+- Biométrie (reconnaissance faciale, empreintes)
+- Infrastructures critiques
+- Éducation et formation professionnelle
+- Services essentiels (crédit, assurance)
+
+**Si vous utilisez un outil IA pour filtrer des candidatures, évaluer les performances de vos équipes ou accéder à des services financiers pilotés par algorithme, vous entrez dans le périmètre de l'Annexe III.**
+
+> Onze mois peut sembler confortable. Ce n'est pas le cas si votre audit des usages IA n'est pas encore réalisé : vous ne savez pas encore si vous êtes concerné.
+
+### Ce que "attendre" coûte en pratique
+
+La préparation à la conformité Annexe III de l'AI Act comporte quatre étapes non compressibles, dont chacune prend plusieurs semaines en PME :
+
+1. Inventaire des systèmes IA utilisés et classification par niveau de risque
+2. Identification des usages qui tombent dans le périmètre haut risque
+3. Constitution du dossier technique (documentation du modèle, politique de gouvernance, registre des données)
+4. Vérification de la conformité avec le fournisseur ou le prestataire concerné
+
+Chacune de ces étapes prend du temps en PME, où les équipes IT sont rarement dédiées à la conformité réglementaire. Reporter à septembre 2027 revient à travailler dans l'urgence pendant les trois derniers mois, sans marge de correction.
+
+L'article [AI Act Annexe III : plan de conformité PME 2027](/blog/ai-act-annexe-iii-pme-plan-conformite-2027) détaille les étapes et les ressources à mobiliser.
+
+
+
+## Décision 4 : Former vos équipes maintenant ou reporter ?
+
+Former les équipes à l'IA en janvier 2027 n'est plus optionnel pour deux raisons cumulées : l'article 4 de l'AI Act impose une obligation documentable de littératie IA depuis février 2025, et le dispositif Impulsion IA RH (programme public de 80 millions d'euros ciblant les TPE-PME) entre en phase pilote dès janvier avec une fenêtre d'accès prioritaire qui se referme en mai 2027.
+
+### La fenêtre Impulsion IA RH se referme en mai
+
+Le plan Impulsion IA 2027 (Source : ministère du Travail, présentation septembre 2026) mobilise 80 millions d'euros sur 12 mesures. Le dispositif spécifique aux TPE-PME, "Impulsion IA RH", est en phase de test pilote depuis janvier 2027. Son lancement opérationnel est prévu en mai 2027.
+
+> Les PME qui se positionnent dès janvier 2027 bénéficient des conditions d'accès prioritaires du pilote. Celles qui attendent le lancement opérationnel de mai intègrent un dispositif déjà stabilisé mais potentiellement saturé.
+
+Ce calendrier est une fenêtre, pas une obligation. Les dirigeants qui n'ont pas encore de projet de formation IA formalisé ont intérêt à contacter leur OPCO avant fin janvier pour comprendre les conditions d'accès au dispositif.
+
+### Ce que l'article 4 de l'AI Act implique pour vous
+
+L'article 4 de l'AI Act, en vigueur depuis février 2025 (EUR-Lex, règlement UE 2024/1689), impose une obligation de **moyens** en matière de littératie IA : les organisations qui déploient des systèmes IA doivent pouvoir démontrer qu'elles ont pris des mesures pour que les personnes qui les utilisent comprennent leur fonctionnement et leurs limites. Ce n'est pas une obligation de résultat : il n'existe pas de certification obligatoire ni de seuil de compétence défini par la réglementation.
+
+Mais c'est une obligation documentable. Si un incident survient sur un usage IA de votre entreprise, la question "avez-vous formé les utilisateurs ?" sera posée.
+
+**Les trois niveaux de formation à anticiper :**
+
+- Sensibilisation générale (toutes les équipes qui utilisent des outils IA au quotidien)
+- Formation fonctionnelle (les responsables de processus qui décident d'intégrer l'IA dans un flux de travail)
+- Formation technique de base (la ou les personnes qui maintiennent ou supervisent les systèmes déployés)
+
+Le troisième niveau est souvent le plus négligé dans les PME de moins de 50 personnes, parce qu'il n'existe pas encore de "responsable IA" désigné.
+
+
+
+## Décision 5 : Mettre en place un tableau de bord ROI ou continuer "au ressenti" ?
+
+La réponse est sans ambiguïté : tout projet IA sans indicateur de mesure documenté dès janvier 2027 est vulnérable à l'annulation lors du prochain cycle budgétaire. C'est la décision la moins spectaculaire et la plus structurante des cinq.
+
+### Pourquoi "au ressenti" ne fonctionne pas au-delà de la phase pilote
+
+> "Tout le monde est convaincu que ça a amélioré notre productivité, mais quand le DAF a demandé un chiffre pour le budget 2028, personne n'avait de réponse."
+
+Ce scénario se répète dans la plupart des PME qui ont lancé un premier projet IA en 2025 ou 2026 sans définir d'indicateurs de mesure dès le départ. Le problème n'est pas que le projet n'a pas produit de valeur. Il en a probablement produit. Le problème est que cette valeur n'est pas documentée, donc pas défendable face à un arbitrage budgétaire.
+
+Sans mesure documentée, un projet IA devient vulnérable à deux moments :
+
+- Lors du prochain arbitrage budgétaire, quand d'autres postes de dépense se disputent les mêmes ressources
+- Lors d'une révision stratégique, quand un nouveau DAF ou un nouveau DSI arrive avec sa propre grille d'évaluation
+
+### Les trois composantes d'un tableau de bord ROI minimal
+
+Un tableau de bord ROI pour un projet IA en PME est un outil de mesure simple composé d'un indicateur de référence avant déploiement, du même indicateur suivi mensuellement, et d'un calcul du différentiel exprimé en heures économisées ou en coût évité. Il n'a pas besoin d'être sophistiqué. Il a besoin d'exister.
+
+**Structure minimale :**
+
+- Un indicateur de référence (temps passé par unité, taux d'erreur, coût unitaire) mesuré avant le déploiement
+- Le même indicateur mesuré mensuellement depuis le déploiement
+- Un calcul du différentiel exprimé en heures économisées ou en coût évité, avec une hypothèse de valorisation explicite
+
+Le temps investi pour mettre cela en place est de deux à quatre heures la première fois. L'absence de ce tableau coûte, au minimum, la crédibilité du projet au prochain budget.
+
+Si vous n'avez pas encore de mesure fiable sur vos projets en cours, c'est souvent le premier constat d'un [Smart Analyse](/services/audit) : une demi-journée à une journée d'audit sur un seul processus, qui produit une grille de mesure opérationnelle avec les indicateurs adaptés à votre situation. Tarif : 1 000 à 2 000 € HT.
+
+L'article [Budget IA 2027 : intégrer l'IA dans le cycle budgétaire PME](/blog/budget-ia-2027-pme-integrer-cycle-budgetaire) détaille comment construire cette mesure dans le cadre d'un processus budgétaire existant.
+
+
+
+## Contextualiser ces arbitrages IA pour votre PME
+
+Si vous abordez certains de ces arbitrages pour la première fois, le [guide IA pour les dirigeants PME](/blog/ia-pour-pme-guide) pose les bases méthodologiques : comment évaluer un premier projet, comment structurer un pilote, comment éviter les erreurs de périmètre les plus fréquentes. Il reste la référence de départ pour contextualiser ces cinq décisions.
+
+
+
+## Conclusion
+
+Cinq décisions, cinq coûts d'inaction identifiables. Ce n'est pas une liste de résolutions de janvier. C'est un état des lieux de ce que chaque report va vous coûter concrètement au cours des douze prochains mois.
+
+Le gouvernement vise 80 % des PME et ETI adoptant l'IA d'ici 2030 (Source : plan Osez l'IA, presse.economie.gouv.fr, ministère de l'Économie). L'INSEE mesure que 10 % des entreprises françaises de 10 salariés ou plus utilisaient l'IA en 2024 (Source : INSEE, enquête TIC 2024). L'écart entre l'objectif et la réalité ne se comble pas par des projets pilotes non finalisés.
+
+Il se comble par des décisions prises en janvier, documentées en février, et mesurées en décembre.`,
+    author: "Laurent Bouzon",
+    date: "1 janvier 2027",
+    dateISO: "2027-01-01",
+    readTime: "7 min",
+    category: "IA & PME",
+    image: "/arbitrages-ia-pme-2027-decisions-janvier-hero.png",
+    imageAlt: "Image d'illustration pour l'article \"Les 5 décisions IA que vous ne pouvez plus reporter en janvier 2027\"",
+    faq: [
+      {
+        question: "Quels sont les arbitrages IA prioritaires pour un dirigeant PME en janvier 2027 ?",
+        answer: "Cinq décisions structurantes ne peuvent plus attendre : consolider ou lancer un nouveau projet, réévaluer la relation avec le prestataire IA après 12 mois, préparer la conformité AI Act Annexe III (deadline 2 décembre 2027), décider si la formation des équipes passe par le dispositif Impulsion IA RH avant mai, et mettre en place un tableau de bord ROI pour que les projets survivent au prochain cycle budgétaire.",
+      },
+      {
+        question: "Pourquoi la deadline AI Act Annexe III est-elle critique en 2027 ?",
+        answer: "Le règlement (UE) 2026/1744 (Digital Omnibus) a reporté la date d'application des obligations pour les systèmes IA à haut risque au 2 décembre 2027. Les PME qui utilisent l'IA dans les RH (tri de CV, gestion des performances), la biométrie ou les services essentiels ont onze mois pour auditer leurs usages et préparer leur dossier de conformité. Reporter cette préparation à l'automne 2027 est risqué.",
+      },
+      {
+        question: "Qu'est-ce que le dispositif Impulsion IA RH ?",
+        answer: "C'est un programme du ministère du Travail, doté de 80 millions d'euros sur 12 mesures dans le cadre du plan Impulsion IA 2027. Il cible spécifiquement les TPE-PME pour la montée en compétences IA des équipes. Les tests pilotes ont démarré en janvier 2027 ; le lancement opérationnel est prévu en mai 2027. La fenêtre pour positionner son entreprise parmi les premières bénéficiaires se referme à cette date.",
+      },
+      {
+        question: "Comment mesurer le ROI d'un projet IA en PME ?",
+        answer: "La mesure du ROI d'un projet IA repose sur trois éléments : un indicateur de référence avant déploiement (temps passé, taux d'erreur, coût unitaire), un indicateur mesuré après six semaines d'usage, et une fréquence de suivi mensuelle. Sans ces trois éléments en place dès le lancement, le dirigeant ne dispose que d'une impression subjective, insuffisante pour défendre le budget lors du prochain cycle d'arbitrage.",
+      },
+      {
+        question: "Internaliser ou continuer à sous-traiter son IA après 12 mois ?",
+        answer: "La réponse dépend de trois critères : votre équipe dispose-t-elle d'une personne capable de maintenir le modèle seule ? Le prestataire vous a-t-il transmis les données d'entraînement et la documentation ? Le coût de la dépendance (surcoût de chaque évolution) est-il inférieur au coût d'un recrutement ou d'une montée en compétences internes ? Si vous répondez non aux deux premiers et oui au troisième, la sous-traitance reste justifiée pour 2027.",
+      },
+    ],
+  },
+  {
     slug: "ia-gestion-risques-operationnels-pme",
     title: "IA et risques opérationnels en PME : 5 cas d'usage classés par maturité",
     seoTitle: "IA et risques opérationnels PME : 5 cas d'usage concrets",
